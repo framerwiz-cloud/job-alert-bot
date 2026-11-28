@@ -3,6 +3,20 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Wordpress Site for Precious Metals Sales</title><link>https://www.freelancer.com/projects/api-integration/Wordpress-Site-for-Precious-Metals</link><guid isPermaLink="false">freelancer:40840541</guid><pubDate>Sat, 28 Nov 2026 19:57:27 GMT</pubDate><description>100-100000 USD | I'm seeking an experienced WordPress developer to set up an API plugin for a tour vendor, enabling third-party shipping and purchasing. 
+
+Key Requirements:
+- Integrate a payment system for check transactions (no credit cards).
+- Allow customers to send a bank wire or e-check after ordering.
+- Set up live metal prices that update automatically for order calculations.
+
+Ideal Skills and Experience:
+- Strong WordPress development expertise
+- Experience with API integration
+- Familiarity with payment systems, particularly for check transactions
+- Knowledge of live price updates in e-commerce contexts
+
+Please provide relevant experience in your bids.</description></item>
 <item><title>MedIngredients Subscription Platform Development</title><link>https://www.freelancer.com/projects/elementor/MedIngredients-Subscription-Platform</link><guid isPermaLink="false">freelancer:40840525</guid><pubDate>Sat, 28 Nov 2026 19:38:09 GMT</pubDate><description>750-1500 CAD | Phase 2 Proposal — MedIngredients Check
 
 1. WordPress, Elementor, and App Features
@@ -776,25 +790,6 @@ Deliverables
 • A brief hand-off guide or screencast showing how I can update content on my own
 
 I’ll provide logos, copy, and any specific images you need as soon as we start. Let me know your preferred platform, estimated timeline, and any questions you have so we can get moving quickly.</description></item>
-<item><title>Custom Unifi Captive Portal Integration</title><link>https://www.freelancer.com/projects/css/Custom-Unifi-Captive-Portal-Integration</link><guid isPermaLink="false">freelancer:40837710</guid><pubDate>Thu, 26 Nov 2026 22:12:00 GMT</pubDate><description>20-250 GBP | I already have a working Unifi network, a cPanel hosting account, and an HTML landing page with a separate Terms &amp; Conditions file. What I need is the glue that turns these assets into a fully-functional External Portal Server for Unifi.
-
-Scenario  
-• When a guest joins the WiFi they must see my branded splash page with links/Logos to Instagram/Facebook &amp; Google Reviews.   
-• They simply tick “I accept the terms and conditions” (no forms, no vouchers).  
-• Once the terms are accepted, the portal should hand authentication back to the Unifi controller and immediately redirect the guest to our chosen social-media page.
-
-Your task  
- • Adapt my existing HTML (landing + T&amp;C) so it meets Unifi’s External Captive Portal requirements: proper form fields, required POST/GET variables, redirect handling, and success state.  
-• Deploy the finished code on my cPanel space and confirm it communicates correctly with the Unifi controller (USG / UDM firmware current).  
-• Provide any controller-side settings I must enter (portal URL, redirect URL, guest control options) so I can reproduce the setup later.
-
-Acceptance  
-1. Guests connect, see the splash, accept, and are online in one click.  
-2. Browser is redirected to the specified social-media URL.  
-3. No certificate warnings or mixed-content errors appear.  
-4. Source files and any instructions are delivered in a tidy folder.
-
-HTML, CSS, PHP (or lightweight Python) solutions are fine as long as they run on standard cPanel hosting.</description></item>
 <item><title>Full-Stack Engineer + Client-Facing Meeting </title><link>https://www.freelancer.com/projects/web-development/Full-Stack-Engineer-Client-Facing</link><guid isPermaLink="false">freelancer:40837552</guid><pubDate>Thu, 26 Nov 2026 19:19:23 GMT</pubDate><description>15-25 USD/hr | About Us
 We are an outsourcing software development team working on the job platforms, delivering high-quality solutions for multiple client projects. Our focus is on efficiency, professionalism, and maintaining strong client relationships, and we are looking to expand our team to manage client interactions more effectively.
 Requirements
