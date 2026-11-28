@@ -106,31 +106,6 @@ Ideal Skills and Experience:
 - Knowledge of live price updates in e-commerce contexts
 
 Please provide relevant experience in your bids.</description></item>
-<item><title>MedIngredients Subscription Platform Development</title><link>https://www.freelancer.com/projects/elementor/MedIngredients-Subscription-Platform</link><guid isPermaLink="false">freelancer:40840525</guid><pubDate>Sat, 28 Nov 2026 19:38:09 GMT</pubDate><description>750-1500 CAD | Phase 2 Proposal — MedIngredients Check
-
-1. WordPress, Elementor, and App Features
-
-Complete the website using the page designs I provided. I should be able to edit text and images myself in Elementor. The WordPress plugin will let users search for oral medications by name or Drug Identification Number (DIN), view product details and non-medicinal ingredients (NMIs), check whether a selected allergen is listed, and see alternatives based on rules I approve.
-
-2. Subscriptions and Billing
-
-* Individual includes one personal account with a mobile-friendly interface.
-* Pharmacy includes one subscription per pharmacy with up to four user accounts that I can approve, remove, or replace.
-* Enterprise has a “Contact Us” button for now.
-
-Set up monthly billing in CAD through Stripe or another agreed payment provider. I’ll confirm the subscription prices later. The homepage and subscription plans will be public. Search, product details, and allergen analysis will require an active subscription.
-
-3. English and French
-
-The interface, messages, and allergen names will be available in English and French. I’ll approve the allergen translations. The NMI lists and ingredient search will remain in English.
-
-4. Updating the Database from Excel
-
-I should be able to upload the Excel file directly in WordPress using the agreed format, with leading zeros preserved in each DIN. A successful import will replace the active database. If an import fails, WordPress will show the reason and keep the previous database active. The plugin will use the imported data and run without a separate Python server.
-
-5. Project Delivery and Support
-
-Deliver a fully functional website, an installable ZIP of the WordPress plugin with its complete source code, and a short video showing how to install and configure the plugin and replace the Excel database. Include two weeks of technical support after project completion and handover in the project price, covering fixes for bugs in the agreed features and help using the website.</description></item>
 <item><title>Shopify &amp; WooCommerce Store Development</title><link>https://www.freelancer.com/projects/shopify-site/Shopify-WooCommerce-Store-Development</link><guid isPermaLink="false">freelancer:40840442</guid><pubDate>Sat, 28 Nov 2026 18:08:01 GMT</pubDate><description>1500-3000 USD | Shopify &amp; WordPress E-commerce Website Developer Needed
 
 Project Type:  Fixed-price  
@@ -866,6 +841,19 @@ Here’s the flow I expect:
 • Hand over working WordPress admin credentials and a short note on what you changed (paths, DNS, etc.).
 
 Please BEGIN your reply with the number of people shown at the bottom of my homepage photo so I know you read this. I only work with individual freelancers who will handle the migration themselves—no agencies or auto-bids. A straight copy-and-move job; quick, clean, and done. DO NOT APPLY IF YOU HAVE NOT SEEN OUR WEBSITE***</description></item>
+<item><title>Business Services Website Design Hosting</title><link>https://www.freelancer.com/projects/web-design/Business-Services-Website-Design-Hosting</link><guid isPermaLink="false">freelancer:40837841</guid><pubDate>Fri, 27 Nov 2026 00:36:23 GMT</pubDate><description>30-250 USD | I need a clean, modern website that showcases my business and the range of services I provide. The site will include six core pages—Home, About, Services, Contact, Gallery, and Reviews—so visitors can quickly understand who we are, what we do, and see real-world examples of our work.
+
+Key interactions are simple: every page should make it effortless for a visitor to call me or send a message without hunting for the details. A persistent “Call / Message” button or sticky contact bar would be ideal.
+
+You will handle everything from visual design and responsive layout to domain setup and hosting, so once the project is complete the site is live and fully operational. Please build on a user-friendly platform (WordPress, Webflow, or a comparable CMS) so I can update text and photos myself later.
+
+Deliverables
+• Fully designed and responsive website with the six pages listed above  
+• Integrated click-to-call and contact-form functionality tested on mobile and desktop  
+• Hosting and domain configuration, with SSL enabled  
+• A brief hand-off guide or screencast showing how I can update content on my own
+
+I’ll provide logos, copy, and any specific images you need as soon as we start. Let me know your preferred platform, estimated timeline, and any questions you have so we can get moving quickly.</description></item>
 <item><title>Full-Stack Engineer + Client-Facing Meeting </title><link>https://www.freelancer.com/projects/web-development/Full-Stack-Engineer-Client-Facing</link><guid isPermaLink="false">freelancer:40837552</guid><pubDate>Thu, 26 Nov 2026 19:19:23 GMT</pubDate><description>15-25 USD/hr | About Us
 We are an outsourcing software development team working on the job platforms, delivering high-quality solutions for multiple client projects. Our focus is on efficiency, professionalism, and maintaining strong client relationships, and we are looking to expand our team to manage client interactions more effectively.
 Requirements
