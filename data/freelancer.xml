@@ -3,6 +3,95 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>B2B SaaS Partner Referral System</title><link>https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix</link><guid isPermaLink="false">freelancer:40840588</guid><pubDate>Sat, 28 Nov 2026 20:48:07 GMT</pubDate><description>250-750 CAD | We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.
+
+The program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.
+
+The objective is to develop a user-friendly, automated and scalable referral program with minimal administrative involvement.
+
+Scope of Work
+
+Create a public-facing referral program landing page.
+
+Integrate a referral program section within the existing professional dashboard.
+
+Develop a referral partner registration and agreement acceptance process.
+
+Generate unique referral links for participating professionals.
+
+Enable manual referral submissions.
+
+Develop automated referral tracking and attribution.
+
+Integrate with existing Stripe subscription and payment services.
+
+Automate recurring commission calculations.
+
+Develop a referral dashboard displaying referral activity, earnings and payment history.
+
+Develop an administrative section to manage referrals, commissions and payment approvals.
+
+Implement automated email notifications.
+
+Provide commission reporting and export capabilities.
+
+Implement safeguards against duplicate referrals and program misuse.
+
+Complete testing, documentation and production deployment.
+
+Existing Technology Stack
+
+React, TypeScript and Vite
+
+NestJS
+
+PostgreSQL and Drizzle ORM
+
+Stripe
+
+DigitalOcean
+
+Cloudflare
+
+Project Requirements
+
+Integration with the existing platform and database.
+
+Configurable commission structure.
+
+Automated tracking and commission calculations.
+
+Manual commission payment approval and processing.
+
+Secure and responsive design.
+
+Minimal ongoing administrative requirements.
+
+No unnecessary third-party subscription costs.
+
+Complete source code and technical documentation.
+
+30-day post-deployment defect support.
+
+Proposal Requirements
+
+Interested developers are requested to provide:
+
+Fixed-price quotation.
+
+Estimated development hours.
+
+Estimated completion timeline.
+
+Relevant development experience.
+
+Examples of similar referral or affiliate programs.
+
+Details of any additional software or recurring costs.
+
+Further functional and technical requirements will be provided to shortlisted developers.
+
+We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
 <item><title>Wordpress Site for Precious Metals Sales</title><link>https://www.freelancer.com/projects/api-integration/Wordpress-Site-for-Precious-Metals</link><guid isPermaLink="false">freelancer:40840541</guid><pubDate>Sat, 28 Nov 2026 19:57:27 GMT</pubDate><description>100-100000 USD | I'm seeking an experienced WordPress developer to set up an API plugin for a tour vendor, enabling third-party shipping and purchasing. 
 
 Key Requirements:
@@ -777,19 +866,6 @@ Here’s the flow I expect:
 • Hand over working WordPress admin credentials and a short note on what you changed (paths, DNS, etc.).
 
 Please BEGIN your reply with the number of people shown at the bottom of my homepage photo so I know you read this. I only work with individual freelancers who will handle the migration themselves—no agencies or auto-bids. A straight copy-and-move job; quick, clean, and done. DO NOT APPLY IF YOU HAVE NOT SEEN OUR WEBSITE***</description></item>
-<item><title>Business Services Website Design Hosting</title><link>https://www.freelancer.com/projects/web-design/Business-Services-Website-Design-Hosting</link><guid isPermaLink="false">freelancer:40837841</guid><pubDate>Fri, 27 Nov 2026 00:36:23 GMT</pubDate><description>30-250 USD | I need a clean, modern website that showcases my business and the range of services I provide. The site will include six core pages—Home, About, Services, Contact, Gallery, and Reviews—so visitors can quickly understand who we are, what we do, and see real-world examples of our work.
-
-Key interactions are simple: every page should make it effortless for a visitor to call me or send a message without hunting for the details. A persistent “Call / Message” button or sticky contact bar would be ideal.
-
-You will handle everything from visual design and responsive layout to domain setup and hosting, so once the project is complete the site is live and fully operational. Please build on a user-friendly platform (WordPress, Webflow, or a comparable CMS) so I can update text and photos myself later.
-
-Deliverables
-• Fully designed and responsive website with the six pages listed above  
-• Integrated click-to-call and contact-form functionality tested on mobile and desktop  
-• Hosting and domain configuration, with SSL enabled  
-• A brief hand-off guide or screencast showing how I can update content on my own
-
-I’ll provide logos, copy, and any specific images you need as soon as we start. Let me know your preferred platform, estimated timeline, and any questions you have so we can get moving quickly.</description></item>
 <item><title>Full-Stack Engineer + Client-Facing Meeting </title><link>https://www.freelancer.com/projects/web-development/Full-Stack-Engineer-Client-Facing</link><guid isPermaLink="false">freelancer:40837552</guid><pubDate>Thu, 26 Nov 2026 19:19:23 GMT</pubDate><description>15-25 USD/hr | About Us
 We are an outsourcing software development team working on the job platforms, delivering high-quality solutions for multiple client projects. Our focus is on efficiency, professionalism, and maintaining strong client relationships, and we are looking to expand our team to manage client interactions more effectively.
 Requirements
