@@ -3,6 +3,26 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>2-Page WordPress Lead Capture</title><link>https://www.freelancer.com/projects/web-development/Page-WordPress-Lead-Capture</link><guid isPermaLink="false">freelancer:40840635</guid><pubDate>Sat, 28 Nov 2026 22:11:33 GMT</pubDate><description>30-250 USD | I’m looking for a clean, mobile-friendly, two-page WordPress site that turns visitors into leads for my exterior cleaning business.
+
+Page 1 – Lead Capture  
+• Hero section that quickly introduces the company, followed by a short value statement.  
+• A form whose sole purpose is to get visitors to tell me exactly what areas they’d like cleaned. Required fields: Name, Cell Number, Email, and Physical Address, plus an open text area for the details. The submission must route straight to my inbox and trigger an automatic confirmation email to the prospect.  
+• Prominent “Text Us Now” button that launches the visitor’s SMS app with my number pre-filled, so they can reach me instantly instead of (or in addition to) filling out the form.  
+• Clear call-out or button that sends users to Page 2 if they’d like to upload photos for a faster estimate.
+Use the attached picture as an idea of how I want the website designed
+
+Page 2 – Photo Upload for Estimates  
+A simple, secure upload interface where customers can attach images of the surfaces they need cleaned. After hitting submit, they should receive the same auto-reply letting them know the pictures arrived and when they can expect an estimate.
+
+Additional requirements  
+• Both submissions land in my email without delay.  
+• Automatic replies branded with my logo and contact details.  
+• Build on WordPress using lightweight, well-supported plugins (Gravity Forms, WP Forms, or similar—open to your suggestion) so I can update content myself later.  
+• Responsive design that looks and works flawlessly on phones, tablets, and desktops.  
+• Final site migrated to my Bluehost account and verified to be working end-to-end before hand-off.
+
+Once everything is live and tested, I’ll consider the project complete. If you have a quick, proven approach for lead capture sites, let me know how soon you can deliver.</description></item>
 <item><title>B2B SaaS Partner Referral System</title><link>https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix</link><guid isPermaLink="false">freelancer:40840588</guid><pubDate>Sat, 28 Nov 2026 20:48:07 GMT</pubDate><description>250-750 CAD | We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.
 
 The program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.
@@ -841,19 +861,6 @@ Here’s the flow I expect:
 • Hand over working WordPress admin credentials and a short note on what you changed (paths, DNS, etc.).
 
 Please BEGIN your reply with the number of people shown at the bottom of my homepage photo so I know you read this. I only work with individual freelancers who will handle the migration themselves—no agencies or auto-bids. A straight copy-and-move job; quick, clean, and done. DO NOT APPLY IF YOU HAVE NOT SEEN OUR WEBSITE***</description></item>
-<item><title>Business Services Website Design Hosting</title><link>https://www.freelancer.com/projects/web-design/Business-Services-Website-Design-Hosting</link><guid isPermaLink="false">freelancer:40837841</guid><pubDate>Fri, 27 Nov 2026 00:36:23 GMT</pubDate><description>30-250 USD | I need a clean, modern website that showcases my business and the range of services I provide. The site will include six core pages—Home, About, Services, Contact, Gallery, and Reviews—so visitors can quickly understand who we are, what we do, and see real-world examples of our work.
-
-Key interactions are simple: every page should make it effortless for a visitor to call me or send a message without hunting for the details. A persistent “Call / Message” button or sticky contact bar would be ideal.
-
-You will handle everything from visual design and responsive layout to domain setup and hosting, so once the project is complete the site is live and fully operational. Please build on a user-friendly platform (WordPress, Webflow, or a comparable CMS) so I can update text and photos myself later.
-
-Deliverables
-• Fully designed and responsive website with the six pages listed above  
-• Integrated click-to-call and contact-form functionality tested on mobile and desktop  
-• Hosting and domain configuration, with SSL enabled  
-• A brief hand-off guide or screencast showing how I can update content on my own
-
-I’ll provide logos, copy, and any specific images you need as soon as we start. Let me know your preferred platform, estimated timeline, and any questions you have so we can get moving quickly.</description></item>
 <item><title>Full-Stack Engineer + Client-Facing Meeting </title><link>https://www.freelancer.com/projects/web-development/Full-Stack-Engineer-Client-Facing</link><guid isPermaLink="false">freelancer:40837552</guid><pubDate>Thu, 26 Nov 2026 19:19:23 GMT</pubDate><description>15-25 USD/hr | About Us
 We are an outsourcing software development team working on the job platforms, delivering high-quality solutions for multiple client projects. Our focus is on efficiency, professionalism, and maintaining strong client relationships, and we are looking to expand our team to manage client interactions more effectively.
 Requirements
