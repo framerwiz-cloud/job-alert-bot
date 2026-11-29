@@ -3,6 +3,45 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build Gym Website and CRM</title><link>https://www.freelancer.com/projects/web-development/Build-Gym-Website-CRM</link><guid isPermaLink="false">freelancer:40841877</guid><pubDate>Sun, 29 Nov 2026 19:11:01 GMT</pubDate><description>250-750 USD | Project Overview
+I will design and build a modern, mobile-friendly website for your gym, with a built-in CRM that lets you sell memberships online and manage every lead and member from one dashboard, for a fixed price of $500.
+• Prepared for: [Client Name]
+• Prepared by: [Your Name]
+• Project: Gym / sports services website + CRM
+• Estimated delivery: 4 to 5 weeks from kickoff
+Understanding Your Needs
+A gym grows when it turns visitors into trial members, trial members into paying members, and paying members into long-term ones. Most gyms lose revenue in the gaps: leads tracked in WhatsApp chats, memberships tracked in spreadsheets, and renewals nobody remembers to follow up.
+This project closes those gaps with two connected parts:
+• A high-converting public website that presents your gym, classes, trainers and prices, and captures leads and sign-ups around the clock.
+• A CRM and admin dashboard that keeps every lead, member, membership, payment and attendance record in one place, with automatic reminders.
+Scope of Work: Public Website
+A fully responsive website (mobile, tablet, desktop) with these pages and features:
+• Home: hero section, key offers, social proof, clear call-to-action buttons.
+• About / Facilities: gym story, equipment, photo gallery.
+• Classes and Schedule: weekly timetable with filters by class type, trainer and day.
+• Trainers: profile cards with specialties and bios.
+• Memberships and Pricing: plan comparison with a sign-up button on each plan.
+• Online Registration: member sign-up form and free-trial booking form, feeding straight into the CRM.
+• Contact: form, map, opening hours, WhatsApp / phone quick-contact buttons.
+• Blog / News (basic): a simple page type for tips and announcements.
+• SEO foundation: clean page structure, meta tags, sitemap, fast loading, Google Analytics setup.
+Scope of Work: CRM and Admin Dashboard
+A secure, role-based admin area (owner, manager, front-desk staff) with these modules:
+• Lead management: every website form lands here automatically. Track leads by stage (New, Contacted, Trial Booked, Joined, Lost) with notes and follow-up dates.
+• Member profiles: contact details, plan, start and end dates, payment history, attendance history, notes.
+• Membership and plan management: create plans, assign and renew them, freeze or cancel, and see who is about to expire.
+• Attendance / check-in: simple manual or QR check-in, with visit history per member.
+• Payments tracking: record payments, outstanding balances and invoices per member.
+• Class and trainer scheduling: manage the timetable shown on the website from one place.
+• Automated reminders: SMS or email for expiring memberships, missed visits, trial follow-ups and birthdays (provider fees paid by the client).
+• Reports dashboard: new leads, conversion rate, active members, monthly revenue, expiring memberships, and a CSV export.
+Design and Technology
+The site will look like a fitness brand, not a template: bold typography, strong photography, and a layout built to push visitors toward booking a trial or joining.
+• Design: custom UI matched to your logo and colors, mobile-first, with RTL and multi-language support if needed.
+• Performance: optimized images and code, targeting a 90+ Google PageSpeed score on mobile.
+• Security: HTTPS, hashed passwords, role-based access, input validation and regular backups.
+• Stack: a modern, maintainable stack (React / Next.js front end, Node.js or Django back end, PostgreSQL database), deployed on reliable hosting. I will confirm the final choice with you before development starts.
+• Ownership: you receive the full source code and all credentials. No lock-in.</description></item>
 <item><title>Lead-Generating Website &amp; Social Setup</title><link>https://www.freelancer.com/projects/web-development/Lead-Generating-Website-Social-Setup</link><guid isPermaLink="false">freelancer:40841836</guid><pubDate>Sun, 29 Nov 2026 18:32:14 GMT</pubDate><description>20-250 GBP | I run a local service business (driveways and patios/landscaping and need a simple but effective online presence whose only job is to turn visitors into enquiries.  
 
 Website  
@@ -708,23 +747,6 @@ Acceptance criteria
 3. Extensibility: modular codebase making it easy to add future categories beyond website and store development.  
 
 If you’ve built similar multi-sided platforms or large-scale e-commerce sites using stacks like React, Next.js, Node, Django, or Laravel, let’s talk details and timelines.</description></item>
-<item><title>Client-Focused Freelance Marketplace Website</title><link>https://www.freelancer.com/projects/html/Client-Focused-Freelance-Marketplace</link><guid isPermaLink="false">freelancer:40835875</guid><pubDate>Fri, 27 Nov 2026 09:43:03 GMT</pubDate><description>250-750 CAD | I’m launching a web platform that lets clients post a task, collect offers from vetted freelancers, and release payment only after they approve the finished work. Phase-one is strictly client-facing, so every screen, flow, and call-to-action must speak to someone who wants to hire talent—freelancer self-service can wait until later iterations.
-
-Your assignment covers the full build:
-
-• UX/UI: clean, modern, responsive pages for account creation, project posting (budget, timeline, brief), and an offers dashboard where incoming proposals can be compared at a glance.  
-• Core logic: secure login, project database, real-time offer feed, basic messaging thread per job, and an escrow-style payment trigger that releases funds only on client approval.  
-• Admin tools: moderation panel to view projects, inject offers manually when needed, and handle dispute or refund actions.  
-• Tech stack: I’m open, though a popular combo such as React or Vue on the front end with Node, Laravel, or Django on the back adds long-term flexibility. Please suggest what you do best and why.  
-• Compliance: GDPR-ready data handling, Stripe or PayPal integration, HTTPS, and a straightforward privacy/terms generator.
-
-Acceptance criteria  
-1. A new client, using only a browser, can register, post a job, and see at least one test offer without staff intervention.  
-2. Funds held in escrow cannot be released until the “Approve work” button is clicked.  
-3. Pages load in under three seconds on standard 4G per Lighthouse tests.  
-4. All copy and UI elements are English-ready and stored for easy localisation later.
-
-Hand over clean, documented code in a Git repo plus a brief deployment guide (Docker or standard VPS). Once these boxes are ticked, milestones close and payment is cleared.</description></item>
 <item><title>Full-Stack Engineer + Client-Facing Meeting </title><link>https://www.freelancer.com/projects/web-development/Full-Stack-Engineer-Client-Facing</link><guid isPermaLink="false">freelancer:40837552</guid><pubDate>Thu, 26 Nov 2026 19:19:23 GMT</pubDate><description>15-25 USD/hr | About Us
 We are an outsourcing software development team working on the job platforms, delivering high-quality solutions for multiple client projects. Our focus is on efficiency, professionalism, and maintaining strong client relationships, and we are looking to expand our team to manage client interactions more effectively.
 Requirements
