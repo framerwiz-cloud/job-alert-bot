@@ -3,6 +3,24 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Bold Construction Quote Website</title><link>https://www.freelancer.com/projects/web-development/Bold-Construction-Quote-Website</link><guid isPermaLink="false">freelancer:40841733</guid><pubDate>Sun, 29 Nov 2026 16:53:45 GMT</pubDate><description>250-750 CAD | I run a three-man crew that focuses on home additions &amp; renovations as well as repairs and other small building projects. To reach more local homeowners I need a rugged, construction-themed website that shows off our workmanship and funnels visitors into a detailed quote request.
+
+The visual tone has to feel solid and hands-on—strong typography, earth-tone accents, job-site photos—yet still load fast and read well on phones. Clear navigation is essential: a hero section that tells our story, dedicated pages for the two service lines, an image gallery, and an about-us section that highlights our small-team advantage.
+
+Driving quote enquiries is the core feature. The “Request a Quote” form must collect:
+• Name, phone number, and email  
+• Project type, location, and preferred start date  
+• Project description, budget range, and photo uploads  
+
+Submissions should arrive in my inbox and be saved in the site’s back-end for easy follow-up.
+
+Deliverables
+• Responsive website in the bold, rugged style described  
+• Fully functional quote form with validation, spam protection, email alerts, and admin storage  
+• Basic on-page SEO setup and meta data placeholders  
+• Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
+
+The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
 <item><title>Divi WooCommerce Drop-Ship API Integration</title><link>https://www.freelancer.com/projects/api-integration/Divi-WooCommerce-Drop-Ship-API</link><guid isPermaLink="false">freelancer:40841719</guid><pubDate>Sun, 29 Nov 2026 16:37:30 GMT</pubDate><description>250-750 GBP | I’ve built a WooCommerce storefront with Divi Builder 5 and now need the REST API connection configured so my print-on-demand supplier’s catalogue flows straight into the site and orders are sent back to them automatically.
 
 Here’s the exact flow I’m after  
@@ -679,16 +697,6 @@ Responsibilities include developing the website structure and functionality, imp
 The ideal candidate should have strong experience in e-commerce website development, frontend and backend technologies, database management, and API integrations. Experience with platforms such as WooCommerce, Shopify, Magento, or PrestaShop is highly desirable.
 
 Please share examples of e-commerce websites you have built and briefly describe your preferred development approach and technical expertise.</description></item>
-<item><title>Packages Delivery Web App</title><link>https://www.freelancer.com/projects/php/Packages-Delivery-Web-App</link><guid isPermaLink="false">freelancer:40838244</guid><pubDate>Fri, 27 Nov 2026 06:46:23 GMT</pubDate><description>250-750 USD | I’m setting up a same-day courier service for small packages and documents and need a straightforward digital ordering tool. Customers must be able to open a web page or mobile app, type the pickup and drop-off addresses, add contact details, hit “Send,” and instantly create a delivery request.  
-
-On my side, the request should land in a simple dashboard (or even an email feed at first) where I can view job details, assign a driver, and mark each stage as accepted, picked up, and delivered. Any modern stack you’re comfortable with is fine—React, Flutter, Laravel, Node, or similar—as long as the code is clean and the form loads quickly on both desktop and phone screens.
-
-Deliverables  
-• Customer-facing form that captures pickup &amp; delivery addresses plus phone/email  
-• Basic admin view for incoming orders with status toggles  
-• Installation instructions (or a quick screen share) so I can deploy it on my hosting plan
-
-If you’ve built something similar, please mention the tech you used and how long it took—reusing proven modules is a bonus. Let me know your timeline and I’ll get you the branding assets right away.</description></item>
 <item><title>Full-Stack Engineer + Client-Facing Meeting </title><link>https://www.freelancer.com/projects/web-development/Full-Stack-Engineer-Client-Facing</link><guid isPermaLink="false">freelancer:40837552</guid><pubDate>Thu, 26 Nov 2026 19:19:23 GMT</pubDate><description>15-25 USD/hr | About Us
 We are an outsourcing software development team working on the job platforms, delivering high-quality solutions for multiple client projects. Our focus is on efficiency, professionalism, and maintaining strong client relationships, and we are looking to expand our team to manage client interactions more effectively.
 Requirements
