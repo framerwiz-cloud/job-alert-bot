@@ -58,34 +58,6 @@ Here is how I would like you to approach it:
 • Document what you changed so I can maintain the site confidently going forward.  
 
 Acceptance criteria: the same page layout, assets, and URLs must load identically for every tester I provide, across multiple sessions and devices. Once that is proven, the job is finished.</description></item>
-<item><title>Refractory Services Website Build</title><link>https://www.freelancer.com/projects/web-design/Refractory-Services-Website-Build</link><guid isPermaLink="false">freelancer:40843403</guid><pubDate>Mon, 30 Nov 2026 16:07:40 GMT</pubDate><description>250-750 USD | I need a clean, modern website that lets prospects quickly understand who we are, what we do, and why they can trust us with their refractory needs. When visitors land on the site, their first objective should be to explore our inspection, installation, and repair expertise, then reach out through a prominent contact form or direct-to-email link.
-
-Core content
-• Overview of our refractory inspections, refractory installation and repairs, maintenance and emergency services, contractor surveillance, QC contractor vetting, and training / installation-qualification testing.  
-• An “About” section that showcases our team’s experience and past project highlights.  
-• Easy-to-find phone number and clickable email link, plus a short request-for-quote form that feeds directly to our inbox.
-
-Functionality &amp; design
-The site must be intuitive on mobile and desktop, load quickly, and be straightforward for us to update in-house. I’m open to WordPress, Webflow, or another mainstream CMS—whichever you feel best suits fast loading, security, and simple content edits. Basic on-page SEO, responsive layout, and clear call-to-action buttons are expected.
-
-Deliverables
-1. Wireframe or mock-up for approval  
-2. Fully developed responsive site on chosen CMS  
-3. Contact form routing to our email  
-4. Service pages populated with copy you can draft from bullet points I’ll supply  
-5. One round of revisions after first build  
-6. Walk-through or short guide on how we can edit pages ourselves
-
-Acceptance criteria
-• All listed services have individual or clearly delineated sections.  
-• Site passes Google Mobile-Friendly test and loads in under 3 s on standard broadband.  
-• Contact form delivers reliably to our designated address.
-
-When you apply, include a detailed project proposal outlining your recommended platform, timeline, and milestone breakdown so I can see exactly how you’ll take the site from concept to launch. Links to 2-3 comparable builds are helpful but not mandatory; the step-by-step plan is most important to me.
-
-Trying to appeal to plants, refinery’s, small businesses that use refractory 
-
-Must be editable to be able to expand with the company</description></item>
 <item><title>WordPress AI Assistant Integration</title><link>https://www.freelancer.com/projects/php/WordPress-Assistant-Integration</link><guid isPermaLink="false">freelancer:40843295</guid><pubDate>Mon, 30 Nov 2026 14:51:59 GMT</pubDate><description>250-750 USD | I need an AI-powered chat assistant added to my WordPress site so visitors can ask questions and get instant, accurate answers. The assistant must draw information from two sources: everything already published on the site (pages and blog posts) and a concise FAQ document that I will supply. Whenever the bot genuinely does not have an answer, it should clearly say so and point the visitor toward the most relevant pages instead of pushing them to email or a form.  
 
 Please handle the full setup: selecting or configuring the most suitable WordPress-compatible AI plugin (OpenAI, GPT-based, or similar), connecting it to the content sources mentioned, styling the widget so it matches my existing theme, and testing to be sure responses remain on-brand and helpful. I also have a handful of outdated images that need swapping for new ones while you are already working in the media library.  
@@ -837,6 +809,95 @@ Acceptance criteria
 • No broken links, missing images, or layout issues across major browsers.
 
 If you have a portfolio of Shopify fashion or gaming-inspired stores, I’d love to see it. Let’s give Protest This! merch the polished storefront it deserves.</description></item>
+<item><title>B2B SaaS Partner Referral System</title><link>https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix</link><guid isPermaLink="false">freelancer:40840588</guid><pubDate>Sat, 28 Nov 2026 20:48:07 GMT</pubDate><description>250-750 CAD | We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.
+
+The program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.
+
+The objective is to develop a user-friendly, automated and scalable referral program with minimal administrative involvement.
+
+Scope of Work
+
+Create a public-facing referral program landing page.
+
+Integrate a referral program section within the existing professional dashboard.
+
+Develop a referral partner registration and agreement acceptance process.
+
+Generate unique referral links for participating professionals.
+
+Enable manual referral submissions.
+
+Develop automated referral tracking and attribution.
+
+Integrate with existing Stripe subscription and payment services.
+
+Automate recurring commission calculations.
+
+Develop a referral dashboard displaying referral activity, earnings and payment history.
+
+Develop an administrative section to manage referrals, commissions and payment approvals.
+
+Implement automated email notifications.
+
+Provide commission reporting and export capabilities.
+
+Implement safeguards against duplicate referrals and program misuse.
+
+Complete testing, documentation and production deployment.
+
+Existing Technology Stack
+
+React, TypeScript and Vite
+
+NestJS
+
+PostgreSQL and Drizzle ORM
+
+Stripe
+
+DigitalOcean
+
+Cloudflare
+
+Project Requirements
+
+Integration with the existing platform and database.
+
+Configurable commission structure.
+
+Automated tracking and commission calculations.
+
+Manual commission payment approval and processing.
+
+Secure and responsive design.
+
+Minimal ongoing administrative requirements.
+
+No unnecessary third-party subscription costs.
+
+Complete source code and technical documentation.
+
+30-day post-deployment defect support.
+
+Proposal Requirements
+
+Interested developers are requested to provide:
+
+Fixed-price quotation.
+
+Estimated development hours.
+
+Estimated completion timeline.
+
+Relevant development experience.
+
+Examples of similar referral or affiliate programs.
+
+Details of any additional software or recurring costs.
+
+Further functional and technical requirements will be provided to shortlisted developers.
+
+We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
