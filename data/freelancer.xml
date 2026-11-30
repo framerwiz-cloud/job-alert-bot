@@ -3,6 +3,24 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Polish WordPress Flooring Website for Leads</title><link>https://www.freelancer.com/projects/seo/Polish-WordPress-Flooring-Website-for</link><guid isPermaLink="false">freelancer:40843479</guid><pubDate>Mon, 30 Nov 2026 17:05:01 GMT</pubDate><description>250-750 USD | I need a WordPress developer to improve the website of a small Dutch flooring company. They lay laminate and PVC floors and renovate stairs, and the whole point of the site is to get people to ask for a free quote.
+
+Right now the site feels like an unfinished template. The phone link dials a placeholder number, the email link goes to a fake template address, the Instagram icon is labeled "Twitter", some menu items and buttons go nowhere, and the testimonials are fake (just "Client Name" and stock photos). The page title and meta description are also missing, images have no alt text, and there's a Facebook Pixel with no real ID.
+
+What I'd like done:
+- fix all the broken links and contact details and remove the leftover template stuff
+- add a before/after project gallery and a few trust blocks (warranty, how it works, service areas, FAQ)
+- add an indicative prices block (I'll send you the exact prices and photos)
+- put a quote request form and a WhatsApp button right on the homepage
+- basic SEO: proper titles, meta descriptions, alt texts, separate pages for each service
+- add a privacy policy and a cookie consent banner (GDPR)
+- check mobile view and speed
+
+The conditions are simple and fair. Budget is $300-450 fixed price, and I'm open to a fair offer if your scope is clear. I'd like to finish in about 7-10 days. Payment is split into milestones, so you get paid as each part is done, and I release every milestone quickly after I check it (within 24 hours). I'll send all the texts, photos and prices upfront and answer your questions fast, so you won't be waiting on me. If we work well together, there's regular paid work after this: updates, new pages, and maintenance for the site and for a few other WordPress projects I run. I'll leave a detailed 5-star review for good work.
+
+One important thing: for security reasons, you'll work only on a local copy of the site (Local WP or XAMPP). I won't give access to the live site. Before starting, please send a screenshot of the site running locally. I'll send you a backup and help if you get stuck with the setup.
+
+In your proposal, please tell me which of these you can do, how long it'll take, and the price. Examples of your previous WordPress work would be great too.</description></item>
 <item><title>Fix Random Page Variations Issue</title><link>https://www.freelancer.com/projects/wordpress/Fix-Random-Page-Variations-Issue</link><guid isPermaLink="false">freelancer:40843446</guid><pubDate>Mon, 30 Nov 2026 16:36:31 GMT</pubDate><description>250-750 USD | When anyone opens https://classassignmenthelp.com the site behaves like a chameleon—design, text, even entire files change from one visitor to the next. I have seen pages render perfectly for me, yet when I send the same link to friends (no VPN, same region) they end up on what looks like a completely different installation.  
 
 I am on shared hosting with cPanel and the project was built in Laravel. Because the problem seems tied to the current stack (Laravel + Composer), I am open to a clean WordPress replacement if that proves to be the most reliable fix—but first I need clear answers on why these inconsistencies exist and a solid, working solution.  
@@ -898,78 +916,6 @@ Ideal Skills and Experience:
 - Knowledge of live price updates in e-commerce contexts
 
 Please provide relevant experience in your bids.</description></item>
-<item><title>Shopify &amp; WooCommerce Store Development</title><link>https://www.freelancer.com/projects/shopify-site/Shopify-WooCommerce-Store-Development</link><guid isPermaLink="false">freelancer:40840442</guid><pubDate>Sat, 28 Nov 2026 18:08:01 GMT</pubDate><description>1500-3000 USD | Shopify &amp; WordPress E-commerce Website Developer Needed
-
-Project Type:  Fixed-price  
-Budget: $1,500–$3,000 USD  
-Experience Level: Intermediate to Expert  
-Location: Remote – Worldwide
-
- Project Overview
-
-I'm looking for an experienced e-commerce website developer to build a new, professional online store using Shopify and WordPress/WooCommerce.
-
-The goal is to create a modern, attractive, user-friendly e-commerce website that works smoothly across desktop, tablet, and mobile devices.
-
-I'm interested in working with a developer who has practical experience building e-commerce websites and can recommend the most suitable technical approach for the project.
-
- Scope of Work
-
-The selected developer will be responsible for:
-
-- Building and configuring an e-commerce website.
-- Developing a clean, modern, and responsive design.
-- Setting up product pages, categories, and product collections.
-- Implementing shopping cart and checkout functionality.
-- Integrating suitable payment gateways.
-- Configuring shipping and tax settings as required.
-- Setting up basic inventory and order management.
-- Optimizing website speed and performance.
-- Implementing basic on-page SEO.
-- Testing the website before launch.
-- Providing basic documentation and handover instructions.
-
- Required Skills
-
-- Shopify development and customization.
-- WordPress and WooCommerce development.
-- HTML, CSS, JavaScript, and PHP.
-- E-commerce website design.
-- Payment gateway integration.
-- Responsive web development.
-- Website performance optimization.
-- Basic SEO and security practices.
-
- Ideal Candidate
-
-I'm looking for someone who:
-
-- Has completed multiple e-commerce website projects.
-- Can provide examples of previous Shopify or WooCommerce work.
-- Understands the complete e-commerce development process.
-- Communicates clearly and provides regular progress updates.
-- Can work independently and meet agreed deadlines.
-- Can recommend practical solutions when technical decisions arise.
-
- Budget and Engagement
-
-The project budget is $1,500–$3,000 USD, depending on the proposed scope, experience, and technical approach.
-
-Please provide an estimated timeline and a breakdown of the work involved.
-
- How to Apply
-
-When submitting your proposal, please include:
-
-1. A brief introduction about your e-commerce development experience.
-2. Links to two or three relevant Shopify or WooCommerce websites you've developed.
-3. Which platform you recommend for this project and why.
-4. Your estimated project timeline.
-5. Your proposed price and what it includes.
-
-I'm looking for a reliable developer who may also be interested in future e-commerce development and maintenance projects.
-
-I look forward to reviewing your proposals.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
