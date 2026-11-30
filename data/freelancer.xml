@@ -13,17 +13,6 @@ Deliverables
 • Product configurator reflecting colours, materials, style and size with dynamic sample images  
 • Secure order flow, confirmation email, and simple dashboard for order management  
 • Clear hand-off: source code, setup instructions, and any API keys or environment variables needed</description></item>
-<item><title>Business Showcase Website Creation</title><link>https://www.freelancer.com/projects/cms/Business-Showcase-Website-Creation-40843702</link><guid isPermaLink="false">freelancer:40843702</guid><pubDate>Mon, 30 Nov 2026 20:18:33 GMT</pubDate><description>250-750 CAD | I want a clean, modern site vitrine whose single goal is to present my services and make my contact details impossible to miss. The current idea is straightforward: responsive design, fast load times, easy navigation and a small-scale CMS (WordPress, Webflow or an equally intuitive alternative) so I can update text and images myself later on.  
-
-What matters most is clarity: each service needs its own section, and the phone number, email and contact form must stay visible on every page without feeling intrusive. A simple but elegant layout, professional typography and subtle animation are welcome, provided they keep the focus on the content.  
-
-Deliverable checklist  
-• Fully functional website uploaded to my hosting and linked to my domain  
-• CMS access with instructions for basic edits (adding text, swapping images)  
-• Contact form tested and working with my email address  
-• Basic on-page SEO (titles, meta descriptions, alt tags) so search engines can understand the site  
-
-Once you have a draft ready, I will supply the final wording and any additional images; you handle the integration and a short revision round so everything aligns with my branding. Let’s keep the project lean, clear and ready to launch quickly.</description></item>
 <item><title>Mindful Content Creator and VA</title><link>https://www.freelancer.com/projects/content-creation/Mindful-Content-Creator</link><guid isPermaLink="false">freelancer:40843498</guid><pubDate>Mon, 30 Nov 2026 17:19:13 GMT</pubDate><description>20-250 GBP | Hi there - I'm the owner of The Mindful Life Coach UK and I'm currently preparing to launch my new website, build my social media presence and attract more leads.
 
 I'm looking for a creative Virtual Assistant who understands the mindfulness, wellbeing and personal development industry and can help me create engaging Instagram content and optimise blogs I have already created on my website. 
@@ -890,6 +879,20 @@ Details of any additional software or recurring costs.
 Further functional and technical requirements will be provided to shortlisted developers.
 
 We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
+<item><title>Wordpress Site for Precious Metals Sales</title><link>https://www.freelancer.com/projects/api-integration/Wordpress-Site-for-Precious-Metals</link><guid isPermaLink="false">freelancer:40840541</guid><pubDate>Sat, 28 Nov 2026 19:57:27 GMT</pubDate><description>100-100000 USD | I'm seeking an experienced WordPress developer to set up an API plugin for a tour vendor, enabling third-party shipping and purchasing. 
+
+Key Requirements:
+- Integrate a payment system for check transactions (no credit cards).
+- Allow customers to send a bank wire or e-check after ordering.
+- Set up live metal prices that update automatically for order calculations.
+
+Ideal Skills and Experience:
+- Strong WordPress development expertise
+- Experience with API integration
+- Familiarity with payment systems, particularly for check transactions
+- Knowledge of live price updates in e-commerce contexts
+
+Please provide relevant experience in your bids.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
