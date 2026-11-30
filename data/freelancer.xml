@@ -4,6 +4,15 @@
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
 <item><title>E-Commerce Setup and Marketing for Personal Trainer Business Course</title><link>https://www.freelancer.com/projects/ecommerce/Commerce-Setup-Marketing-for-Personal</link><guid isPermaLink="false">freelancer:40843552</guid><pubDate>Mon, 30 Nov 2026 22:52:40 GMT</pubDate><description>150-300 USD | We are seeking an e-commerce and marketing team to establish an online store and market our eight-week Personal Trainer's Business Blueprint, a NASM-approved program that helps certified personal trainers build the business skills needed to attract and retain clients. The program is offered as a Self-Paced Workbook and as an Interactive Eight-Week Course with weekly videos, homework, and live group meetings, and course content is already developed. We need help setting up the e-commerce platform, creating marketing campaigns and sales funnels for both versions, and generating sales, with a focus on reaching newer certified personal trainers. Ideal candidates have experience selling online educational products and marketing to fitness professionals. This project is needed as soon as possible.</description></item>
+<item><title>Custom Shoe Store Website Build</title><link>https://www.freelancer.com/projects/web-development/Custom-Shoe-Store-Website-Build</link><guid isPermaLink="false">freelancer:40843724</guid><pubDate>Mon, 30 Nov 2026 20:31:27 GMT</pubDate><description>250-750 CAD | I need a clean, responsive website that lets shoppers see available custom shoes and pay through Wise or paypal.
+
+Wise and paypal will be the only checkout option for now, so the build has to follow Wise’s payment-link or API guidelines end-to-end—order total calculation, currency handling, and confirmation pages included. An admin area where I can update style options, upload new sample photos, and track orders is also required.  
+
+Deliverables  
+• Fully functional website (desktop &amp; mobile) connected to Wise and paypal also stripe 
+• Product configurator reflecting colours, materials, style and size with dynamic sample images  
+• Secure order flow, confirmation email, and simple dashboard for order management  
+• Clear hand-off: source code, setup instructions, and any API keys or environment variables needed</description></item>
 <item><title>Business Showcase Website Creation</title><link>https://www.freelancer.com/projects/cms/Business-Showcase-Website-Creation-40843702</link><guid isPermaLink="false">freelancer:40843702</guid><pubDate>Mon, 30 Nov 2026 20:18:33 GMT</pubDate><description>250-750 CAD | I want a clean, modern site vitrine whose single goal is to present my services and make my contact details impossible to miss. The current idea is straightforward: responsive design, fast load times, easy navigation and a small-scale CMS (WordPress, Webflow or an equally intuitive alternative) so I can update text and images myself later on.  
 
 What matters most is clarity: each service needs its own section, and the phone number, email and contact form must stay visible on every page without feeling intrusive. A simple but elegant layout, professional typography and subtle animation are welcome, provided they keep the focus on the content.  
@@ -881,20 +890,6 @@ Details of any additional software or recurring costs.
 Further functional and technical requirements will be provided to shortlisted developers.
 
 We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
-<item><title>Wordpress Site for Precious Metals Sales</title><link>https://www.freelancer.com/projects/api-integration/Wordpress-Site-for-Precious-Metals</link><guid isPermaLink="false">freelancer:40840541</guid><pubDate>Sat, 28 Nov 2026 19:57:27 GMT</pubDate><description>100-100000 USD | I'm seeking an experienced WordPress developer to set up an API plugin for a tour vendor, enabling third-party shipping and purchasing. 
-
-Key Requirements:
-- Integrate a payment system for check transactions (no credit cards).
-- Allow customers to send a bank wire or e-check after ordering.
-- Set up live metal prices that update automatically for order calculations.
-
-Ideal Skills and Experience:
-- Strong WordPress development expertise
-- Experience with API integration
-- Familiarity with payment systems, particularly for check transactions
-- Knowledge of live price updates in e-commerce contexts
-
-Please provide relevant experience in your bids.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
