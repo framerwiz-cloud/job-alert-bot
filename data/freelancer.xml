@@ -44,24 +44,6 @@ Here’s what a successful hand-off looks like for me:
 Timing and communication matter: I’d like to review an initial homepage concept early, give feedback, and then have the remaining templates built out. Once everything looks right on staging, you’ll migrate it to the live domain during low-traffic hours.
 
 If you have a portfolio of similarly minimal WordPress sites, that will help me choose quickly.</description></item>
-<item><title>Polish WordPress Flooring Website for Leads</title><link>https://www.freelancer.com/projects/seo/Polish-WordPress-Flooring-Website-for</link><guid isPermaLink="false">freelancer:40843479</guid><pubDate>Mon, 30 Nov 2026 17:05:01 GMT</pubDate><description>250-750 USD | I need a WordPress developer to improve the website of a small Dutch flooring company. They lay laminate and PVC floors and renovate stairs, and the whole point of the site is to get people to ask for a free quote.
-
-Right now the site feels like an unfinished template. The phone link dials a placeholder number, the email link goes to a fake template address, the Instagram icon is labeled "Twitter", some menu items and buttons go nowhere, and the testimonials are fake (just "Client Name" and stock photos). The page title and meta description are also missing, images have no alt text, and there's a Facebook Pixel with no real ID.
-
-What I'd like done:
-- fix all the broken links and contact details and remove the leftover template stuff
-- add a before/after project gallery and a few trust blocks (warranty, how it works, service areas, FAQ)
-- add an indicative prices block (I'll send you the exact prices and photos)
-- put a quote request form and a WhatsApp button right on the homepage
-- basic SEO: proper titles, meta descriptions, alt texts, separate pages for each service
-- add a privacy policy and a cookie consent banner (GDPR)
-- check mobile view and speed
-
-The conditions are simple and fair. Budget is $300-450 fixed price, and I'm open to a fair offer if your scope is clear. I'd like to finish in about 7-10 days. Payment is split into milestones, so you get paid as each part is done, and I release every milestone quickly after I check it (within 24 hours). I'll send all the texts, photos and prices upfront and answer your questions fast, so you won't be waiting on me. If we work well together, there's regular paid work after this: updates, new pages, and maintenance for the site and for a few other WordPress projects I run. I'll leave a detailed 5-star review for good work.
-
-One important thing: for security reasons, you'll work only on a local copy of the site (Local WP or XAMPP). I won't give access to the live site. Before starting, please send a screenshot of the site running locally. I'll send you a backup and help if you get stuck with the setup.
-
-In your proposal, please tell me which of these you can do, how long it'll take, and the price. Examples of your previous WordPress work would be great too.</description></item>
 <item><title>Fix Random Page Variations Issue</title><link>https://www.freelancer.com/projects/wordpress/Fix-Random-Page-Variations-Issue</link><guid isPermaLink="false">freelancer:40843446</guid><pubDate>Mon, 30 Nov 2026 16:36:31 GMT</pubDate><description>250-750 USD | When anyone opens https://classassignmenthelp.com the site behaves like a chameleon—design, text, even entire files change from one visitor to the next. I have seen pages render perfectly for me, yet when I send the same link to friends (no VPN, same region) they end up on what looks like a completely different installation.  
 
 I am on shared hosting with cPanel and the project was built in Laravel. Because the problem seems tied to the current stack (Laravel + Composer), I am open to a clean WordPress replacement if that proves to be the most reliable fix—but first I need clear answers on why these inconsistencies exist and a solid, working solution.  
@@ -854,6 +836,95 @@ Acceptance criteria
 • No broken links, missing images, or layout issues across major browsers.
 
 If you have a portfolio of Shopify fashion or gaming-inspired stores, I’d love to see it. Let’s give Protest This! merch the polished storefront it deserves.</description></item>
+<item><title>B2B SaaS Partner Referral System</title><link>https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix</link><guid isPermaLink="false">freelancer:40840588</guid><pubDate>Sat, 28 Nov 2026 20:48:07 GMT</pubDate><description>250-750 CAD | We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.
+
+The program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.
+
+The objective is to develop a user-friendly, automated and scalable referral program with minimal administrative involvement.
+
+Scope of Work
+
+Create a public-facing referral program landing page.
+
+Integrate a referral program section within the existing professional dashboard.
+
+Develop a referral partner registration and agreement acceptance process.
+
+Generate unique referral links for participating professionals.
+
+Enable manual referral submissions.
+
+Develop automated referral tracking and attribution.
+
+Integrate with existing Stripe subscription and payment services.
+
+Automate recurring commission calculations.
+
+Develop a referral dashboard displaying referral activity, earnings and payment history.
+
+Develop an administrative section to manage referrals, commissions and payment approvals.
+
+Implement automated email notifications.
+
+Provide commission reporting and export capabilities.
+
+Implement safeguards against duplicate referrals and program misuse.
+
+Complete testing, documentation and production deployment.
+
+Existing Technology Stack
+
+React, TypeScript and Vite
+
+NestJS
+
+PostgreSQL and Drizzle ORM
+
+Stripe
+
+DigitalOcean
+
+Cloudflare
+
+Project Requirements
+
+Integration with the existing platform and database.
+
+Configurable commission structure.
+
+Automated tracking and commission calculations.
+
+Manual commission payment approval and processing.
+
+Secure and responsive design.
+
+Minimal ongoing administrative requirements.
+
+No unnecessary third-party subscription costs.
+
+Complete source code and technical documentation.
+
+30-day post-deployment defect support.
+
+Proposal Requirements
+
+Interested developers are requested to provide:
+
+Fixed-price quotation.
+
+Estimated development hours.
+
+Estimated completion timeline.
+
+Relevant development experience.
+
+Examples of similar referral or affiliate programs.
+
+Details of any additional software or recurring costs.
+
+Further functional and technical requirements will be provided to shortlisted developers.
+
+We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
