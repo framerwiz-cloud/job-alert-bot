@@ -800,29 +800,95 @@ Notes
 
 Open to starting with Project 1 and moving to Project 2 afterwards, or working on both together
 Ongoing maintenance support after launch is a plus</description></item>
-<item><title>Shopify Game-Merch Store Revamp</title><link>https://www.freelancer.com/projects/branding/Shopify-Game-Merch-Store-Revamp</link><guid isPermaLink="false">freelancer:40840754</guid><pubDate>Sun, 29 Nov 2026 01:28:39 GMT</pubDate><description>250-750 CAD | My Shopify shop sells branded clothing and accessories tied to my upcoming mobile game, Protest This!  The current template feels generic and doesn’t capture the energy of the brand, so I want a fresh visual overhaul that still keeps the buying experience front-and-centre.
+<item><title>B2B SaaS Partner Referral System</title><link>https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix</link><guid isPermaLink="false">freelancer:40840588</guid><pubDate>Sat, 28 Nov 2026 20:48:07 GMT</pubDate><description>250-750 CAD | We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.
 
-What I’m after  
-• A clean, modern store design with subtle game elements woven in—think tasteful nods to the characters or protest theme rather than loud, comic-style art.  
-• A completely re-imagined landing page that immediately steers visitors toward shopping our clothing and merch. Strong hero section, clear categories, fast product access, and crisp “Add to Cart” calls are essential.  
-• Matching product-page layouts that echo the new landing-page style: consistent typography, refined colour palette, smarter image galleries, trust badges, and prominent sizing/fit info.
+The program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.
 
-Scope of work  
-You’ll redesign the landing and product pages—structure, visuals, and any Shopify Liquid/CSS tweaks—while keeping menus, cart, and checkout functional. I’m open to using an upgraded Shopify theme or customising the current one if it meets performance best practices. Responsive behaviour must be flawless on both mobile and desktop.
+The objective is to develop a user-friendly, automated and scalable referral program with minimal administrative involvement.
 
-Deliverables  
-1. High-fidelity mock-ups (Figma, XD, or similar) covering the landing page plus at least one clothing and one accessory product page.  
-2. Implementation of approved designs within Shopify, including any custom Liquid, CSS, or theme-editor settings.  
-3. Brief style guide (colours, fonts, spacing rules) so I can maintain consistency as the catalog grows.  
-4. Post-launch check to verify speed, layout integrity, and that the path to purchase remains frictionless.
+Scope of Work
 
-Acceptance criteria  
-• Landing page loads under 3 s on mobile, Core Web Vitals in the green.  
-• Visual style aligns with the game’s brand yet feels like a premium streetwear shop.  
-• All primary CTAs (“Shop Now”, size selection, checkout) visibly above the fold or one scroll.  
-• No broken links, missing images, or layout issues across major browsers.
+Create a public-facing referral program landing page.
 
-If you have a portfolio of Shopify fashion or gaming-inspired stores, I’d love to see it. Let’s give Protest This! merch the polished storefront it deserves.</description></item>
+Integrate a referral program section within the existing professional dashboard.
+
+Develop a referral partner registration and agreement acceptance process.
+
+Generate unique referral links for participating professionals.
+
+Enable manual referral submissions.
+
+Develop automated referral tracking and attribution.
+
+Integrate with existing Stripe subscription and payment services.
+
+Automate recurring commission calculations.
+
+Develop a referral dashboard displaying referral activity, earnings and payment history.
+
+Develop an administrative section to manage referrals, commissions and payment approvals.
+
+Implement automated email notifications.
+
+Provide commission reporting and export capabilities.
+
+Implement safeguards against duplicate referrals and program misuse.
+
+Complete testing, documentation and production deployment.
+
+Existing Technology Stack
+
+React, TypeScript and Vite
+
+NestJS
+
+PostgreSQL and Drizzle ORM
+
+Stripe
+
+DigitalOcean
+
+Cloudflare
+
+Project Requirements
+
+Integration with the existing platform and database.
+
+Configurable commission structure.
+
+Automated tracking and commission calculations.
+
+Manual commission payment approval and processing.
+
+Secure and responsive design.
+
+Minimal ongoing administrative requirements.
+
+No unnecessary third-party subscription costs.
+
+Complete source code and technical documentation.
+
+30-day post-deployment defect support.
+
+Proposal Requirements
+
+Interested developers are requested to provide:
+
+Fixed-price quotation.
+
+Estimated development hours.
+
+Estimated completion timeline.
+
+Relevant development experience.
+
+Examples of similar referral or affiliate programs.
+
+Details of any additional software or recurring costs.
+
+Further functional and technical requirements will be provided to shortlisted developers.
+
+We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
