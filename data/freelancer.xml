@@ -485,26 +485,6 @@ Deliverables
 • Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
 
 The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
-<item><title>Divi WooCommerce Drop-Ship API Integration</title><link>https://www.freelancer.com/projects/api-integration/Divi-WooCommerce-Drop-Ship-API</link><guid isPermaLink="false">freelancer:40841719</guid><pubDate>Sun, 29 Nov 2026 16:37:30 GMT</pubDate><description>250-750 GBP | I’ve built a WooCommerce storefront with Divi Builder 5 and now need the REST API connection configured so my print-on-demand supplier’s catalogue flows straight into the site and orders are sent back to them automatically.
-
-Here’s the exact flow I’m after  
-• JetEngine (or a comparable plugin you recommend) pulls in the supplier’s product names, images and descriptions on a scheduled sync and displays them in Divi-styled blocks.  
-• A single global markup is applied to each imported price before it shows on the front end.  
-• When a shopper checks out, WooCommerce fires the order details to the supplier’s API instantly so the drop-ship fulfilment starts without manual intervention.  
-
-I’ll give you API docs, current WP admin access and the staging URL. Once the integration is live, I’ll still need your help to troubleshoot any hiccups and confirm that webhooks, stock updates and order statuses stay in sync during the first weeks.
-
-APi Doc can be seen at https://docs.sandbox.tradeprint.io/?version=latest
-
-Site Under Construction page and temp Home page set up at printworkuk.com
-
-Essential skills  
-– WordPress + WooCommerce hooks and filters  
-– Divi Builder 5 module templating  
-– JetEngine (Crocoblock) or similar dynamic post tools  
-– REST/JSON authentication, error logging and debugging
-
-Deliverable: a production-ready site with the above flow fully tested and documented so I can maintain it going forward.</description></item>
 <item><title>Shopify Wellness Product Store Setup</title><link>https://www.freelancer.com/projects/shopify-site/Shopify-Wellness-Product-Store-Setup</link><guid isPermaLink="false">freelancer:40841544</guid><pubDate>Sun, 29 Nov 2026 14:16:04 GMT</pubDate><description>30-250 USD | I need a conversion-focused Shopify store built for BumpBan, a health and wellness brand aimed at adults who want everyday self-care products. The objective is straightforward: sell our physical products directly to customers, no pre-orders or enquiry forms—just a smooth path from product page to checkout.
 
 Theme &amp; Branding  
