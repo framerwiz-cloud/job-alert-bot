@@ -513,23 +513,6 @@ Essential skills
 – REST/JSON authentication, error logging and debugging
 
 Deliverable: a production-ready site with the above flow fully tested and documented so I can maintain it going forward.</description></item>
-<item><title>One-Page Ticketing Site with Checkout</title><link>https://www.freelancer.com/projects/web-development/One-Page-Ticketing-Site-with</link><guid isPermaLink="false">freelancer:40841691</guid><pubDate>Sun, 29 Nov 2026 16:13:33 GMT</pubDate><description>30-250 CAD | I need a streamlined, single-page website that mirrors the flow of the Six Flags Canada’s Wonderland “Daily Tickets” screen. Visitors must be able to:
-
-duplicate page basically . Clo.ne page
-
-• browse ticket choices that always carry the same price,  
-• pick their exact visit date from an inline calendar,  
-• add extras—parking passes, meal deals, or any other upsell items I list, and  
-• complete their purchase through an integrated checkout and payment form.
-
-The page has to look clean on mobile and desktop, load quickly, and hand off a clear order summary to the payment gateway (Stripe or a comparable option you recommend). After payment, the customer should receive an email confirmation with the tickets and selected add-ons listed.
-
-Please build the page so I can easily update dates, ticket inventory, and add-on text myself later—WordPress with a lightweight builder, a React/Vue micro-app, or another approach you’re comfortable with is fine as long as editing stays straightforward.
-
-When you reply, let me know:
-• which stack you’d use,  
-• the estimated turnaround time, and  
-• any similar checkout pages you’ve built.</description></item>
 <item><title>Shopify Wellness Product Store Setup</title><link>https://www.freelancer.com/projects/shopify-site/Shopify-Wellness-Product-Store-Setup</link><guid isPermaLink="false">freelancer:40841544</guid><pubDate>Sun, 29 Nov 2026 14:16:04 GMT</pubDate><description>30-250 USD | I need a conversion-focused Shopify store built for BumpBan, a health and wellness brand aimed at adults who want everyday self-care products. The objective is straightforward: sell our physical products directly to customers, no pre-orders or enquiry forms—just a smooth path from product page to checkout.
 
 Theme &amp; Branding  
@@ -911,6 +894,17 @@ To Apply, Please Include:
 5. Your availability for ongoing technical support.
 
 I value reliability, good communication, confidentiality, technical competence, and consistency. I am looking for someone I can build a lasting professional working relationship with.</description></item>
+<item><title>Premium Shopify Homepage Redesign</title><link>https://www.freelancer.com/projects/web-design/Premium-Shopify-Homepage-Redesign-40839799</link><guid isPermaLink="false">freelancer:40839799</guid><pubDate>Sat, 28 Nov 2026 08:03:41 GMT</pubDate><description>250-750 GBP | I want to give our current Shopify store a polished facelift, starting with the homepage. The goal is a premium, elegant aesthetic that instantly feels modern and trustworthy. When visitors arrive, I need our best-selling products to command attention through refined visuals, thoughtful typography, and clean section hierarchy.  
+
+Here’s what I’m after: refresh the layout, fine-tune colours and spacing, tighten up the navigation bar, and adjust any Liquid or CSS so everything loads smoothly on desktop and mobile alike. The existing theme can stay if it works—feel free to customise or recommend lightweight apps that showcase product cards, quick-add buttons, and smooth hover effects without slowing the site down.  
+
+Deliverables will be:  
+• Fully updated homepage with hero, featured product carousel, and re-styled collection blocks  
+• Consistent premium look and feel across banners, buttons, and fonts  
+• Responsive checks on major browsers and devices  
+• Handover notes explaining any theme edits or added sections  
+
+If you’re comfortable refining Shopify themes, manipulating Liquid/CSS, and have an eye for high-end design, I’m ready to get started right away.</description></item>
 <item><title>Portfolio Website Development</title><link>https://www.freelancer.com/projects/graphic-design/Portfolio-Website-Development-40839291</link><guid isPermaLink="false">freelancer:40839291</guid><pubDate>Fri, 27 Nov 2026 21:22:00 GMT</pubDate><description>10-15 GBP/hr | I'm looking for an experienced web developer to create a professional portfolio website. The site will be used to share my creative and professional work, mainly in writing, marketing, and business projects.
 
 Key Requirements:
