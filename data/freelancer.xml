@@ -3,6 +3,27 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Custom E-Commerce Website Build</title><link>https://www.freelancer.com/projects/woocommerce/Custom-Commerce-Website-Build-40842418</link><guid isPermaLink="false">freelancer:40842418</guid><pubDate>Mon, 30 Nov 2026 04:38:25 GMT</pubDate><description>250-750 CAD | I’m launching an online store for physical goods that will be shipped to customers, and I need the full website built from the ground up. The shop has to feel modern, load quickly on mobile, and guide visitors smoothly from browsing to checkout.
+
+Core shopper experience  
+• Robust search and layered filtering so visitors can zero-in on items fast.  
+• Secure account creation with dashboards where buyers can view, track, and manage their orders.  
+• Verified product-review capability to build trust and drive repeat sales.  
+• Delivery and local pickup options shown clearly at checkout, with real-time shipping rates where possible.
+
+Checkout &amp; payments  
+Please integrate credit/debit card processing (Stripe or similar), PayPal or equivalent wallets, and a cash-on-delivery / pay-at-pickup option. Each method must settle correctly in the order management panel and trigger confirmation emails.
+
+Back-office essentials  
+An admin area that lets me add or edit products, manage inventory, create coupons, and export order data is mandatory. Automatic tax calculations and basic analytics would be a bonus.
+
+Tech stack  
+I’m flexible—WooCommerce, Shopify, or a custom Laravel / React build all work as long as the result meets the above needs and is easy for a non-developer to maintain. Suggest the best fit and any premium plugins or themes you recommend (licensing costs are fine; just flag them upfront).
+
+Launch &amp; hand-off  
+Before we go live, I’ll need end-to-end testing, speed optimisation, and a quick hand-over session or screen-share so I’m comfortable running daily operations.
+
+If you’ve proven e-commerce work in your portfolio and can hit these marks, let’s talk about timelines and milestones.</description></item>
 <item><title>Seeking Long-Term Business Partner</title><link>https://www.freelancer.com/projects/ai-app-development/Seeking-Long-Term-Business-Partner</link><guid isPermaLink="false">freelancer:40842318</guid><pubDate>Mon, 30 Nov 2026 03:11:39 GMT</pubDate><description>30-250 USD | Wanted – Long-Term Business Collaboration
 
 IMPORTANT – PLEASE READ BEFORE APPLYING
@@ -864,48 +885,6 @@ Deliverables will be:
 • Handover notes explaining any theme edits or added sections  
 
 If you’re comfortable refining Shopify themes, manipulating Liquid/CSS, and have an eye for high-end design, I’m ready to get started right away.</description></item>
-<item><title>Claude AI Agents for CRM Automation</title><link>https://www.freelancer.com/projects/api-integration/Claude-Agents-for-CRM-Automation</link><guid isPermaLink="false">freelancer:40839718</guid><pubDate>Sat, 28 Nov 2026 06:52:32 GMT</pubDate><description>750-1500 AUD | We are  a Sydney-based digital marketing agency 
-We are looking for an experienced and cost-effective Claude AI specialist to develop AI agents and integrate them with our existing custom-built PHP/MySQL CRM.
-
-The project includes developing AI agents for:
-
-SEO, keyword rankings and Google Search Console indexing issues.
-
-Google Business Profile and local SEO optimisation.
-
-WordPress website monitoring, WPForms and SMTP functionality.
-
-Google Ads and Facebook Ads optimisation.
-
-Blog, article and SEO content generation.
-
-Social media and graphic quality control.
-
-Outlook email and administrative automation.
-
-The AI agents must identify issues, recommend actual solutions, automatically create and assign tasks within our existing CRM, implement approved changes, verify completion and escalate outstanding issues.
-
-Required technical experience:
-
-Claude AI, Anthropic API and Claude Agent SDK.
-
-MCP and multi-agent AI development.
-
-PHP, MySQL, Python and API integration.
-
-WordPress automation.
-
-Google, Meta and Microsoft APIs.
-
-Cloud infrastructure and workflow automation.
-
-We already have an internal CRM and WordPress development team to assist with implementation.
-
-We are looking for a long-term, cost-effective freelancer, preferably based in India. Development will be completed in stages, starting with a small paid SEO and CRM integration pilot.
-
-Please provide examples of similar AI projects, your technical experience, cost and availability.
-
-A detailed project specification and visual development roadmap will be shared with shortlisted candidates.</description></item>
 <item><title>Portfolio Website Development</title><link>https://www.freelancer.com/projects/graphic-design/Portfolio-Website-Development-40839291</link><guid isPermaLink="false">freelancer:40839291</guid><pubDate>Fri, 27 Nov 2026 21:22:00 GMT</pubDate><description>10-15 GBP/hr | I'm looking for an experienced web developer to create a professional portfolio website. The site will be used to share my creative and professional work, mainly in writing, marketing, and business projects.
 
 Key Requirements:
