@@ -3,6 +3,19 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WordPress Art Site Fix &amp; Shop</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Art-Site-Fix-Shop</link><guid isPermaLink="false">freelancer:40843053</guid><pubDate>Mon, 30 Nov 2026 11:55:24 GMT</pubDate><description>250-750 AUD | My portfolio site, michaelward.com.au, suddenly broke after a PHP update and every image is now showing as an empty link. I need those files restored, properly relinked in WordPress and the underlying error cleaned out so it doesn’t return.
+
+Once the gallery is healthy, I’d like the site to start earning its keep. Please integrate a simple, secure store so visitors can purchase any of my artwork types—photographic prints, watercolours and drawings. I’m open to either WooCommerce or a Shopify-powered storefront; whichever you feel will be smoother to maintain on my current WordPress install. Buyers should be able to choose between shipped pieces and instant digital downloads where that makes sense, with clear fulfilment options shown at checkout.
+
+To keep fresh eyes on new pieces, automate posting of every new blog entry to Instagram, X (Twitter) and any other channel you recommend for art sales. Finally, give the whole site an SEO once-over: tidy up on-page tags, schema, image alt text and anything else that will keep traffic trickling in without me micromanaging it for the next decade.
+
+Deliverables
+• Images restored and PHP error resolved  
+• Fully functional shop with mixed shipping &amp; digital download options  
+• Social autoposting configured and tested (Instagram, X, optional extras)  
+• Core SEO pass completed and performance report supplied  
+
+If you can tick those four boxes—and explain what you changed so I can stay creative without breaking things again—I’m ready to get started.</description></item>
 <item><title>Nurse Shift Marketplace Platform</title><link>https://www.freelancer.com/projects/web-development/Nurse-Shift-Marketplace-Platform</link><guid isPermaLink="false">freelancer:40842999</guid><pubDate>Mon, 30 Nov 2026 11:06:51 GMT</pubDate><description>30-250 USD | I’m building a Saudi-based web marketplace that lets hospitals and other healthcare facilities post open shifts while licensed nurses instantly browse and book them. The workflow mirrors Clipboard Health: a facility publishes a shift, verified nurses see it in real time, claim it with one click, clock in/out on site, and the platform keeps an immutable attendance and payment record for both parties.   
 
 Core workflow  
