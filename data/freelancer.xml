@@ -3,6 +3,47 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Mindful Content Creator and VA</title><link>https://www.freelancer.com/projects/content-creation/Mindful-Content-Creator</link><guid isPermaLink="false">freelancer:40843498</guid><pubDate>Mon, 30 Nov 2026 17:19:13 GMT</pubDate><description>20-250 GBP | Hi there - I'm the owner of The Mindful Life Coach UK and I'm currently preparing to launch my new website, build my social media presence and attract more leads.
+
+I'm looking for a creative Virtual Assistant who understands the mindfulness, wellbeing and personal development industry and can help me create engaging Instagram content and optimise blogs I have already created on my website. 
+
+Ideally, I'm looking for someone confident using AI tools such as Canva, CapCut and other video creation software to produce professional-looking Reels and social media posts. Excellent working knowledge of Wordpress is also needed. 
+
+My budget is currently £50 per month, and I'd ideally like 12 posts per month, including a mixture of Reels, inspirational graphics and carousel posts.
+
+My brand needs to feel calming, uplifting, professional, authentic and inspirational. I want content that connects emotionally with people and encourages them to explore my coaching services.
+
+I would love to know:
+
+Do you have experience working with coaches or wellness brands?
+
+Can you share examples of Reels you have created?
+
+Which AI and video editing tools do you use?
+
+Would you be able to work within my £50 monthly budget?
+
+Could you provide a small sample of your work or a portfolio?
+
+I'm hoping to find someone I can build a long-term working relationship with as my business grows.
+
+I look forward to hearing from you!
+
+Thank you.</description></item>
+<item><title>Clean WordPress Design Refresh</title><link>https://www.freelancer.com/projects/css/Clean-WordPress-Design-Refresh</link><guid isPermaLink="false">freelancer:40843496</guid><pubDate>Mon, 30 Nov 2026 17:15:37 GMT</pubDate><description>250-750 USD | I need to rebuild my existing WordPress site so it feels fresh, streamlined, and visually up-to-date while preserving every page, post, and permalink exactly as they are today. All text, images, and URLs stay; the transformation is strictly about look and feel.
+
+I don’t have a finished mock-up or mood board, so I’m relying on your design direction. The vibe I’m after is clean and simple—ample white space, clear typography, intuitive navigation, and a layout that looks equally polished on mobile, tablet, and desktop. Think fast-loading, minimal clutter, and a professional finish.
+
+Here’s what a successful hand-off looks like for me:
+• A redesigned WordPress theme or fully configured builder (Elementor, Gutenberg blocks, or a lightweight custom theme) installed on a staging copy of my site.  
+• All current content migrated automatically, with no broken links or missing media.  
+• Styling that matches the agreed-upon clean aesthetic, including color palette, fonts, button styles, and basic iconography.  
+• Core web vitals maintained or improved, with no security or plugin conflicts introduced.  
+• A brief written guide (or quick Loom video) showing me how to update text and images within the new layout.
+
+Timing and communication matter: I’d like to review an initial homepage concept early, give feedback, and then have the remaining templates built out. Once everything looks right on staging, you’ll migrate it to the live domain during low-traffic hours.
+
+If you have a portfolio of similarly minimal WordPress sites, that will help me choose quickly.</description></item>
 <item><title>Polish WordPress Flooring Website for Leads</title><link>https://www.freelancer.com/projects/seo/Polish-WordPress-Flooring-Website-for</link><guid isPermaLink="false">freelancer:40843479</guid><pubDate>Mon, 30 Nov 2026 17:05:01 GMT</pubDate><description>250-750 USD | I need a WordPress developer to improve the website of a small Dutch flooring company. They lay laminate and PVC floors and renovate stairs, and the whole point of the site is to get people to ask for a free quote.
 
 Right now the site feels like an unfinished template. The phone link dials a placeholder number, the email link goes to a fake template address, the Instagram icon is labeled "Twitter", some menu items and buttons go nowhere, and the testimonials are fake (just "Client Name" and stock photos). The page title and meta description are also missing, images have no alt text, and there's a Facebook Pixel with no real ID.
@@ -813,109 +854,6 @@ Acceptance criteria
 • No broken links, missing images, or layout issues across major browsers.
 
 If you have a portfolio of Shopify fashion or gaming-inspired stores, I’d love to see it. Let’s give Protest This! merch the polished storefront it deserves.</description></item>
-<item><title>B2B SaaS Partner Referral System</title><link>https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix</link><guid isPermaLink="false">freelancer:40840588</guid><pubDate>Sat, 28 Nov 2026 20:48:07 GMT</pubDate><description>250-750 CAD | We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.
-
-The program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.
-
-The objective is to develop a user-friendly, automated and scalable referral program with minimal administrative involvement.
-
-Scope of Work
-
-Create a public-facing referral program landing page.
-
-Integrate a referral program section within the existing professional dashboard.
-
-Develop a referral partner registration and agreement acceptance process.
-
-Generate unique referral links for participating professionals.
-
-Enable manual referral submissions.
-
-Develop automated referral tracking and attribution.
-
-Integrate with existing Stripe subscription and payment services.
-
-Automate recurring commission calculations.
-
-Develop a referral dashboard displaying referral activity, earnings and payment history.
-
-Develop an administrative section to manage referrals, commissions and payment approvals.
-
-Implement automated email notifications.
-
-Provide commission reporting and export capabilities.
-
-Implement safeguards against duplicate referrals and program misuse.
-
-Complete testing, documentation and production deployment.
-
-Existing Technology Stack
-
-React, TypeScript and Vite
-
-NestJS
-
-PostgreSQL and Drizzle ORM
-
-Stripe
-
-DigitalOcean
-
-Cloudflare
-
-Project Requirements
-
-Integration with the existing platform and database.
-
-Configurable commission structure.
-
-Automated tracking and commission calculations.
-
-Manual commission payment approval and processing.
-
-Secure and responsive design.
-
-Minimal ongoing administrative requirements.
-
-No unnecessary third-party subscription costs.
-
-Complete source code and technical documentation.
-
-30-day post-deployment defect support.
-
-Proposal Requirements
-
-Interested developers are requested to provide:
-
-Fixed-price quotation.
-
-Estimated development hours.
-
-Estimated completion timeline.
-
-Relevant development experience.
-
-Examples of similar referral or affiliate programs.
-
-Details of any additional software or recurring costs.
-
-Further functional and technical requirements will be provided to shortlisted developers.
-
-We are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.</description></item>
-<item><title>Wordpress Site for Precious Metals Sales</title><link>https://www.freelancer.com/projects/api-integration/Wordpress-Site-for-Precious-Metals</link><guid isPermaLink="false">freelancer:40840541</guid><pubDate>Sat, 28 Nov 2026 19:57:27 GMT</pubDate><description>100-100000 USD | I'm seeking an experienced WordPress developer to set up an API plugin for a tour vendor, enabling third-party shipping and purchasing. 
-
-Key Requirements:
-- Integrate a payment system for check transactions (no credit cards).
-- Allow customers to send a bank wire or e-check after ordering.
-- Set up live metal prices that update automatically for order calculations.
-
-Ideal Skills and Experience:
-- Strong WordPress development expertise
-- Experience with API integration
-- Familiarity with payment systems, particularly for check transactions
-- Knowledge of live price updates in e-commerce contexts
-
-Please provide relevant experience in your bids.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
