@@ -3,6 +3,19 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Random Page Variations Issue</title><link>https://www.freelancer.com/projects/wordpress/Fix-Random-Page-Variations-Issue</link><guid isPermaLink="false">freelancer:40843446</guid><pubDate>Mon, 30 Nov 2026 16:36:31 GMT</pubDate><description>250-750 USD | When anyone opens https://classassignmenthelp.com the site behaves like a chameleon—design, text, even entire files change from one visitor to the next. I have seen pages render perfectly for me, yet when I send the same link to friends (no VPN, same region) they end up on what looks like a completely different installation.  
+
+I am on shared hosting with cPanel and the project was built in Laravel. Because the problem seems tied to the current stack (Laravel + Composer), I am open to a clean WordPress replacement if that proves to be the most reliable fix—but first I need clear answers on why these inconsistencies exist and a solid, working solution.  
+
+Here is how I would like you to approach it:  
+
+• Browse at least ten internal pages, not just the homepage, and note every variation you encounter.  
+• Share the URL with at least five separate devices or users (no VPN) to replicate the issue.  
+• Trace the root cause—whether it is misconfigured caching, corrupted deployments, malicious file injection, or something else.  
+• Provide either (a) a Laravel-side fix that guarantees every visitor sees the same content, or (b) a fully functional WordPress build that mirrors the current site and eliminates the variation.  
+• Document what you changed so I can maintain the site confidently going forward.  
+
+Acceptance criteria: the same page layout, assets, and URLs must load identically for every tester I provide, across multiple sessions and devices. Once that is proven, the job is finished.</description></item>
 <item><title>Refractory Services Website Build</title><link>https://www.freelancer.com/projects/web-design/Refractory-Services-Website-Build</link><guid isPermaLink="false">freelancer:40843403</guid><pubDate>Mon, 30 Nov 2026 16:07:40 GMT</pubDate><description>250-750 USD | I need a clean, modern website that lets prospects quickly understand who we are, what we do, and why they can trust us with their refractory needs. When visitors land on the site, their first objective should be to explore our inspection, installation, and repair expertise, then reach out through a prominent contact form or direct-to-email link.
 
 Core content
@@ -989,30 +1002,6 @@ The finished site will be considered complete when:
 • Pages load quickly on mainstream browsers and mobile devices.
 
 Let me know which framework or CMS you prefer (e.g., WooCommerce, PrestaShop, Laravel, custom PHP + MySQL) and your estimated timeline to reach a live, production-ready launch.</description></item>
-<item><title>WordPress WooCommerce Store Migration Expert</title><link>https://www.freelancer.com/projects/website-development/WordPress-WooCommerce-Store-Migration</link><guid isPermaLink="false">freelancer:40840024</guid><pubDate>Sat, 28 Nov 2026 11:47:48 GMT</pubDate><description>750-1500 USD | RELIABLE. FAST, AND TECHNICALLY PROFICIENT, WordPress and WooCommerce developer needed.
-
-I am about to buy the Soxa WooCommerce theme to use as the template from which I would like to have the existing health and wellness 
-e-commerce website: infinitehealthstore.com rebuilt. The site is currently down because it was built on a legacy GoDaddy e-commerce platform that they are no longer supporting. However, I have the product database attached below as a Microsoft Excel spreadsheet. The website has approximately 1150 pages: 
-
-INFINITE HEALTH STORE
-88 Shop All Product Gallery Pages
-1056 Product Detail Pages
-6 other pages - top Navigation
-----------------------------------------
-1150 Ecommerce webpages
-
-I will work with you and handle art direction and the visual look of the site. However, 
-1.	I am looking for a quote on the technical WordPress development and 1150-page product migration, using the Microsoft Excel database spreadsheet.
-
-2.	The client would like the site to go live and be ready for business by December 10, 2026.
-3.	The site will be hosted on GoDaddy. You will be expected to upload the site to GoDaddy and test it to make sure it is secure and everything is working well as it should be, before the final milestone is paid.
-
-
-TEMPLATE THEME
-https://themeforest.net/item/soxa-natural-product-landing-page-woocommerce-theme/64423795 
-
-TEMPLATE PREVIEW
-https://preview.themeforest.net/item/soxa-natural-product-landing-page-woocommerce-theme/full_screen_preview/64423795</description></item>
 <item><title>Portfolio Website Development</title><link>https://www.freelancer.com/projects/graphic-design/Portfolio-Website-Development-40839291</link><guid isPermaLink="false">freelancer:40839291</guid><pubDate>Fri, 27 Nov 2026 21:22:00 GMT</pubDate><description>10-15 GBP/hr | I'm looking for an experienced web developer to create a professional portfolio website. The site will be used to share my creative and professional work, mainly in writing, marketing, and business projects.
 
 Key Requirements:
