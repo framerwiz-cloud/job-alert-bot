@@ -43,25 +43,6 @@ Budget &amp; delivery
 My total budget is £500, broken into sensible milestones once we agree on the build plan. The finished site should be live, tested, and ready for real users.
 
 If this scope is clear and achievable for you, I’d love to see how you’d approach it and how quickly we can get started.</description></item>
-<item><title>Premium Removalist Website Build</title><link>https://www.freelancer.com/projects/web-development/Premium-Removalist-Website-Build</link><guid isPermaLink="false">freelancer:40844536</guid><pubDate>Tue, 01 Dec 2026 07:57:25 GMT</pubDate><description>30-250 AUD | I need a modern, premium-looking website that immediately positions my Melbourne removalist business as trustworthy and well-established. The single most important conversion is a phone call, so every page must guide visitors—especially those on mobile—toward tapping our click-to-call number.
-
-Please do NOT use WordPress. I’m open to a lightweight static-site generator, a custom React/Next.js build, or another framework you recommend that delivers fast load times, easy content updates, and solid on-page SEO.
-
-Content scope  
-• Service pages for home &amp; apartment moves, office &amp; business relocations, plus packing, storage and furniture removal.  
-• Prominent contact number in the header, sticky on scroll, and repeated in strategic callouts.  
-• Clean, professional aesthetic comparable to leading Australian removalist brands, with Melbourne imagery to reinforce locality.  
-• SSL, schema markup, and basic analytics set up.
-
-Deliverables  
-1. High-fidelity UI/UX mock-ups for approval.  
-2. Fully coded responsive site, tested across modern browsers.  
-3. Deployment assistance to my preferred host.  
-4. A short hand-over guide so I can edit text, pricing tables and service details.
-
-Acceptance criteria: design matches approved mock-ups pixel-perfect; Lighthouse performance score 90+; click-to-call works on iOS &amp; Android; on-page SEO checks pass (titles, meta, alt tags).
-
-If this fits your skill set, tell me which stack you’ll use instead of WordPress and share two similar sites you’ve built.</description></item>
 <item><title>Comprehensive Technical SEO Audit</title><link>https://www.freelancer.com/projects/wordpress/Comprehensive-Technical-SEO-Audit</link><guid isPermaLink="false">freelancer:40844132</guid><pubDate>Tue, 01 Dec 2026 03:16:21 GMT</pubDate><description>250-750 CAD | I am looking for an experienced Technical SEO Specialist to conduct a comprehensive technical and on-page SEO audit of an established business website.  This site ranks overall very high, but we think the site is not functioning at 100%.
 
 The objective is to identify errors, weaknesses, and opportunities within the website's overall structure, layout, technical configuration, and search engine accessibility.
@@ -785,6 +766,24 @@ Acceptance criteria
 4. Visual branding is consistent across the site and all pages.  
 
 Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
+<item><title>Bold Construction Quote Website</title><link>https://www.freelancer.com/projects/web-development/Bold-Construction-Quote-Website</link><guid isPermaLink="false">freelancer:40841733</guid><pubDate>Sun, 29 Nov 2026 16:53:45 GMT</pubDate><description>250-750 CAD | I run a three-man crew that focuses on home additions &amp; renovations as well as repairs and other small building projects. To reach more local homeowners I need a rugged, construction-themed website that shows off our workmanship and funnels visitors into a detailed quote request.
+
+The visual tone has to feel solid and hands-on—strong typography, earth-tone accents, job-site photos—yet still load fast and read well on phones. Clear navigation is essential: a hero section that tells our story, dedicated pages for the two service lines, an image gallery, and an about-us section that highlights our small-team advantage.
+
+Driving quote enquiries is the core feature. The “Request a Quote” form must collect:
+• Name, phone number, and email  
+• Project type, location, and preferred start date  
+• Project description, budget range, and photo uploads  
+
+Submissions should arrive in my inbox and be saved in the site’s back-end for easy follow-up.
+
+Deliverables
+• Responsive website in the bold, rugged style described  
+• Fully functional quote form with validation, spam protection, email alerts, and admin storage  
+• Basic on-page SEO setup and meta data placeholders  
+• Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
+
+The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
