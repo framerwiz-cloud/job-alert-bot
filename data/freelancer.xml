@@ -3,6 +3,68 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Freight Dispatch Website &amp; Portal</title><link>https://www.freelancer.com/projects/web-development/Freight-Dispatch-Website-Portal</link><guid isPermaLink="false">freelancer:40845618</guid><pubDate>Tue, 01 Dec 2026 21:48:27 GMT</pubDate><description>250-750 USD | I operate a freight-dispatching business and need a clean, modern website that does three core things: explains my services, lets carriers complete all onboarding paperwork in one sitting, and gives them a simple way to send a call request so I can confirm a time to talk.
+
+Forms &amp; uploads  
+Carriers must be able to fill out the Dispatch Service Authorization, Carrier Profile, W-9, and Notice of Assignment forms directly on the site (digital signature ready). During the same visit they should upload required documents—COI, MC and DOT authority letters, and the driver’s CDL or non-CDL license. Once they hit “submit” the system should email everything to me automatically while also creating a secure login where they can check progress.
+
+Status tracking  
+Inside their portal the carrier sees real-time status updates, any missing items highlighted, and short messages from me until the application is approved. I need an easy way from the admin side to change those statuses and post messages.
+
+Call booking  
+Instead of a live calendar, the site will show a brief form where carriers request their preferred times. I receive the request by email, choose a slot, and the system notifies them.
+
+Deliverables  
+• Responsive website (desktop &amp; mobile) with service overview pages  
+• Secure carrier portal with user accounts  
+• Web forms for all listed documents, including e-signature and file upload (PDF/JPG/PNG)  
+• Automated email notifications to me and to the carrier  
+• Admin dashboard to update application statuses and leave notes  
+• Call-request form with confirmation workflow  
+• Basic instructions or short video so I can manage content, statuses, and messages myself
+
+Feel free to build on WordPress with Gravity Forms, a no-code platform like Webflow plus Memberstack, or a custom stack—what matters most is reliability, security, and a friction-free user experience for my carriers.</description></item>
+<item><title>WooCommerce Online Store for HVAC Parts Supplier (about 330 Products)</title><link>https://www.freelancer.com/projects/woocommerce/WooCommerce-Online-Store-for-HVAC</link><guid isPermaLink="false">freelancer:40845617</guid><pubDate>Tue, 01 Dec 2026 21:46:08 GMT</pubDate><description>250-750 AUD | About us:
+Advanced Air Parts Pty Ltd is an HVAC air-distribution parts supplier based in Prestons, NSW. We need a simple, professional online store built on WordPress and WooCommerce.
+
+Scope of work:
+WordPress and WooCommerce setup and configuration.
+
+Clean, responsive, mobile-friendly design using our logo and brand colours. For layout and ease of finding products, see Airfoil: https://airfoil.com.au/
+
+Set up 13 product categories (grilles, diffusers, fans and other HVAC parts).
+
+Import about 330 products from our spreadsheet. Each product has a product code, description, size and stock quantity, and we will provide the prices. Most items are size versions of the same product, so each product should be one listing with a size variation, not separate listings.
+
+Product search by product code and description, plus browsing by category. No brand, model or compatibility filters are needed.
+
+Shopping cart and checkout with Stripe card payments and direct bank transfer.
+Flat-rate shipping, plus local pick-up from our warehouse in Prestons.
+
+Admin panel for us to manage products, prices, stock and orders.
+
+Easy way for us to add product photos, detailed descriptions and new products ourselves later.
+
+Basic sales reporting and promotion or discount features.
+
+Testing, speed checks and deployment on our hosting.
+
+Handover guide (video or document) and 14 days of post-launch support.
+
+Not included:
+Hosting, domain, premium paid plugins or licences, payment processing fees, and future integrations such as Xero or advanced shipping. We may add these later as a separate job.
+
+What we will provide:
+Our logo, the product spreadsheet (codes, descriptions, sizes, quantities and prices), and access to hosting.
+
+Timeline:
+2 to 3 weeks.
+
+When bidding, please include:
+Your fixed price for the full scope above
+Your estimated timeline
+Examples of WooCommerce stores you have built, especially ones with product variations
+Bids over $750 AUD will not be considered.</description></item>
 <item><title>One-Page Landing Page Coding</title><link>https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding</link><guid isPermaLink="false">freelancer:40845608</guid><pubDate>Tue, 01 Dec 2026 21:39:33 GMT</pubDate><description>30-250 USD | I already have the full layout and copy approved, so I now need a developer to turn that finished design into a fast, responsive one-page website. The only action I want visitors to take is to tap the phone number and place a call—there’s no need for form submissions, databases, or other integrations.
 
 Please code the page so it mirrors the design pixel-for-pixel, looks good on all current browsers and common screen sizes, and loads quickly. Clean, well-commented HTML, CSS, and vanilla JavaScript (or a lightweight framework if you prefer) are fine—as long as the final deliverable is easy for me to drop onto my host and go live.
@@ -747,59 +809,6 @@ Ideal Skills and Experience:
 - Familiarity with integrating customer reviews and trust badges
 
 Looking for a freelancer who can make my brand look more premium and trustworthy while simplifying the customer journey to boost orders.</description></item>
-<item><title>Car Enthusiast Shopify POD Store Setup</title><link>https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store</link><guid isPermaLink="false">freelancer:40841938</guid><pubDate>Sun, 29 Nov 2026 20:33:28 GMT</pubDate><description>75-150 USD | Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negotiations
-
-We have started a new YouTube channel “The Little Village Garage” which is a father and son show fixing, restoring and customising cars
-
-
-I’m building a print-on-demand Shopify store that sells clothing and accessories designed specifically for car enthusiasts. The goal is to open with a polished, conversion-ready site that feels like a true brand from day one and can scale easily once live.  
-
-Here’s what needs to happen:
-
-• Theme installed and customized so the visuals, fonts, and colour palette match an automotive look and feel—bold, clean, a touch of motorsport style.  
-• Print-on-demand integration (Printful, Printify, or a comparable partner) fully connected, including shipping and tax settings, so orders flow automatically.  
-• An initial product line of branded T-shirts, hoodies, caps, and accessory items uploaded with mock-ups, compelling descriptions, and SEO-friendly tags. I’d like at least 50 SKUs ready for launch.  
-• Collections, menus, home page banners, and product pages structured for quick navigation—from “Performance Tees” to “Track-Day Hoodies.”  
-• Payment gateways, legal pages, and basic apps (reviews, email capture) configured.  
-• Google Analytics, Facebook Pixel, and basic on-page SEO set up so we can start measuring traffic and conversions immediately.  
-
-Artwork has been created ready for the designs 
-
-Acceptance criteria  
-• Store passes Shopify checklist with no critical errors.  
-• Test order completes successfully end-to-end and shows up in the POD dashboard.  
-• All images are high-resolution, on-brand, and load quickly.  
-• Mobile and desktop views look equally sharp.  
-
-Once complete I can handle day-to-day marketing; I just need the technical and design foundation solidly in place.
-
-Domain name has been purchased ready to link to store from GoDaddy and business bank account is ready</description></item>
-<item><title>Recruitment Platform Developer/Scraping and API Integration Needed</title><link>https://www.freelancer.com/projects/api-integration/Recruitment-Platform-Developer-Scraping</link><guid isPermaLink="false">freelancer:40841933</guid><pubDate>Sun, 29 Nov 2026 20:24:54 GMT</pubDate><description>750-1500 GBP | **AI-Assisted Recruitment Website Developer – Job Board Design, Upgrades, Maintenance, Scraping and API Integration**
-
-We are seeking an experienced full-stack recruitment website developer for https://www.ngocareer.com/, an existing international NGO and UN recruitment platform.
-
-Applicants must have proven experience in both:
-
-- Recruitment website and job board design, development, customisation, upgrades, troubleshooting and maintenance.
-- Automated job scraping, recruitment API integration, XML job feeds and reusable ATS connectors.
-
-Both areas of experience are mandatory. General website development or web scraping experience alone is insufficient.
-
-The developer must be experienced in AI-assisted programming using tools such as Cursor, Claude Code, GitHub Copilot, OpenAI Codex or equivalent, alongside reusable open-source software to reduce development time, costs and maintenance requirements.
-
-We require a recruitment technology specialist who can work independently with minimal supervision, recommend appropriate technical solutions and undertake future recruitment website upgrades and maintenance.
-
-The project will be fixed-price and milestone-based, with potential opportunities for long-term collaboration.
-
-**If interested, please provide:**
-
-1. Links to recruitment websites or job boards you have designed, developed, upgraded or maintained.
-2. Examples of automated job scraping and recruitment API integrations you have completed.
-3. AI-assisted programming tools and open-source technologies you use to reduce development costs.
-
-The full project description and technical specifications will be sent to shortlisted candidates.
-
-Thank you.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
