@@ -3,6 +3,17 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Webflow Site Usability Revamp</title><link>https://www.freelancer.com/projects/web-design/Webflow-Site-Usability-Revamp</link><guid isPermaLink="false">freelancer:40844907</guid><pubDate>Tue, 01 Dec 2026 12:16:45 GMT</pubDate><description>250-750 USD | My current Webflow site does its job, but visitors tell me they struggle to locate the information they need. The core purpose of this redesign is simple: Make it easier for visitors to find information.  
+
+Here’s what I need you to tackle: rethink the site architecture, streamline the navigation, tidy up page layouts, and ensure every key piece of content is exactly where a user expects it. All work must stay in Webflow so I can maintain the project after launch.
+
+Key deliverables
+• A reorganised sitemap and intuitive nav bar  
+• Refreshed page layouts with clear content hierarchy and calls-to-action  
+• Fully responsive, published-ready Webflow project files  
+• Short hand-over notes so I can make minor edits myself
+
+When you respond, please lead with your price for the full scope and your estimated timeline. Feel free to point me to any similar Webflow projects if you have them, but the budget figure is the primary detail I need up front.</description></item>
 <item><title>AI based website e-commerce  </title><link>https://www.freelancer.com/projects/web-development/based-website-commerce</link><guid isPermaLink="false">freelancer:40844884</guid><pubDate>Tue, 01 Dec 2026 11:55:37 GMT</pubDate><description>120-250 USD | Looking for a freelancer for my t shirt selling e commerce AI based wensite.
 
 Must have good tech skills as it’s a going to be a few pages with a search bar abd ajar users will be able to create their own t shirt.
@@ -773,32 +784,6 @@ Acceptance criteria
 Once complete I can handle day-to-day marketing; I just need the technical and design foundation solidly in place.
 
 Domain name has been purchased ready to link to store from GoDaddy and business bank account is ready</description></item>
-<item><title>Recruitment Platform Developer/Scraping and API Integration Needed</title><link>https://www.freelancer.com/projects/api-integration/Recruitment-Platform-Developer-Scraping</link><guid isPermaLink="false">freelancer:40841933</guid><pubDate>Sun, 29 Nov 2026 20:24:54 GMT</pubDate><description>750-1500 GBP | **AI-Assisted Recruitment Website Developer – Job Board Design, Upgrades, Maintenance, Scraping and API Integration**
-
-We are seeking an experienced full-stack recruitment website developer for https://www.ngocareer.com/, an existing international NGO and UN recruitment platform.
-
-Applicants must have proven experience in both:
-
-- Recruitment website and job board design, development, customisation, upgrades, troubleshooting and maintenance.
-- Automated job scraping, recruitment API integration, XML job feeds and reusable ATS connectors.
-
-Both areas of experience are mandatory. General website development or web scraping experience alone is insufficient.
-
-The developer must be experienced in AI-assisted programming using tools such as Cursor, Claude Code, GitHub Copilot, OpenAI Codex or equivalent, alongside reusable open-source software to reduce development time, costs and maintenance requirements.
-
-We require a recruitment technology specialist who can work independently with minimal supervision, recommend appropriate technical solutions and undertake future recruitment website upgrades and maintenance.
-
-The project will be fixed-price and milestone-based, with potential opportunities for long-term collaboration.
-
-**If interested, please provide:**
-
-1. Links to recruitment websites or job boards you have designed, developed, upgraded or maintained.
-2. Examples of automated job scraping and recruitment API integrations you have completed.
-3. AI-assisted programming tools and open-source technologies you use to reduce development costs.
-
-The full project description and technical specifications will be sent to shortlisted candidates.
-
-Thank you.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
