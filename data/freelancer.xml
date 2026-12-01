@@ -3,6 +3,22 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Shopify POD Store Setup</title><link>https://www.freelancer.com/projects/web-development/Shopify-POD-Store-Setup-40845330</link><guid isPermaLink="false">freelancer:40845330</guid><pubDate>Tue, 01 Dec 2026 17:49:00 GMT</pubDate><description>250-750 USD | I’m ready to move beyond Amazon and open a Shopify storefront that works like a streamlined CaféPress—aimed squarely at print-on-demand home and gift items such as mugs, posters, and phone cases. Shoppers need to land on a clean, mobile-friendly site, pick a product, and then:
+
+• upload their own photos or artwork,  
+• add custom text or choose from ready-made templates, or  
+• simply purchase the pre-designed products I upload.
+
+Once an order is placed it must route straight to our in-house production workflow, so instead of a Printful or Printify integration we’ll need an internal fulfillment setup that passes the print file, packing slip, and shipping details to my team and then updates the order status when we ship.
+
+Here’s what I need from you:  
+1. Select or lightly customize a fast, conversion-oriented Shopify theme and brand it to match our look.  
+2. Configure a robust product-customizer app (Customily, Teeinblue, or a tool you trust) and style it so the editor feels native to the site.  
+3. Provide a working CSV/Excel bulk-upload template so I can import new SKUs and design variations in batches.  
+4. Set up payments, taxes, and straightforward US shipping rates.  
+5. Deliver a concise Loom or written guide showing my staff how to add new templates, review artwork, and push orders through our existing print stations.
+
+I’ll supply logos, initial design files, and sample product images; you bring the Shopify expertise to weave everything into a store that’s production-ready. Let me know which apps you recommend, any past projects you’ve done with on-site fulfillment, and how quickly you can have us live.</description></item>
 <item><title>Webflow Site Usability Revamp</title><link>https://www.freelancer.com/projects/web-design/Webflow-Site-Usability-Revamp</link><guid isPermaLink="false">freelancer:40844907</guid><pubDate>Tue, 01 Dec 2026 12:16:45 GMT</pubDate><description>250-750 USD | My current Webflow site does its job, but visitors tell me they struggle to locate the information they need. The core purpose of this redesign is simple: Make it easier for visitors to find information.  
 
 Here’s what I need you to tackle: rethink the site architecture, streamline the navigation, tidy up page layouts, and ensure every key piece of content is exactly where a user expects it. All work must stay in Webflow so I can maintain the project after launch.
@@ -772,24 +788,6 @@ Acceptance criteria
 4. Visual branding is consistent across the site and all pages.  
 
 Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
-<item><title>Bold Construction Quote Website</title><link>https://www.freelancer.com/projects/web-development/Bold-Construction-Quote-Website</link><guid isPermaLink="false">freelancer:40841733</guid><pubDate>Sun, 29 Nov 2026 16:53:45 GMT</pubDate><description>250-750 CAD | I run a three-man crew that focuses on home additions &amp; renovations as well as repairs and other small building projects. To reach more local homeowners I need a rugged, construction-themed website that shows off our workmanship and funnels visitors into a detailed quote request.
-
-The visual tone has to feel solid and hands-on—strong typography, earth-tone accents, job-site photos—yet still load fast and read well on phones. Clear navigation is essential: a hero section that tells our story, dedicated pages for the two service lines, an image gallery, and an about-us section that highlights our small-team advantage.
-
-Driving quote enquiries is the core feature. The “Request a Quote” form must collect:
-• Name, phone number, and email  
-• Project type, location, and preferred start date  
-• Project description, budget range, and photo uploads  
-
-Submissions should arrive in my inbox and be saved in the site’s back-end for easy follow-up.
-
-Deliverables
-• Responsive website in the bold, rugged style described  
-• Fully functional quote form with validation, spam protection, email alerts, and admin storage  
-• Basic on-page SEO setup and meta data placeholders  
-• Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
-
-The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
