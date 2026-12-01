@@ -3,6 +3,21 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>One-Page Landing Page Coding</title><link>https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding</link><guid isPermaLink="false">freelancer:40845608</guid><pubDate>Tue, 01 Dec 2026 21:39:33 GMT</pubDate><description>30-250 USD | I already have the full layout and copy approved, so I now need a developer to turn that finished design into a fast, responsive one-page website. The only action I want visitors to take is to tap the phone number and place a call—there’s no need for form submissions, databases, or other integrations.
+
+Please code the page so it mirrors the design pixel-for-pixel, looks good on all current browsers and common screen sizes, and loads quickly. Clean, well-commented HTML, CSS, and vanilla JavaScript (or a lightweight framework if you prefer) are fine—as long as the final deliverable is easy for me to drop onto my host and go live.
+
+Deliverables
+• Fully responsive single-page site matching my design files exactly  
+• Click-to-call link on the phone number that works across desktop and mobile  
+• All source files (HTML, CSS, JS, images, fonts) packaged and ready for upload  
+
+Acceptance criteria
+• Visual match to the supplied mock-ups at 320 px, 768 px, and 1440 px widths  
+• No console errors and a Lighthouse performance score above 90  
+• Phone link dials correctly on iOS, Android, and desktop telephony apps  
+
+If you can meet these points and turn it around quickly, let’s get started right away.</description></item>
 <item><title>AI-Powered WordPress &amp; Shopify Developer</title><link>https://www.freelancer.com/projects/web-development/Powered-WordPress-Shopify-Developer</link><guid isPermaLink="false">freelancer:40845454</guid><pubDate>Tue, 01 Dec 2026 19:31:40 GMT</pubDate><description>8-15 USD/hr | We are a design studio that builds WordPress, Elementor, and Shopify websites. We use AI tools like Claude Code to build faster. We need a full-time developer who already builds with AI every day, not someone who wants to learn it.
 
 You will set up new sites, build pages and custom sections, connect forms and plugins, fix speed and technical problems, and get sites ready to launch. You will work on both WordPress and Shopify.
@@ -785,25 +800,6 @@ The project will be fixed-price and milestone-based, with potential opportunitie
 The full project description and technical specifications will be sent to shortlisted candidates.
 
 Thank you.</description></item>
-<item><title>Lead-Generating Website &amp; Social Setup</title><link>https://www.freelancer.com/projects/web-development/Lead-Generating-Website-Social-Setup</link><guid isPermaLink="false">freelancer:40841836</guid><pubDate>Sun, 29 Nov 2026 18:32:14 GMT</pubDate><description>20-250 GBP | I run a local service business (driveways and patios/landscaping and need a simple but effective online presence whose only job is to turn visitors into enquiries.  
-
-Website  
-— Build a clean, mobile-friendly site on WordPress, Wix, Squarespace, or any comparable platform you’re comfortable with.  
-— Include a prominent contact form that emails submissions to me instantly and stores them for easy follow-up.  
-— Add click-to-call and click-to-chat buttons for both phone and WhatsApp so users can reach me in one tap on any device.  
-
-Social media  
-— Create and brand Facebook and Instagram business pages (plus any other mainstream channel you feel supports local lead generation).  
-— Configure direct messaging on each profile and place matching WhatsApp or Messenger shortcuts where the platform allows.  
-— Link every social bio back to the website and vice-versa for a seamless funnel.  
-
-Acceptance criteria  
-1. I can submit a test lead from the contact form and receive it by email.  
-2. Phone and WhatsApp buttons open the correct apps on mobile and trigger a call or chat on desktop.  
-3. Direct messages are enabled and tested on every social profile.  
-4. Visual branding is consistent across the site and all pages.  
-
-Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
