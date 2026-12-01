@@ -3,6 +3,129 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Comprehensive Technical SEO Audit</title><link>https://www.freelancer.com/projects/wordpress/Comprehensive-Technical-SEO-Audit</link><guid isPermaLink="false">freelancer:40844132</guid><pubDate>Tue, 01 Dec 2026 03:16:21 GMT</pubDate><description>250-750 CAD | I am looking for an experienced Technical SEO Specialist to conduct a comprehensive technical and on-page SEO audit of an established business website.  This site ranks overall very high, but we think the site is not functioning at 100%.
+
+The objective is to identify errors, weaknesses, and opportunities within the website's overall structure, layout, technical configuration, and search engine accessibility.
+
+I am looking for someone who can go beyond a basic automated SEO report and provide a detailed assessment of what is wrong, why it matters, and exactly how it should be corrected.
+
+Scope of Work
+
+1. Website Structure &amp; On-Page SEO
+
+Review the overall website architecture and navigation.
+
+Identify structural issues affecting SEO and search engine crawling.
+
+Audit H1-H6 heading hierarchy and heading placement.
+
+Identify duplicate, missing, poorly structured, or incorrectly optimized title tags and meta descriptions.
+
+Identify duplicate, thin, overlapping, or poorly organized content.
+
+Review URL structure, page hierarchy, and permalink consistency.
+
+Identify internal linking issues, orphan pages, broken links, and inappropriate anchor text.
+
+Review image optimization, including alt attributes, image names, and file sizes.
+
+Identify unnecessary HTML elements, empty tags, and layout-related issues that may affect SEO.
+
+2. Sitemap &amp; Indexing
+
+Audit XML sitemap configuration and accuracy.
+
+Identify missing, duplicate, redirected, or unnecessary URLs in the sitemap.
+
+Review canonical tags and potential duplicate URL problems.
+
+Identify pages that should or should not be indexed.
+
+Review Google indexing signals and potential indexing conflicts.
+
+Check for crawl inefficiencies and unnecessary URL variations.
+
+3. Robots.txt &amp; Search Engine Crawling
+
+Review robots.txt configuration.
+
+Identify any rules that could unintentionally block Googlebot or other legitimate search engines.
+
+Verify that important website sections and resources are accessible to search engines.
+
+Review crawl directives, noindex settings, and other indexing controls.
+
+Check for conflicts between robots.txt, sitemap directives, and page-level indexing instructions.
+
+4. Technical SEO &amp; Website Configuration
+
+Review HTTPS, redirects, canonicalization, and URL consistency.
+
+Identify redirect chains, redirect loops, and unnecessary redirects.
+
+Review 404 errors and broken destination URLs.
+
+Assess Core Web Vitals and page performance.
+
+Identify technical issues involving WordPress, themes, plugins, and website rendering where relevant.
+
+Review structured data and schema implementation.
+
+Identify technical issues that may affect Google crawling, indexing, or ranking.
+
+5. Website Layout &amp; Content Organization
+
+Review page layouts from an SEO perspective.
+
+Identify heading, content, navigation, and internal linking problems.
+
+Assess whether important pages are properly connected within the website.
+
+Identify structural inconsistencies between similar pages.
+
+Recommend improvements to page templates and content organization without unnecessarily changing the website's design or appearance.
+
+Required Deliverables
+
+I am looking for a detailed, actionable report that includes:
+
+A complete list of identified SEO errors and problems.
+
+An explanation of why each issue matters.
+
+The specific URLs or website sections affected.
+
+A severity classification: Critical, High, Medium, or Low.
+
+Clear instructions on how each issue should be fixed.
+
+Recommendations for improving the overall website architecture and SEO structure.
+
+A prioritized implementation roadmap showing what should be fixed first, second, and third.
+
+An assessment of which problems can be fixed through WordPress settings, plugins, or configuration and which require technical development.
+
+Important Requirements
+
+Must have proven experience with technical SEO audits for WordPress websites.
+
+Must understand Google Search Console, Google indexing, XML sitemaps, robots.txt, canonical tags, structured data, and technical SEO.
+
+Must be able to distinguish genuine SEO problems from automated tool warnings that do not affect Google rankings.
+
+Must provide practical solutions rather than simply listing errors from automated SEO tools.
+
+Must not make unnecessary changes to the website's design, layout, or existing content.
+
+No automated backlink building, bulk directory submissions, or low-quality SEO tactics are required for this project.
+
+Project Objective
+
+The ultimate goal is to establish a technically sound, properly structured, search-engine-friendly website.
+
+I want to understand exactly what is currently wrong, what needs to be corrected, and the most effective path to resolving these issues to improve Google's ability to crawl, understand, index, and rank the website.
+
+Please include examples of similar technical SEO audits you have completed, your experience with WordPress, and the tools you would use to conduct this project.</description></item>
 <item><title>Zoho Inventory Xero Shopify Integration Expert</title><link>https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration</link><guid isPermaLink="false">freelancer:40844095</guid><pubDate>Tue, 01 Dec 2026 02:29:48 GMT</pubDate><description>30-250 AUD | We’re an Australian business selling physical products through Shopify and directly through Zoho Inventory. We use Zoho Inventory to manage stock and Xero for accounting. The systems are connected, and we’re looking for someone to audit the setup, fix the remaining issues and show our team how to manage it confidently.
 
 Some sales invoices are reaching Xero correctly. We’ve also seen cases where the invoice syncs but the payment or inventory cost journal fails. On the purchasing side, we need to confirm how supplier bills and payments should flow through, including bills in GBP and payments made from an AUD account.
@@ -804,24 +927,6 @@ Acceptance criteria
 4. Visual branding is consistent across the site and all pages.  
 
 Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
-<item><title>Bold Construction Quote Website</title><link>https://www.freelancer.com/projects/web-development/Bold-Construction-Quote-Website</link><guid isPermaLink="false">freelancer:40841733</guid><pubDate>Sun, 29 Nov 2026 16:53:45 GMT</pubDate><description>250-750 CAD | I run a three-man crew that focuses on home additions &amp; renovations as well as repairs and other small building projects. To reach more local homeowners I need a rugged, construction-themed website that shows off our workmanship and funnels visitors into a detailed quote request.
-
-The visual tone has to feel solid and hands-on—strong typography, earth-tone accents, job-site photos—yet still load fast and read well on phones. Clear navigation is essential: a hero section that tells our story, dedicated pages for the two service lines, an image gallery, and an about-us section that highlights our small-team advantage.
-
-Driving quote enquiries is the core feature. The “Request a Quote” form must collect:
-• Name, phone number, and email  
-• Project type, location, and preferred start date  
-• Project description, budget range, and photo uploads  
-
-Submissions should arrive in my inbox and be saved in the site’s back-end for easy follow-up.
-
-Deliverables
-• Responsive website in the bold, rugged style described  
-• Fully functional quote form with validation, spam protection, email alerts, and admin storage  
-• Basic on-page SEO setup and meta data placeholders  
-• Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
-
-The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
