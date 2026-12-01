@@ -354,185 +354,6 @@ Deliverables
 • Brief hand-off notes showing me where to update training data in future  
 
 The job is straightforward but I want it done carefully; clean, well-commented settings or snippets are a must so I can maintain the system myself after launch.</description></item>
-<item><title>Flea Market Website Dev &amp; SEO with Facebook API -- 2</title><link>https://www.freelancer.com/projects/php/Flea-Market-Website-Dev-SEO</link><guid isPermaLink="false">freelancer:40843127</guid><pubDate>Mon, 30 Nov 2026 12:56:22 GMT</pubDate><description>140-150 USD | SEO + Facebook API Team Needed – 19,000-Page Flea Market Website
-
-We are looking for an experienced development, SEO and content team/agency to manage a large-scale local-search website project from start to finish.
-
-The website will contain approximately 19,000 location/keyword-targeted pages covering flea markets, markets and related local events.
-
-Main Objective
-
-We need a team that can build and manage the entire system, including:
-
-- Facebook API integration
-- Live/recent flea-market and event data
-- Automated data collection and updating
-- Page creation
-- SEO optimisation
-- Google indexing
-- Keyword targeting
-- Internal linking
-- Technical SEO
-- Google Search Console
-- Ranking monitoring
-- Ongoing optimisation
-
-The ultimate goal is to have the pages indexed and ranking in Google for their intended keywords.
-
-Facebook API / Live Data
-
-A major requirement is the ability to use the Facebook/Meta API where permitted to obtain relevant, current flea-market/event information.
-
-The system should be designed to:
-
-- Connect to the appropriate Meta/Facebook APIs
-- Retrieve permitted event/page information
-- Capture relevant event details
-- Capture dates and times
-- Capture locations
-- Capture descriptions where permitted
-- Capture event/page links where permitted
-- Regularly check for changes
-- Update website information when events change
-- Avoid displaying outdated information
-- Handle deleted, cancelled or changed events
-- Store the relevant source/reference information
-
-Important: The implementation must comply with Meta's API terms, permissions and rate limits. We are not looking for scraping that violates Facebook/Meta's policies.
-
-If Facebook API access is unavailable for particular data, the team should propose a compliant alternative data source.
-
-300 Pages Per Day
-
-The system/team must be capable of creating approximately:
-
-300 pages per day
-
-The overall target is approximately:
-
-19,000 pages
-
-Pages will target specific local search terms and location combinations.
-
-For example, pages may target searches such as:
-
-- Flea markets in [Location]
-- Flea markets near [Location]
-- Markets in [Location]
-- Flea markets this weekend in [Location]
-- Flea markets on [Date] in [Location]
-
-The exact keyword structure will be provided/discussed with the successful team.
-
-Google SEO &amp; Indexing
-
-Creating pages alone is not enough.
-
-The team must manage the process of making the pages SEO-optimised, discoverable, indexable and capable of ranking.
-
-Responsibilities include:
-
-- Keyword mapping
-- Page titles
-- Meta descriptions
-- H1/H2 structure
-- Unique useful content
-- Internal linking
-- Canonical URLs
-- XML sitemaps
-- Structured data/schema where appropriate
-- Technical SEO
-- Google Search Console
-- Indexing monitoring
-- Crawl/indexing issue resolution
-- Ranking monitoring
-- Content improvements
-- Duplicate/thin-content checks
-
-The objective is for the pages to rank for their intended keywords.
-
-No provider can legitimately guarantee a particular Google ranking position, so we want a team with a genuine SEO strategy and demonstrable previous results.
-
-Automation
-
-We are particularly interested in a team capable of building an efficient automated workflow.
-
-The ideal system would be able to:
-
-Data source → API/data processing → database → page generation → SEO optimisation → publishing → sitemap → Google discovery/indexing → ranking monitoring → updates
-
-The system should be scalable and capable of handling thousands of pages.
-
-Reporting
-
-We require regular reporting covering:
-
-- Pages created
-- Pages published
-- Pages indexed
-- Google impressions
-- Google clicks
-- Average ranking position
-- Keywords ranking
-- API/data updates
-- Pages with missing/outdated data
-- Technical issues
-- SEO improvements undertaken
-
-Budget
-
-Maximum rate: $2 USD/hour
-
-Maximum billing: 40 hours per week
-
-Maximum weekly budget:
-
-$80 USD/week
-
-Please do not apply if you cannot work within this maximum.
-
-We are particularly interested in small teams/agencies where multiple people can work on development, data and SEO while keeping the total weekly billing within the budget.
-
-Skills Required
-
-Strong experience in several of the following:
-
-- Meta/Facebook Graph API
-- API integration
-- PHP / Python / JavaScript
-- WordPress or similar CMS
-- Database management
-- Automation
-- Programmatic SEO
-- Local SEO
-- Google Search Console
-- XML sitemaps
-- Schema.org structured data
-- Large-scale content publishing
-- Technical SEO
-- Keyword research
-- Google indexing
-- Data processing
-
-Application Questions
-
-Please answer all of the following:
-
-1. Have you previously used the Meta/Facebook Graph API? Explain what you used it for.
-2. Have you built a website using live/event data?
-3. Have you built a programmatic SEO website?
-4. How would you technically build the 19,000-page system?
-5. How would you handle approximately 300 pages/day?
-6. How would you monitor Google indexing?
-7. How would you deal with pages that aren't being indexed?
-8. How would you prevent thousands of pages from becoming thin/duplicate content?
-9. What database/API architecture would you recommend?
-10. How large is your team?
-11. Provide examples of previous projects.
-12. Confirm that you accept $2/hour maximum and 40 hours/week maximum billing.
-
-Please only apply if you have genuine API, development and SEO experience.
-Please send us a message.</description></item>
 <item><title>WordPress Art Site Fix &amp; Shop</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Art-Site-Fix-Shop</link><guid isPermaLink="false">freelancer:40843053</guid><pubDate>Mon, 30 Nov 2026 11:55:24 GMT</pubDate><description>250-750 AUD | My portfolio site, michaelward.com.au, suddenly broke after a PHP update and every image is now showing as an empty link. I need those files restored, properly relinked in WordPress and the underlying error cleaned out so it doesn’t return.
 
 Once the gallery is healthy, I’d like the site to start earning its keep. Please integrate a simple, secure store so visitors can purchase any of my artwork types—photographic prints, watercolours and drawings. I’m open to either WooCommerce or a Shopify-powered storefront; whichever you feel will be smoother to maintain on my current WordPress install. Buyers should be able to choose between shipped pieces and instant digital downloads where that makes sense, with clear fulfilment options shown at checkout.
@@ -899,6 +720,33 @@ Ideal Skills and Experience:
 - Familiarity with integrating customer reviews and trust badges
 
 Looking for a freelancer who can make my brand look more premium and trustworthy while simplifying the customer journey to boost orders.</description></item>
+<item><title>Car Enthusiast Shopify POD Store Setup</title><link>https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store</link><guid isPermaLink="false">freelancer:40841938</guid><pubDate>Sun, 29 Nov 2026 20:33:28 GMT</pubDate><description>75-150 USD | Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negotiations
+
+We have started a new YouTube channel “The Little Village Garage” which is a father and son show fixing, restoring and customising cars
+
+
+I’m building a print-on-demand Shopify store that sells clothing and accessories designed specifically for car enthusiasts. The goal is to open with a polished, conversion-ready site that feels like a true brand from day one and can scale easily once live.  
+
+Here’s what needs to happen:
+
+• Theme installed and customized so the visuals, fonts, and colour palette match an automotive look and feel—bold, clean, a touch of motorsport style.  
+• Print-on-demand integration (Printful, Printify, or a comparable partner) fully connected, including shipping and tax settings, so orders flow automatically.  
+• An initial product line of branded T-shirts, hoodies, caps, and accessory items uploaded with mock-ups, compelling descriptions, and SEO-friendly tags. I’d like at least 50 SKUs ready for launch.  
+• Collections, menus, home page banners, and product pages structured for quick navigation—from “Performance Tees” to “Track-Day Hoodies.”  
+• Payment gateways, legal pages, and basic apps (reviews, email capture) configured.  
+• Google Analytics, Facebook Pixel, and basic on-page SEO set up so we can start measuring traffic and conversions immediately.  
+
+Artwork has been created ready for the designs 
+
+Acceptance criteria  
+• Store passes Shopify checklist with no critical errors.  
+• Test order completes successfully end-to-end and shows up in the POD dashboard.  
+• All images are high-resolution, on-brand, and load quickly.  
+• Mobile and desktop views look equally sharp.  
+
+Once complete I can handle day-to-day marketing; I just need the technical and design foundation solidly in place.
+
+Domain name has been purchased ready to link to store from GoDaddy and business bank account is ready</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
