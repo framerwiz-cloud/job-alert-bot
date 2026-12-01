@@ -3,15 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>WordPress Content &amp; Layout Refresh</title><link>https://www.freelancer.com/projects/web-development/WordPress-Content-Layout-Refresh</link><guid isPermaLink="false">freelancer:40845261</guid><pubDate>Tue, 01 Dec 2026 16:45:18 GMT</pubDate><description>250-750 USD | My WordPress site https://openvectorconsulting.com/ sits on a GoDaddy hosting account and needs a quick but tidy refresh. I have new copy (attached)  ready for both the Home page and several Services pages, and I also want a small restructure of those sections so the information flows better and key calls-to-action are more prominent. No major redesign is required—just smart adjustments within the current theme so everything stays on brand, loads quickly, and looks clean on desktop and mobile.  
-
-Here’s what I’m expecting from you:  
-• Swap in the updated text exactly as provided.  
-• Add, remove, or reorder existing content blocks where noted so the pages read logically and feel less cluttered.  
-• Double-check that formatting, spacing, and responsive behavior remain consistent after the edits.  
-• Push the changes live through the GoDaddy dashboard without disrupting other parts of the site.  
-
-If you’re comfortable working inside GoDaddy’s WordPress environment and can turn this around promptly, let’s get started.</description></item>
 <item><title>Webflow Site Usability Revamp</title><link>https://www.freelancer.com/projects/web-design/Webflow-Site-Usability-Revamp</link><guid isPermaLink="false">freelancer:40844907</guid><pubDate>Tue, 01 Dec 2026 12:16:45 GMT</pubDate><description>250-750 USD | My current Webflow site does its job, but visitors tell me they struggle to locate the information they need. The core purpose of this redesign is simple: Make it easier for visitors to find information.  
 
 Here’s what I need you to tackle: rethink the site architecture, streamline the navigation, tidy up page layouts, and ensure every key piece of content is exactly where a user expects it. All work must stay in Webflow so I can maintain the project after launch.
@@ -774,6 +765,25 @@ The project will be fixed-price and milestone-based, with potential opportunitie
 The full project description and technical specifications will be sent to shortlisted candidates.
 
 Thank you.</description></item>
+<item><title>Lead-Generating Website &amp; Social Setup</title><link>https://www.freelancer.com/projects/web-development/Lead-Generating-Website-Social-Setup</link><guid isPermaLink="false">freelancer:40841836</guid><pubDate>Sun, 29 Nov 2026 18:32:14 GMT</pubDate><description>20-250 GBP | I run a local service business (driveways and patios/landscaping and need a simple but effective online presence whose only job is to turn visitors into enquiries.  
+
+Website  
+— Build a clean, mobile-friendly site on WordPress, Wix, Squarespace, or any comparable platform you’re comfortable with.  
+— Include a prominent contact form that emails submissions to me instantly and stores them for easy follow-up.  
+— Add click-to-call and click-to-chat buttons for both phone and WhatsApp so users can reach me in one tap on any device.  
+
+Social media  
+— Create and brand Facebook and Instagram business pages (plus any other mainstream channel you feel supports local lead generation).  
+— Configure direct messaging on each profile and place matching WhatsApp or Messenger shortcuts where the platform allows.  
+— Link every social bio back to the website and vice-versa for a seamless funnel.  
+
+Acceptance criteria  
+1. I can submit a test lead from the contact form and receive it by email.  
+2. Phone and WhatsApp buttons open the correct apps on mobile and trigger a call or chat on desktop.  
+3. Direct messages are enabled and tested on every social profile.  
+4. Visual branding is consistent across the site and all pages.  
+
+Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
