@@ -406,19 +406,6 @@ Deliverables
 • Brief hand-off notes showing me where to update training data in future  
 
 The job is straightforward but I want it done carefully; clean, well-commented settings or snippets are a must so I can maintain the system myself after launch.</description></item>
-<item><title>WordPress Art Site Fix &amp; Shop</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Art-Site-Fix-Shop</link><guid isPermaLink="false">freelancer:40843053</guid><pubDate>Mon, 30 Nov 2026 11:55:24 GMT</pubDate><description>250-750 AUD | My portfolio site, michaelward.com.au, suddenly broke after a PHP update and every image is now showing as an empty link. I need those files restored, properly relinked in WordPress and the underlying error cleaned out so it doesn’t return.
-
-Once the gallery is healthy, I’d like the site to start earning its keep. Please integrate a simple, secure store so visitors can purchase any of my artwork types—photographic prints, watercolours and drawings. I’m open to either WooCommerce or a Shopify-powered storefront; whichever you feel will be smoother to maintain on my current WordPress install. Buyers should be able to choose between shipped pieces and instant digital downloads where that makes sense, with clear fulfilment options shown at checkout.
-
-To keep fresh eyes on new pieces, automate posting of every new blog entry to Instagram, X (Twitter) and any other channel you recommend for art sales. Finally, give the whole site an SEO once-over: tidy up on-page tags, schema, image alt text and anything else that will keep traffic trickling in without me micromanaging it for the next decade.
-
-Deliverables
-• Images restored and PHP error resolved  
-• Fully functional shop with mixed shipping &amp; digital download options  
-• Social autoposting configured and tested (Instagram, X, optional extras)  
-• Core SEO pass completed and performance report supplied  
-
-If you can tick those four boxes—and explain what you changed so I can stay creative without breaking things again—I’m ready to get started.</description></item>
 <item><title>Digital Marketing Specialist – Full-Time, Remote | Meta Ads, Social Media &amp; Automation. CLAUDE TOO</title><link>https://www.freelancer.com/projects/wordpress/Digital-Marketing-Specialist-Full-Time</link><guid isPermaLink="false">freelancer:40841958</guid><pubDate>Mon, 30 Nov 2026 09:46:56 GMT</pubDate><description>400-500 USD | # Digital Marketing Specialist – Full-Time, Remote | Meta Ads, Social Media &amp; Automation
 
 **Contract:** Ongoing monthly contract  
@@ -786,6 +773,32 @@ Acceptance criteria
 Once complete I can handle day-to-day marketing; I just need the technical and design foundation solidly in place.
 
 Domain name has been purchased ready to link to store from GoDaddy and business bank account is ready</description></item>
+<item><title>Recruitment Platform Developer/Scraping and API Integration Needed</title><link>https://www.freelancer.com/projects/api-integration/Recruitment-Platform-Developer-Scraping</link><guid isPermaLink="false">freelancer:40841933</guid><pubDate>Sun, 29 Nov 2026 20:24:54 GMT</pubDate><description>750-1500 GBP | **AI-Assisted Recruitment Website Developer – Job Board Design, Upgrades, Maintenance, Scraping and API Integration**
+
+We are seeking an experienced full-stack recruitment website developer for https://www.ngocareer.com/, an existing international NGO and UN recruitment platform.
+
+Applicants must have proven experience in both:
+
+- Recruitment website and job board design, development, customisation, upgrades, troubleshooting and maintenance.
+- Automated job scraping, recruitment API integration, XML job feeds and reusable ATS connectors.
+
+Both areas of experience are mandatory. General website development or web scraping experience alone is insufficient.
+
+The developer must be experienced in AI-assisted programming using tools such as Cursor, Claude Code, GitHub Copilot, OpenAI Codex or equivalent, alongside reusable open-source software to reduce development time, costs and maintenance requirements.
+
+We require a recruitment technology specialist who can work independently with minimal supervision, recommend appropriate technical solutions and undertake future recruitment website upgrades and maintenance.
+
+The project will be fixed-price and milestone-based, with potential opportunities for long-term collaboration.
+
+**If interested, please provide:**
+
+1. Links to recruitment websites or job boards you have designed, developed, upgraded or maintained.
+2. Examples of automated job scraping and recruitment API integrations you have completed.
+3. AI-assisted programming tools and open-source technologies you use to reduce development costs.
+
+The full project description and technical specifications will be sent to shortlisted candidates.
+
+Thank you.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
