@@ -3,6 +3,14 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Add Physical Product in Webflow</title><link>https://www.freelancer.com/projects/webflow/Add-Physical-Product-Webflow</link><guid isPermaLink="false">freelancer:40845486</guid><pubDate>Tue, 01 Dec 2026 19:48:20 GMT</pubDate><description>250-750 USD | I have an existing Webflow site with e-commerce enabled, and I’m ready to offer a new physical product that requires shipping. All core assets are ready on my side—high-resolution photos, final pricing, a written description, and the shipping details we already use for other items.
+
+Here’s what I need from you:
+• Set up the new product inside Webflow Ecommerce, matching the look and feel of my current store.
+• Configure Stripe from scratch so customers can pay by card, then run a test order in Stripe’s test mode to be certain the entire checkout flow—cart, shipping, taxes, confirmation email—works smoothly.
+• Hand over a brief note on anything I should know for future product additions or Stripe settings.
+
+I’ll provide immediate access to the Webflow Designer, the site’s Ecommerce settings, and my Stripe account once we start. A clean, fully functional product page and a successful test purchase will be the key acceptance criteria.</description></item>
 <item><title>AI-Powered WordPress &amp; Shopify Developer</title><link>https://www.freelancer.com/projects/web-development/Powered-WordPress-Shopify-Developer</link><guid isPermaLink="false">freelancer:40845454</guid><pubDate>Tue, 01 Dec 2026 19:31:40 GMT</pubDate><description>8-15 USD/hr | We are a design studio that builds WordPress, Elementor, and Shopify websites. We use AI tools like Claude Code to build faster. We need a full-time developer who already builds with AI every day, not someone who wants to learn it.
 
 You will set up new sites, build pages and custom sections, connect forms and plugins, fix speed and technical problems, and get sites ready to launch. You will work on both WordPress and Shopify.
@@ -785,25 +793,6 @@ The project will be fixed-price and milestone-based, with potential opportunitie
 The full project description and technical specifications will be sent to shortlisted candidates.
 
 Thank you.</description></item>
-<item><title>Lead-Generating Website &amp; Social Setup</title><link>https://www.freelancer.com/projects/web-development/Lead-Generating-Website-Social-Setup</link><guid isPermaLink="false">freelancer:40841836</guid><pubDate>Sun, 29 Nov 2026 18:32:14 GMT</pubDate><description>20-250 GBP | I run a local service business (driveways and patios/landscaping and need a simple but effective online presence whose only job is to turn visitors into enquiries.  
-
-Website  
-— Build a clean, mobile-friendly site on WordPress, Wix, Squarespace, or any comparable platform you’re comfortable with.  
-— Include a prominent contact form that emails submissions to me instantly and stores them for easy follow-up.  
-— Add click-to-call and click-to-chat buttons for both phone and WhatsApp so users can reach me in one tap on any device.  
-
-Social media  
-— Create and brand Facebook and Instagram business pages (plus any other mainstream channel you feel supports local lead generation).  
-— Configure direct messaging on each profile and place matching WhatsApp or Messenger shortcuts where the platform allows.  
-— Link every social bio back to the website and vice-versa for a seamless funnel.  
-
-Acceptance criteria  
-1. I can submit a test lead from the contact form and receive it by email.  
-2. Phone and WhatsApp buttons open the correct apps on mobile and trigger a call or chat on desktop.  
-3. Direct messages are enabled and tested on every social profile.  
-4. Visual branding is consistent across the site and all pages.  
-
-Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
