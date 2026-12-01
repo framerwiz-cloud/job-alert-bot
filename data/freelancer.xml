@@ -312,18 +312,6 @@ Please include examples of previous Wix redesign projects, your proposed approac
 Budget: Open to competitive proposals.
 
 My goal is to create a polished, engaging website that reflects the continued growth and creative direction of Poetiquette 101.</description></item>
-<item><title>Trello Web/App Project PM</title><link>https://www.freelancer.com/projects/project-management/Trello-Web-App-Project</link><guid isPermaLink="false">freelancer:40843784</guid><pubDate>Mon, 30 Nov 2026 21:25:06 GMT</pubDate><description>250-750 USD | This website-oriented product is already underway and I now need a dedicated hand to keep work visible, realistic, and on schedule. The focus is squarely on planning and tracking: setting up and maintaining a Trello (or comparable Kanban) board, grooming the task list, and making sure the team always knows what’s next.
-
-Here’s how I picture the engagement:
-
-• Build or refine a Trello workspace that mirrors our workflow—backlog, in-progress, review, done—and break high-level features into bite-sized cards with clear acceptance notes.  
-• Hold a brief weekly check-in (video or chat) to confirm priorities, surface blockers, and adjust estimates.  
-• Post concise status updates after each check-in so stakeholders can follow progress asynchronously.  
-• Keep an eye on throughput and cycle time, nudging owners when cards stall and flagging scope creep early.
-
-Deliverables will be a fully structured Trello board, weekly progress summaries, and a lightweight dashboard or report that highlights key metrics such as tasks completed vs. planned.
-
-No other management duties are required; engineering, design, and QA resources are already in place—your mission is to turn tasks and timelines into transparent, trackable data we can all trust. If this sounds like your sweet spot with Trello (or a similar board tool), let’s get going.</description></item>
 <item><title>Custom Shoe Store Website Build</title><link>https://www.freelancer.com/projects/web-development/Custom-Shoe-Store-Website-Build</link><guid isPermaLink="false">freelancer:40843724</guid><pubDate>Mon, 30 Nov 2026 20:31:27 GMT</pubDate><description>250-750 CAD | I need a clean, responsive website that lets shoppers see available custom shoes and pay through Wise or paypal.
 
 Wise and paypal will be the only checkout option for now, so the build has to follow Wise’s payment-link or API guidelines end-to-end—order total calculation, currency handling, and confirmation pages included. An admin area where I can update style options, upload new sample photos, and track orders is also required.  
@@ -784,6 +772,24 @@ Acceptance criteria
 4. Visual branding is consistent across the site and all pages.  
 
 Hand-over should include login details, editable design assets, and a brief walkthrough video or document so I can manage basic updates myself.</description></item>
+<item><title>Bold Construction Quote Website</title><link>https://www.freelancer.com/projects/web-development/Bold-Construction-Quote-Website</link><guid isPermaLink="false">freelancer:40841733</guid><pubDate>Sun, 29 Nov 2026 16:53:45 GMT</pubDate><description>250-750 CAD | I run a three-man crew that focuses on home additions &amp; renovations as well as repairs and other small building projects. To reach more local homeowners I need a rugged, construction-themed website that shows off our workmanship and funnels visitors into a detailed quote request.
+
+The visual tone has to feel solid and hands-on—strong typography, earth-tone accents, job-site photos—yet still load fast and read well on phones. Clear navigation is essential: a hero section that tells our story, dedicated pages for the two service lines, an image gallery, and an about-us section that highlights our small-team advantage.
+
+Driving quote enquiries is the core feature. The “Request a Quote” form must collect:
+• Name, phone number, and email  
+• Project type, location, and preferred start date  
+• Project description, budget range, and photo uploads  
+
+Submissions should arrive in my inbox and be saved in the site’s back-end for easy follow-up.
+
+Deliverables
+• Responsive website in the bold, rugged style described  
+• Fully functional quote form with validation, spam protection, email alerts, and admin storage  
+• Basic on-page SEO setup and meta data placeholders  
+• Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
+
+The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
