@@ -3,6 +3,17 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Zoho Inventory Xero Shopify Integration Expert</title><link>https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration</link><guid isPermaLink="false">freelancer:40844095</guid><pubDate>Tue, 01 Dec 2026 02:29:48 GMT</pubDate><description>30-250 AUD | We’re an Australian business selling physical products through Shopify and directly through Zoho Inventory. We use Zoho Inventory to manage stock and Xero for accounting. The systems are connected, and we’re looking for someone to audit the setup, fix the remaining issues and show our team how to manage it confidently.
+
+Some sales invoices are reaching Xero correctly. We’ve also seen cases where the invoice syncs but the payment or inventory cost journal fails. On the purchasing side, we need to confirm how supplier bills and payments should flow through, including bills in GBP and payments made from an AUD account.
+
+What we need help with:
+- Review the Shopify → Zoho Inventory → Xero workflow and document which records should sync in each direction.
+- Check account mappings for sales, shipping, discounts, inventory, cost of goods sold and payment clearing.
+- Fix the causes of failed sales payments, supplier bills, bill payments and inventory journals. Review the historical exceptions and show us how to resolve them without duplicate entries.
+- Check the Australian GST and multicurrency setup, and show us how to reconcile Shopify payouts, including fees, against bank deposits.
+- Test and document three scenarios: a paid Shopify sale, a sale entered directly in Zoho, and a foreign-currency supplier bill with its payment.
+- Give us a short written guide and a recorded walkthrough for our team covering day-to-day tasks and what to check when a sync fails.</description></item>
 <item><title>Experienced WordPress &amp; WooCommerce Developer Needed</title><link>https://www.freelancer.com/projects/woocommerce/Experienced-WordPress-WooCommerce-40844039</link><guid isPermaLink="false">freelancer:40844039</guid><pubDate>Tue, 01 Dec 2026 01:58:12 GMT</pubDate><description>250-750 USD | We are looking for an experienced WordPress and WooCommerce developer to build, customize, and optimize a professional e-commerce platform.
 
 **Responsibilities:**
@@ -811,24 +822,6 @@ Deliverables
 • Short hand-over guide (or screen-recorded walk-through) so I can update text, swap photos, and review leads  
 
 The finished site must load in under three seconds on mobile and render correctly in Chrome, Safari, and Edge. Once handed over, I’ll handle content tweaks and future updates, but I’m open to your CMS recommendations—WordPress, Webflow, or any option that keeps edits simple.</description></item>
-<item><title>Shopify Wellness Product Store Setup</title><link>https://www.freelancer.com/projects/shopify-site/Shopify-Wellness-Product-Store-Setup</link><guid isPermaLink="false">freelancer:40841544</guid><pubDate>Sun, 29 Nov 2026 14:16:04 GMT</pubDate><description>30-250 USD | I need a conversion-focused Shopify store built for BumpBan, a health and wellness brand aimed at adults who want everyday self-care products. The objective is straightforward: sell our physical products directly to customers, no pre-orders or enquiry forms—just a smooth path from product page to checkout.
-
-Theme &amp; Branding  
-• Choose a clean, mobile-first theme that fits a modern wellness aesthetic  
-• Apply our colours, fonts and logo so every page feels on-brand  
-
-Store Configuration  
-• Upload the entire product catalogue with images, variants and persuasive descriptions  
-• Build intuitive collections, menus and search so shoppers reach what they need fast  
-• Configure payment gateways, shipping zones, taxes and email notifications  
-• Install essential apps for reviews, abandoned-cart recovery and analytics  
-
-Optimisation &amp; Launch  
-• Optimise product pages and metadata for SEO  
-• Test performance across the latest desktop and mobile browsers  
-• Provide a short hand-over guide so my team can manage inventory, promotions and basic edits after go-live  
-
-Acceptance is complete when I can place a test order end-to-end without errors and the store loads correctly on Chrome, Safari and common mobile browsers. If you have past Shopify builds in the wellness space, please add those links when you respond.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
