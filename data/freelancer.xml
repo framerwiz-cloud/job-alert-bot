@@ -3,6 +3,13 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build a Scalable E-Commerce Store</title><link>https://www.freelancer.com/projects/javascript/Build-Scalable-Commerce-Store</link><guid isPermaLink="false">freelancer:40844545</guid><pubDate>Tue, 01 Dec 2026 08:03:56 GMT</pubDate><description>250-750 EUR | E-commerce Developer – Build an Online Store from Scratch
+
+We are looking for an experienced E-commerce Developer to create a new online store from the ground up. The goal is to build a modern, scalable, and fully functional e-commerce platform with a professional design, intuitive navigation, and a seamless shopping experience across desktop and mobile devices.
+
+Responsibilities include developing the website architecture, implementing product catalogs and category pages, setting up shopping cart and checkout functionality, integrating payment gateways and shipping services, configuring customer accounts, and developing custom features. The project will also involve third-party API integrations, database management, performance optimization, and ensuring the overall reliability of the platform.
+
+The ideal candidate should have strong experience in e-commerce development, frontend and backend technologies, PHP, JavaScript, HTML, CSS, and database management. Experience with platforms such as Magento, WooCommerce, Shopify, or PrestaShop is highly desirable.</description></item>
 <item><title>Loan Brokerage &amp; CRM Web App</title><link>https://www.freelancer.com/projects/web-development/Loan-Brokerage-CRM-Web-App</link><guid isPermaLink="false">freelancer:40844538</guid><pubDate>Tue, 01 Dec 2026 07:59:09 GMT</pubDate><description>250-750 GBP | I need a straightforward, fully-functional web application that lets my loan brokerage run from one place. I only have a basic understanding of tech, so please keep everything as simple and intuitive as possible.
 
 What I’m after  
@@ -892,33 +899,6 @@ Ideal Skills and Experience:
 - Familiarity with integrating customer reviews and trust badges
 
 Looking for a freelancer who can make my brand look more premium and trustworthy while simplifying the customer journey to boost orders.</description></item>
-<item><title>Car Enthusiast Shopify POD Store Setup</title><link>https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store</link><guid isPermaLink="false">freelancer:40841938</guid><pubDate>Sun, 29 Nov 2026 20:33:28 GMT</pubDate><description>75-150 USD | Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negotiations
-
-We have started a new YouTube channel “The Little Village Garage” which is a father and son show fixing, restoring and customising cars
-
-
-I’m building a print-on-demand Shopify store that sells clothing and accessories designed specifically for car enthusiasts. The goal is to open with a polished, conversion-ready site that feels like a true brand from day one and can scale easily once live.  
-
-Here’s what needs to happen:
-
-• Theme installed and customized so the visuals, fonts, and colour palette match an automotive look and feel—bold, clean, a touch of motorsport style.  
-• Print-on-demand integration (Printful, Printify, or a comparable partner) fully connected, including shipping and tax settings, so orders flow automatically.  
-• An initial product line of branded T-shirts, hoodies, caps, and accessory items uploaded with mock-ups, compelling descriptions, and SEO-friendly tags. I’d like at least 50 SKUs ready for launch.  
-• Collections, menus, home page banners, and product pages structured for quick navigation—from “Performance Tees” to “Track-Day Hoodies.”  
-• Payment gateways, legal pages, and basic apps (reviews, email capture) configured.  
-• Google Analytics, Facebook Pixel, and basic on-page SEO set up so we can start measuring traffic and conversions immediately.  
-
-Artwork has been created ready for the designs 
-
-Acceptance criteria  
-• Store passes Shopify checklist with no critical errors.  
-• Test order completes successfully end-to-end and shows up in the POD dashboard.  
-• All images are high-resolution, on-brand, and load quickly.  
-• Mobile and desktop views look equally sharp.  
-
-Once complete I can handle day-to-day marketing; I just need the technical and design foundation solidly in place.
-
-Domain name has been purchased ready to link to store from GoDaddy and business bank account is ready</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
