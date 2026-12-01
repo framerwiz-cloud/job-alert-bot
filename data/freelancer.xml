@@ -3,6 +3,32 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Experienced WordPress &amp; WooCommerce Developer Needed</title><link>https://www.freelancer.com/projects/woocommerce/Experienced-WordPress-WooCommerce-40844039</link><guid isPermaLink="false">freelancer:40844039</guid><pubDate>Tue, 01 Dec 2026 01:58:12 GMT</pubDate><description>250-750 USD | We are looking for an experienced WordPress and WooCommerce developer to build, customize, and optimize a professional e-commerce platform.
+
+**Responsibilities:**
+- Develop a professional, responsive WordPress website.
+- Set up and customize WooCommerce functionality.
+- Design an attractive, user-friendly storefront.
+- Customize themes, plugins, and website features.
+- Integrate payment gateways and shipping solutions.
+- Optimize website speed, security, and performance.
+- Ensure compatibility across desktop, tablet, and mobile devices.
+- Implement SEO-friendly website structures.
+- Provide ongoing technical support and maintenance if required.
+
+**Requirements:**
+- Strong experience with WordPress and WooCommerce.
+- Excellent knowledge of PHP, HTML, CSS, JavaScript, and MySQL.
+- Experience with custom themes, plugins, and API integrations.
+- Strong understanding of e-commerce functionality.
+- Previous portfolio of completed WooCommerce projects.
+- Good communication and problem-solving skills.
+
+**To Apply:**
+
+Please share your portfolio, examples of WooCommerce websites you have developed, estimated project timeline, and proposed budget.
+
+We are looking for a reliable developer who can deliver a high-quality, scalable, and professional e-commerce platform.</description></item>
 <item><title>Domain &amp; Hosting Setup Assistance</title><link>https://www.freelancer.com/projects/cpanel/Domain-Hosting-Setup-Assistance</link><guid isPermaLink="false">freelancer:40843884</guid><pubDate>Mon, 30 Nov 2026 23:08:27 GMT</pubDate><description>30-250 AUD | I’m getting ready to put a new site online and need an experienced hand to guide the full domain-and-hosting process. From selecting or transferring the right domain through to pointing DNS, installing SSL, and making sure the hosting account is properly configured, I want everything running smoothly before the site goes live.
 
 Here’s what I expect:
@@ -803,20 +829,6 @@ Optimisation &amp; Launch
 • Provide a short hand-over guide so my team can manage inventory, promotions and basic edits after go-live  
 
 Acceptance is complete when I can place a test order end-to-end without errors and the store loads correctly on Chrome, Safari and common mobile browsers. If you have past Shopify builds in the wellness space, please add those links when you respond.</description></item>
-<item><title>Web App Code Verification for Board Game Design Tools</title><link>https://www.freelancer.com/projects/typescript/Web-App-Code-Verification-for</link><guid isPermaLink="false">freelancer:40841535</guid><pubDate>Sun, 29 Nov 2026 14:08:02 GMT</pubDate><description>1500-3000 CAD | I need an experienced developer to review and verify an existing web app vibe coded in TypeScript and React with a PHP MySQL backend. The app is designed to provide a suite of tools for Board Game Design.
-
-Key areas to focus on:
-- Board game design tools and calculations
-- User accounts, saved projects, and data integrity
-- Overall code security, identifying errors, and performance optimization
-
-Ideal Skills and Experience:
-- Strong proficiency in TypeScript, React, PHP, and MySQL
-- Experience in developing and securing web applications
-- Attention to detail and problem-solving skills
-- Background in tools or applications for design purposes is a plus
-
-Please provide examples of similar work done and your approach to code verification.</description></item>
 <item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
 
 Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
