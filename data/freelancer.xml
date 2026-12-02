@@ -3,6 +3,16 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Migrate loveable Site to Shinjiru via GitHub and changing text</title><link>https://www.freelancer.com/projects/git/Migrate-loveable-Site-Shinjiru-via</link><guid isPermaLink="false">freelancer:40846979</guid><pubDate>Wed, 02 Dec 2026 16:31:00 GMT</pubDate><description>30-250 EUR | I already have full GitHub access to the site’s repository as well as my Shinjiru hosting login. What I need is straightforward:
+
+• clone or pull the repo,  
+• adjust several pieces of page wording, headings and descriptions that I will specify,  
+• commit those edits back to GitHub,  
+• deploy the updated build to my Shinjiru account so the live domain shows the changes.
+
+The codebase may be plain HTML/CSS/JS, React, or something in between—I’m not entirely sure—so you’ll need to inspect the project, install any dependencies if a build step is required, and handle the transfer with Git, SSH or FTP as you see fit.
+
+The job is complete when the corrected pages are visible on Shinjiru and the repository reflects the same text updates. Let me know up-front if you need SSH keys, DNS tweaks, or any other access so I can provide it quickly. A fast turnaround is appreciated.</description></item>
 <item><title>AI UK Accounting Practice MVP</title><link>https://www.freelancer.com/projects/postgresql/Accounting-Practice-MVP</link><guid isPermaLink="false">freelancer:40846970</guid><pubDate>Wed, 02 Dec 2026 14:36:17 GMT</pubDate><description>250-750 USD | Build an AI-powered UK accounting practice MVP using Next.js, TypeScript, Tailwind CSS and PostgreSQL. Include secure login, role-based access, dashboard, client management, onboarding, document uploads, OCR and AI-assisted bookkeeping. The AI workbench must extract data, categorise transactions, score confidence and detect anomalies. Add Green/Amber/Red risk levels, specialist escalation, tasks, notifications, deadlines, approval centre, client portal and audit trail. Use deterministic financial calculations, encrypted storage, tenant separation and version control. AI may prepare and recommend but must never approve advice, payroll, payments or submissions. Require human approval and separate submission authorisation. Start with mocked AI and integrations, demo data and automated tests. Design multi-tenant SaaS and subscription support. Add VAT, Self Assessment, Corporation Tax, payroll, accounting software, HMRC and Companies House integrations in later releases. Mobile-first setup.</description></item>
 <item><title>Data Dashboard UI/UX Web Design</title><link>https://www.freelancer.com/projects/ui-design/Data-Dashboard-Web-Design</link><guid isPermaLink="false">freelancer:40846917</guid><pubDate>Wed, 02 Dec 2026 14:12:17 GMT</pubDate><description>250-750 USD | I’m building a data-centric web app whose sole purpose is to surface reports and live dashboards in a way that feels effortless for end-users. I already have the backend logic underway; what I need now is a thoughtful UI and UX that turns raw numbers into an intuitive visual story.
 
@@ -1000,24 +1010,6 @@ Your proposal must include:
 5. Confirmation that you understand and are interested in the proposed collaboration model.
 
 Please apply only if you are genuinely interested in the opportunity and agree with the project requirements. I am looking for quality, commitment, and a serious long-term collaborator—not a large number of random applications.</description></item>
-<item><title>Homepage Redesign &amp; Interface Upgrade</title><link>https://www.freelancer.com/projects/web-design/Homepage-Redesign-Interface-Upgrade</link><guid isPermaLink="false">freelancer:40842210</guid><pubDate>Mon, 30 Nov 2026 01:16:52 GMT</pubDate><description>250-750 USD | My site, https://classassignmenthelp.com, needs a fresh face and smoother feel. The first priority is a complete overhaul of the homepage design and layout so it instantly presents us as a professional and academic resource rather than a generic essay mill. Clean typography, an authoritative color palette, academic-styled iconography, and purposeful whitespace should guide every pixel.
-
-I want visitors to land, absorb our value proposition, and naturally flow toward the next step—whether that is exploring subjects, comparing service tiers, or clicking straight into the order flow. While the core functionality (assignment request forms, login, payment integrations) already exists, the interface feels dated and scattered. The new frontend has to be responsive, quick to load, and built with maintainability in mind—think semantic HTML5, accessible ARIA tags, lightweight CSS frameworks, and unobtrusive JavaScript.
-
-Deliverables
-• High-fidelity homepage mock-up (Figma, XD, or Sketch) signed off by me before coding.  
-• Production-ready HTML/CSS/JS (Bootstrap 5 or equivalent is fine).  
-• Smooth integration with my current PHP backend without breaking existing order logic.  
-• Handover documentation describing file structure and any third-party libraries used.
-
-Acceptance criteria
-The redesigned homepage must:
-1. Score 90+ in Google Lighthouse for performance and accessibility on desktop and mobile.  
-2. Clearly highlight our academic credibility and tutoring focus.  
-3. Provide an intuitive, above-the-fold path that encourages visitors to continue deeper into the site in under two clicks.  
-4. Render flawlessly across Chrome, Firefox, Safari, Edge, and recent mobile browsers.
-
-If this sounds like your specialty, show me a relevant portfolio piece or quick wireframe concept when you reply so I can see your design thinking.</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
 Key improvements needed:
