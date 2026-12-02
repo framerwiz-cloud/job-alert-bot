@@ -3,17 +3,85 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Local Service Info Website</title><link>https://www.freelancer.com/projects/web-design/Local-Service-Info-Website-40847227</link><guid isPermaLink="false">freelancer:40847227</guid><pubDate>Wed, 02 Dec 2026 17:28:14 GMT</pubDate><description>30-250 USD | I need a small, clean website that simply lets visitors see what my local service business offers and how much each service costs. The entire goal is to present our services and prices clearly on a modern, mobile-friendly site, so new customers can understand what we do at a glance and reach out by phone or email.
+<item><title>Automotive Car Website</title><link>https://www.freelancer.com/projects/web-design/Local-Service-Info-Website-40847227</link><guid isPermaLink="false">freelancer:40847227</guid><pubDate>Wed, 02 Dec 2026 17:32:49 GMT</pubDate><description>30-250 USD | I'm looking for a freelance web developer to create a modern, professional, and user-friendly website for a used car dealership. I want the website to have a similar layout, functionality, and overall feel to Xtreme Auto Mall.
 
-A typical four-to-five-page structure (Home, About, Services &amp; Prices, and a basic Contact page) should be plenty. Design must load fast, look professional on phones and desktops, and be easy for me to update later—whether you build it in WordPress, Webflow, or another intuitive CMS.
+The primary purpose of the website is to showcase our available vehicle inventory, attract potential buyers, generate leads, and make it easy for customers to inquire about vehicles.
 
-Key deliverables  
-• Fully responsive website with a “Services &amp; Prices” section prominently displayed  
-• Simple contact form or click-to-call/email links  
-• Basic on-page SEO setup (titles, meta descriptions, alt tags)  
-• Handover of all editable files and login credentials
+Required Website Features
 
-Please include a brief outline of your proposed platform, any relevant sample sites, and an estimated timeline for completing the build.</description></item>
+1. Homepage
+
+Clean, modern, and professional design.
+
+Dealership branding, logo, and contact information.
+
+Featured or recently added vehicles.
+
+Easy-to-navigate menu.
+
+Prominent buttons for browsing inventory and contacting the dealership.
+
+2. Vehicle Inventory Page
+
+Display available vehicles in an organized grid or listing format.
+
+Each vehicle should have photos, year, make, model, mileage, and asking price.
+
+Search and filtering options (price, make, model, year, and vehicle type).
+
+Individual vehicle listing pages with additional photos and specifications.
+
+3. Individual Vehicle Pages
+
+Multiple vehicle photos.
+
+Vehicle description and specifications.
+
+Price, mileage, VIN, and stock number.
+
+Contact or inquiry button.
+
+Option to call or text the dealership directly.
+
+4. Financing &amp; Contact
+
+Financing inquiry form.
+
+General contact form for potential buyers.
+
+Dealership phone number, email, address, and business hours.
+
+Direct links to call, text, and Google Maps.
+
+5. Mobile-Friendly Design
+
+Website must work properly on desktop, tablets, and mobile devices.
+
+Simple navigation and fast-loading pages.
+
+Additional Preferences
+
+Easy-to-use backend where I can add, edit, and remove vehicle listings without needing a developer.
+
+Ability to upload vehicle photos and update pricing.
+
+Basic SEO setup to help the dealership appear in Google search results.
+
+Social media integration.
+
+Design Inspiration
+
+Reference website: https://www.xtremeautomd.com/
+
+I am looking for a similar overall structure and functionality, but with original branding, colors, images, and content for my dealership. I do not want an exact copy.
+
+Budget &amp; Expectations
+
+My current budget is $30–$300. I am open to using WordPress, Wix, or another affordable website platform.
+
+I would prefer a developer who can use an existing automotive dealership template and customize it rather than building everything from scratch.
+
+Please include examples of previous dealership, automotive, or inventory-based websites you have developed.</description></item>
 <item><title>Migrate loveable Site to Shinjiru via GitHub and changing text</title><link>https://www.freelancer.com/projects/git/Migrate-loveable-Site-Shinjiru-via</link><guid isPermaLink="false">freelancer:40846979</guid><pubDate>Wed, 02 Dec 2026 16:31:00 GMT</pubDate><description>30-250 EUR | I already have full GitHub access to the site’s repository as well as my Shinjiru hosting login. What I need is straightforward:
 
 • clone or pull the repo,  
