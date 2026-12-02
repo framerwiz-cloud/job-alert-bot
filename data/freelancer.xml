@@ -3,6 +3,29 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Non-Profit Website &amp; Donation Integration</title><link>https://www.freelancer.com/projects/web-development/Non-Profit-Website-Donation-Integration</link><guid isPermaLink="false">freelancer:40847333</guid><pubDate>Wed, 02 Dec 2026 18:52:27 GMT</pubDate><description>5000-10000 USD | I need a complete, modern website built for my non-profit that clearly explains who we are, highlights our work, and makes it simple for supporters to give. The site should feel welcoming, load quickly, and be easy for my small team to update without touching code.
+
+Pages &amp; sections  
+• About Us, Our Work, and clear Contact details so visitors immediately understand our mission and can reach out.  
+• News, Events, and Success Stories presented in a blog-style format that we can update ourselves to keep momentum high.  
+• A dedicated Donation &amp; Fund page that supports one-time online gifts, monthly recurring contributions, and a link-out option to an existing external donation portal.
+
+Donation flow  
+The on-site donation form must process secure payments (Stripe, PayPal, or a similar PCI-compliant gateway—open to your recommendation) and automatically send receipts. Recurring donors should be able to manage their own subscriptions from a simple dashboard or emailed link.
+
+Content management  
+WordPress, Wix, Squarespace, or another mainstream CMS is fine, provided it lets us:  
+• add new posts with images and video,  
+• edit page text easily, and  
+• track basic site analytics.
+
+Deliverables  
+1. Fully-functional live website on our domain, mobile-responsive and SEO-ready.  
+2. Integrated donation system covering all three options above, tested end-to-end.  
+3. Administrator guide (brief screencast or PDF) showing how to add content, edit pages, and pull donation reports.  
+4. Two weeks of post-launch support for any tweaks or bug fixes.
+
+I have logos, color guidelines, and draft copy ready to share once we get started.</description></item>
 <item><title>WordPress (using DIVI + Ninja Forms) Seasonal Content Assistant</title><link>https://www.freelancer.com/projects/website-management/WordPress-using-DIVI-Ninja-Forms</link><guid isPermaLink="false">freelancer:40847270</guid><pubDate>Wed, 02 Dec 2026 18:07:32 GMT</pubDate><description>15-25 USD/hr | Looking for a Wordpress assistant to handle seasonal content updating for a Wordpress website using DIVI and Ninja Forms for an afterschool sports program for 7 schools. It needs homepage banner  replaced twice a year, and the Ninja Forms content (emailed to you word for word) for each school updated a few times during the school year. Work needs to be done within a couple of days of being assigned - at most. Assistant needs to be able to start at the beginning of January 2027. Website theme and plugins also need to be kept updated.</description></item>
 <item><title>Automotive Car Website</title><link>https://www.freelancer.com/projects/web-design/Local-Service-Info-Website-40847227</link><guid isPermaLink="false">freelancer:40847227</guid><pubDate>Wed, 02 Dec 2026 17:32:49 GMT</pubDate><description>30-250 USD | I'm looking for a freelance web developer to create a modern, professional, and user-friendly website for a used car dealership. I want the website to have a similar layout, functionality, and overall feel to Xtreme Auto Mall.
 
@@ -1008,27 +1031,6 @@ The priority is a polished, conversion-focused front end. That means taking my e
 Everything must remain fully responsive, fast-loading, and editable through the theme customiser so my team can tweak copy or images without touching code.
 
 Deliverables will be reviewed on a staging theme before we publish, and I’ll supply Figma links plus brand assets the moment we start. If you’re comfortable working with Shopify Online Store 2.0, liquid, JSON templates, and standard SEO best practices, this should be a straightforward build.</description></item>
-<item><title>Custom E-Commerce Website Build</title><link>https://www.freelancer.com/projects/woocommerce/Custom-Commerce-Website-Build-40842418</link><guid isPermaLink="false">freelancer:40842418</guid><pubDate>Mon, 30 Nov 2026 04:38:25 GMT</pubDate><description>250-750 CAD | I’m launching an online store for physical goods that will be shipped to customers, and I need the full website built from the ground up. The shop has to feel modern, load quickly on mobile, and guide visitors smoothly from browsing to checkout.
-
-Core shopper experience  
-• Robust search and layered filtering so visitors can zero-in on items fast.  
-• Secure account creation with dashboards where buyers can view, track, and manage their orders.  
-• Verified product-review capability to build trust and drive repeat sales.  
-• Delivery and local pickup options shown clearly at checkout, with real-time shipping rates where possible.
-
-Checkout &amp; payments  
-Please integrate credit/debit card processing (Stripe or similar), PayPal or equivalent wallets, and a cash-on-delivery / pay-at-pickup option. Each method must settle correctly in the order management panel and trigger confirmation emails.
-
-Back-office essentials  
-An admin area that lets me add or edit products, manage inventory, create coupons, and export order data is mandatory. Automatic tax calculations and basic analytics would be a bonus.
-
-Tech stack  
-I’m flexible—WooCommerce, Shopify, or a custom Laravel / React build all work as long as the result meets the above needs and is easy for a non-developer to maintain. Suggest the best fit and any premium plugins or themes you recommend (licensing costs are fine; just flag them upfront).
-
-Launch &amp; hand-off  
-Before we go live, I’ll need end-to-end testing, speed optimisation, and a quick hand-over session or screen-share so I’m comfortable running daily operations.
-
-If you’ve proven e-commerce work in your portfolio and can hit these marks, let’s talk about timelines and milestones.</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
 Key improvements needed:
