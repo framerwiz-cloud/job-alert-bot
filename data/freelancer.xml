@@ -3,6 +3,18 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>U-Haul Storage Unit Payment Link</title><link>https://www.freelancer.com/projects/api-integration/Haul-Storage-Unit-Payment-Link</link><guid isPermaLink="false">freelancer:40845979</guid><pubDate>Wed, 02 Dec 2026 03:18:16 GMT</pubDate><description>25-100 USD | I need a single, share-able payment link that plugs directly into U-Haul’s payment gateway so customers can secure a brand-new self-storage rental in just a few clicks. Before they pay, the link must let them pick the unit size, desired move-in date, and facility location. Only sizes that are actually available at that moment should appear, so a live call to U-Haul’s inventory is essential—no manual updates.
+
+Here’s what I expect:
+
+• A branded, mobile-friendly checkout page (or embeddable widget) that connects to U-Haul’s backend for both real-time availability and secure card processing.  
+• Smooth selection flow: location ➝ size ➝ move-in date ➝ pay.  
+• Clear confirmation screen plus an email receipt that includes unit details and payment reference.  
+• Simple way for me to pull basic reports or view transactions later (even if that’s routed through U-Haul’s existing dashboard).  
+
+Tech stack is up to you—JavaScript, PHP, or any framework that plays nicely with U-Haul’s API and supports HTTPS. Just keep it lightweight and easy for me to drop onto my website or send as a standalone link.
+
+When you hand it over, I’ll need the fully-commented source, deployment instructions, and a short video or text walkthrough so I can tweak branding or wording later.</description></item>
 <item><title>Design a Luxury One-Page Shoppable Landing Page for a Women's Activewear Brand</title><link>https://www.freelancer.com/projects/web-design/Design-Luxury-One-Page-Shoppable</link><guid isPermaLink="false">freelancer:40845899</guid><pubDate>Wed, 02 Dec 2026 02:05:32 GMT</pubDate><description>30-100 USD | I am launching a women’s activewear brand called Me vs. Me Active and am looking for an experienced web designer/developer to create a beautiful, professional, and fully functional one-page shoppable landing page.
 
 My brand focuses on fitness, confidence, personal growth, and empowering women.
@@ -819,14 +831,6 @@ Start your bid with "Still You" and include:
 The theme you'd use for E'LORE and why
 One idea that appeals to women and makes men buy it as a gift
 Your best fixed price, timeline and revisions</description></item>
-<item><title>Complete Luxury Skincare Shopify Store Setup</title><link>https://www.freelancer.com/projects/ecommerce/Complete-Luxury-Skincare-Shopify-Store</link><guid isPermaLink="false">freelancer:40842090</guid><pubDate>Sun, 29 Nov 2026 23:10:54 GMT</pubDate><description>375-750 USD | I need an experienced Shopify expert to complete my luxury women's skincare store. The tasks include:
-- Customizing a premium Shopify theme with ivory, champagne gold, and warm nude colors, using elegant serif fonts for a high-end look.
-- Creating and optimizing pages: Home, Product (single jar $39, 2-jar set $70), Our Story, FAQ, Contact, and policy pages.
-- Setting up waitlist/pre-order signup (for January shipping), payments, taxes, shipping, and basic SEO.
-- Ensuring the site is mobile-friendly and ready to connect to a fulfillment warehouse later.
-- Providing a short recorded walkthrough for me to manage the store independently.
-
-I will provide the logo, photos, and copy. The project must be completed in 3–4 days with work done directly in my Shopify account (no subcontracting).</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
 Key improvements needed:
