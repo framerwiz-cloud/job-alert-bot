@@ -3,6 +3,7 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>AI UK Accounting Practice MVP</title><link>https://www.freelancer.com/projects/postgresql/Accounting-Practice-MVP</link><guid isPermaLink="false">freelancer:40846970</guid><pubDate>Wed, 02 Dec 2026 14:36:17 GMT</pubDate><description>250-750 USD | Build an AI-powered UK accounting practice MVP using Next.js, TypeScript, Tailwind CSS and PostgreSQL. Include secure login, role-based access, dashboard, client management, onboarding, document uploads, OCR and AI-assisted bookkeeping. The AI workbench must extract data, categorise transactions, score confidence and detect anomalies. Add Green/Amber/Red risk levels, specialist escalation, tasks, notifications, deadlines, approval centre, client portal and audit trail. Use deterministic financial calculations, encrypted storage, tenant separation and version control. AI may prepare and recommend but must never approve advice, payroll, payments or submissions. Require human approval and separate submission authorisation. Start with mocked AI and integrations, demo data and automated tests. Design multi-tenant SaaS and subscription support. Add VAT, Self Assessment, Corporation Tax, payroll, accounting software, HMRC and Companies House integrations in later releases. Mobile-first setup.</description></item>
 <item><title>Data Dashboard UI/UX Web Design</title><link>https://www.freelancer.com/projects/ui-design/Data-Dashboard-Web-Design</link><guid isPermaLink="false">freelancer:40846917</guid><pubDate>Wed, 02 Dec 2026 14:12:17 GMT</pubDate><description>250-750 USD | I’m building a data-centric web app whose sole purpose is to surface reports and live dashboards in a way that feels effortless for end-users. I already have the backend logic underway; what I need now is a thoughtful UI and UX that turns raw numbers into an intuitive visual story.
 
 Here’s what I have in mind. Users land on a clean, responsive workspace where key metrics and interactive charts are immediately visible. They should be able to drill down, filter or search through datasets, and—even better—export a snapshot of the insights when they need to share results. Smooth micro-interactions, clear typography, and an accessible colour palette are important to me because the audience ranges from data-savvy analysts to casual viewers who just want the headline numbers.
@@ -1017,16 +1018,6 @@ The redesigned homepage must:
 4. Render flawlessly across Chrome, Firefox, Safari, Edge, and recent mobile browsers.
 
 If this sounds like your specialty, show me a relevant portfolio piece or quick wireframe concept when you reply so I can see your design thinking.</description></item>
-<item><title>Editorials Website Development</title><link>https://www.freelancer.com/projects/content-management-system/Editorials-Website-Development</link><guid isPermaLink="false">freelancer:40842180</guid><pubDate>Mon, 30 Nov 2026 00:48:09 GMT</pubDate><description>250-750 AUD | I'm looking for a straightforward website to host my short daily editorials. 
-
-Key features should include:
-- A simple, newest-to-oldest article list organization.
-- Ability for me to upload articles as files. 
-
-Ideal skills and experience:
-- Web development expertise
-- Experience with user-friendly content management systems
-- Ability to create a clean, simple layout</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
 Key improvements needed:
