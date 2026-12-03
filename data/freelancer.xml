@@ -3,16 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Technology Education Blog Articles</title><link>https://www.freelancer.com/projects/blog-writing/Technology-Education-Blog-Articles</link><guid isPermaLink="false">freelancer:40849284</guid><pubDate>Thu, 03 Dec 2026 22:30:24 GMT</pubDate><description>250-750 USD | I need a skilled English writer who can craft clear, engaging blog articles that teach readers about technology and software. Each post should feel approachable to non-experts yet still satisfy professionals looking for depth. You will be writing strictly educational pieces—no product pushes—so the focus is on explaining concepts, breaking down jargon, and offering practical examples that help readers understand how various tools, platforms, or trends actually work.
-
-You can expect to:  
-• Research current tech or software topics we agree on together.  
-• Produce polished, fact-checked drafts in Google Docs that run roughly 1,000–1,500 words.  
-• Structure content for easy online reading: compelling introduction, logical sub-headings, concise paragraphs, and takeaway summaries.  
-• Optimise naturally for search (basic on-page SEO, keyword use, meta description) without compromising readability.  
-• Deliver articles ready for quick upload to WordPress.
-
-I will review each draft for clarity, technical accuracy, and tone. Once approved, you hand over the final editable file. If this sounds like your strength, let’s start with one article and, if it meets the mark, move on to a steady flow of pieces.</description></item>
 <item><title>Fast Mobile-Friendly Service Website</title><link>https://www.freelancer.com/projects/web-design/Fast-Mobile-Friendly-Service-Website</link><guid isPermaLink="false">freelancer:40849275</guid><pubDate>Thu, 03 Dec 2026 22:19:20 GMT</pubDate><description>250-750 USD | I need a clean, lightweight website that loads quickly on mobile and desktop alike. It will represent a home- or local-service business—think repairs, cleaning, or similar trades—so the design must inspire trust and make it effortless for visitors to get in touch.
 
 Scope  
@@ -855,6 +845,21 @@ Deliverables
 • Basic instructions or short video so I can manage content, statuses, and messages myself
 
 Feel free to build on WordPress with Gravity Forms, a no-code platform like Webflow plus Memberstack, or a custom stack—what matters most is reliability, security, and a friction-free user experience for my carriers.</description></item>
+<item><title>One-Page Landing Page Coding</title><link>https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding</link><guid isPermaLink="false">freelancer:40845608</guid><pubDate>Tue, 01 Dec 2026 21:39:33 GMT</pubDate><description>30-250 USD | I already have the full layout and copy approved, so I now need a developer to turn that finished design into a fast, responsive one-page website. The only action I want visitors to take is to tap the phone number and place a call—there’s no need for form submissions, databases, or other integrations.
+
+Please code the page so it mirrors the design pixel-for-pixel, looks good on all current browsers and common screen sizes, and loads quickly. Clean, well-commented HTML, CSS, and vanilla JavaScript (or a lightweight framework if you prefer) are fine—as long as the final deliverable is easy for me to drop onto my host and go live.
+
+Deliverables
+• Fully responsive single-page site matching my design files exactly  
+• Click-to-call link on the phone number that works across desktop and mobile  
+• All source files (HTML, CSS, JS, images, fonts) packaged and ready for upload  
+
+Acceptance criteria
+• Visual match to the supplied mock-ups at 320 px, 768 px, and 1440 px widths  
+• No console errors and a Lighthouse performance score above 90  
+• Phone link dials correctly on iOS, Android, and desktop telephony apps  
+
+If you can meet these points and turn it around quickly, let’s get started right away.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
