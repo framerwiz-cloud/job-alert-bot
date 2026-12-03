@@ -3,6 +3,17 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fast Mobile-Friendly Service Website</title><link>https://www.freelancer.com/projects/web-design/Fast-Mobile-Friendly-Service-Website</link><guid isPermaLink="false">freelancer:40849275</guid><pubDate>Thu, 03 Dec 2026 22:19:20 GMT</pubDate><description>250-750 USD | I need a clean, lightweight website that loads quickly on mobile and desktop alike. It will represent a home- or local-service business—think repairs, cleaning, or similar trades—so the design must inspire trust and make it effortless for visitors to get in touch.
+
+Scope  
+• Four core pages: Home, About, Services, and Contact  
+• Responsive layout tested across modern smartphones, tablets, and desktops  
+• Clear calls-to-action that encourage customer enquiries  
+• SEO-ready structure, fast page speed, and secure HTTPS setup
+
+On the Contact page I’d like a straightforward form plus prominently displayed phone and email details so prospects can choose their preferred way to reach out.
+
+You’re free to build in WordPress, Webflow, or a hand-coded stack so long as the final site is easy for me to update. Please include brief notes on any plugins, frameworks, or assets you plan to use when you submit.</description></item>
 <item><title>WooCommerce Store Conversion Audit &amp; Fix -- 2</title><link>https://www.freelancer.com/projects/php/WooCommerce-Store-Conversion-Audit-Fix</link><guid isPermaLink="false">freelancer:40849122</guid><pubDate>Thu, 03 Dec 2026 19:13:23 GMT</pubDate><description>250-750 USD | I need a seasoned WooCommerce specialist to step into my online printing store, dissect every step of the shopping journey, and turn that insight into higher sales. My biggest priority is boosting completed purchases; I’m not certain where shoppers abandon us—product pages, cart, or payment—so I want clear data-driven answers rather than guesses.
 
 It's going to be very difficult for me to decide which freelancer to work with, without knowing what you are capable of. So please contact me for the website address and I hope you can give me an overview of what you would change and how that would increase conversions.
@@ -834,47 +845,6 @@ Deliverables
 • Basic instructions or short video so I can manage content, statuses, and messages myself
 
 Feel free to build on WordPress with Gravity Forms, a no-code platform like Webflow plus Memberstack, or a custom stack—what matters most is reliability, security, and a friction-free user experience for my carriers.</description></item>
-<item><title>WooCommerce Online Store for HVAC Parts Supplier (about 330 Products)</title><link>https://www.freelancer.com/projects/woocommerce/WooCommerce-Online-Store-for-HVAC</link><guid isPermaLink="false">freelancer:40845617</guid><pubDate>Tue, 01 Dec 2026 21:46:08 GMT</pubDate><description>250-750 AUD | About us:
-Advanced Air Parts Pty Ltd is an HVAC air-distribution parts supplier based in Prestons, NSW. We need a simple, professional online store built on WordPress and WooCommerce.
-
-Scope of work:
-WordPress and WooCommerce setup and configuration.
-
-Clean, responsive, mobile-friendly design using our logo and brand colours. For layout and ease of finding products, see Airfoil: https://airfoil.com.au/
-
-Set up 13 product categories (grilles, diffusers, fans and other HVAC parts).
-
-Import about 330 products from our spreadsheet. Each product has a product code, description, size and stock quantity, and we will provide the prices. Most items are size versions of the same product, so each product should be one listing with a size variation, not separate listings.
-
-Product search by product code and description, plus browsing by category. No brand, model or compatibility filters are needed.
-
-Shopping cart and checkout with Stripe card payments and direct bank transfer.
-Flat-rate shipping, plus local pick-up from our warehouse in Prestons.
-
-Admin panel for us to manage products, prices, stock and orders.
-
-Easy way for us to add product photos, detailed descriptions and new products ourselves later.
-
-Basic sales reporting and promotion or discount features.
-
-Testing, speed checks and deployment on our hosting.
-
-Handover guide (video or document) and 14 days of post-launch support.
-
-Not included:
-Hosting, domain, premium paid plugins or licences, payment processing fees, and future integrations such as Xero or advanced shipping. We may add these later as a separate job.
-
-What we will provide:
-Our logo, the product spreadsheet (codes, descriptions, sizes, quantities and prices), and access to hosting.
-
-Timeline:
-2 to 3 weeks.
-
-When bidding, please include:
-Your fixed price for the full scope above
-Your estimated timeline
-Examples of WooCommerce stores you have built, especially ones with product variations
-Bids over $750 AUD will not be considered.</description></item>
 <item><title>One-Page Landing Page Coding</title><link>https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding</link><guid isPermaLink="false">freelancer:40845608</guid><pubDate>Tue, 01 Dec 2026 21:39:33 GMT</pubDate><description>30-250 USD | I already have the full layout and copy approved, so I now need a developer to turn that finished design into a fast, responsive one-page website. The only action I want visitors to take is to tap the phone number and place a call—there’s no need for form submissions, databases, or other integrations.
 
 Please code the page so it mirrors the design pixel-for-pixel, looks good on all current browsers and common screen sizes, and loads quickly. Clean, well-commented HTML, CSS, and vanilla JavaScript (or a lightweight framework if you prefer) are fine—as long as the final deliverable is easy for me to drop onto my host and go live.
