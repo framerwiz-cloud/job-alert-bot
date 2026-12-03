@@ -3,6 +3,19 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WooCommerce High-Load Diagnosis &amp; Fix</title><link>https://www.freelancer.com/projects/woocommerce/WooCommerce-High-Load-Diagnosis-Fix</link><guid isPermaLink="false">freelancer:40848356</guid><pubDate>Thu, 03 Dec 2026 09:54:18 GMT</pubDate><description>20-250 GBP | Our WooCommerce site keeps going down under high load. I need you to find the cause and recommend the fix.
+The problem
+• Down twice in 15 days, plus 500, 521, 522 and 525 errors over Black Friday weekend.
+• 27 Nov: requests to /shop/?filter_… URLs filled all 150 Apache slots and the admin became unreachable.
+• Black Friday: about 750k requests to /shop/ in 24 hours from rotating residential proxies.
+• Cloudflare's cache hit rate is only about 0.09%, so nearly every request reaches the server.
+Setup
+VPS with 3 CPU and 5 GB RAM, AlmaLinux 8, cPanel/WHM, Apache with PHP-FPM, Cloudflare in front. WordPress + WooCommerce, about 200 products.
+What I need
+1.  Find what is causing the high load.
+2.  Recommend the fix, so the site stays up at sale peaks of at least 500 shoppers an hour with paid ads running.
+3.  Tell me whether the server is big enough.
+No changes to the live site without my approval. Please quote a fixed price and timeframe.</description></item>
 <item><title>Clone Full Website in Wix</title><link>https://www.freelancer.com/projects/wix/Clone-Full-Website-Wix</link><guid isPermaLink="false">freelancer:40848101</guid><pubDate>Thu, 03 Dec 2026 06:55:07 GMT</pubDate><description>250-750 AUD | I need my existing website fully recreated in Wix, including all pages, content, images, branding, design, features, and navigation. I own the website and have permission to reuse all materials.
 
 The new site must be responsive across desktop, tablet, and mobile, and include fully functional contact/quote request forms with appropriate notifications.
@@ -895,15 +908,6 @@ Please include examples of previous Wix redesign projects, your proposed approac
 Budget: Open to competitive proposals.
 
 My goal is to create a polished, engaging website that reflects the continued growth and creative direction of Poetiquette 101.</description></item>
-<item><title>Custom Shoe Store Website Build</title><link>https://www.freelancer.com/projects/web-development/Custom-Shoe-Store-Website-Build</link><guid isPermaLink="false">freelancer:40843724</guid><pubDate>Mon, 30 Nov 2026 20:31:27 GMT</pubDate><description>250-750 CAD | I need a clean, responsive website that lets shoppers see available custom shoes and pay through Wise or paypal.
-
-Wise and paypal will be the only checkout option for now, so the build has to follow Wise’s payment-link or API guidelines end-to-end—order total calculation, currency handling, and confirmation pages included. An admin area where I can update style options, upload new sample photos, and track orders is also required.  
-
-Deliverables  
-• Fully functional website (desktop &amp; mobile) connected to Wise and paypal also stripe 
-• Product configurator reflecting colours, materials, style and size with dynamic sample images  
-• Secure order flow, confirmation email, and simple dashboard for order management  
-• Clear hand-off: source code, setup instructions, and any API keys or environment variables needed</description></item>
 <item><title>Claude.ai Pro Subscription Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/Claude-Pro-Subscription-Setup</link><guid isPermaLink="false">freelancer:40842584</guid><pubDate>Mon, 30 Nov 2026 06:34:08 GMT</pubDate><description>2-8 USD/hr | Claude.ai Pro Subscription Assistant -- 2</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
