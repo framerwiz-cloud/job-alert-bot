@@ -3,6 +3,18 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Lead Generating Service Landing Page for SureBath</title><link>https://www.freelancer.com/projects/web-design/Lead-Generating-Service-Landing-Page</link><guid isPermaLink="false">freelancer:40847860</guid><pubDate>Thu, 03 Dec 2026 03:50:09 GMT</pubDate><description>250-750 USD | I need a clean, conversion-oriented landing page that briefly showcases my services and, above all, drives visitors to reach out. The page’s single, clear call to action will be a prominently placed contact form that asks for a visitor’s name, email, phone number, and preferred contact time.  
+
+The look and feel should inspire trust—concise copy, engaging visuals, fast loading, and fully responsive on mobile. I’m open to WordPress, Webflow, or a lightweight HTML/CSS build; whichever you prefer, just ensure the form routes messages straight to my email and can be expanded later if I add more services. Basic on-page SEO (proper headings, meta tags, alt text) is expected so people searching locally can find me.  
+
+Please handle design, development, and deployment to my hosting. When the page is live and tested, hand over editable source files and a short walkthrough so I can update text or images myself.  
+
+Deliverables:  
+• One-page website/landing page, mobile responsive  
+• Integrated contact form (name, email, phone, preferred time) with email notifications  
+• Source files and quick update guide  
+
+I’ll provide logo, service details, and any imagery you need as soon as we start.</description></item>
 <item><title>Comprehensive Technical SEO Audit</title><link>https://www.freelancer.com/projects/wordpress/Comprehensive-Technical-SEO-Audit</link><guid isPermaLink="false">freelancer:40844132</guid><pubDate>Thu, 03 Dec 2026 03:23:17 GMT</pubDate><description>250-750 CAD | I am looking for an experienced Technical SEO Specialist to conduct a comprehensive technical and on-page SEO audit of an established business website. This site ranks overall very high, but we think the site is not functioning at 100%.
 
 The objective is to identify errors, weaknesses, and opportunities within the website's overall structure, layout, technical configuration, and search engine accessibility. Note: This project focuses solely on on-page SEO. Please refrain from referencing off-page techniques like backlink building.
@@ -899,18 +911,6 @@ Here is how I would like you to approach it:
 • Document what you changed so I can maintain the site confidently going forward.  
 
 Acceptance criteria: the same page layout, assets, and URLs must load identically for every tester I provide, across multiple sessions and devices. Once that is proven, the job is finished.</description></item>
-<item><title>WordPress AI Assistant Integration</title><link>https://www.freelancer.com/projects/php/WordPress-Assistant-Integration</link><guid isPermaLink="false">freelancer:40843295</guid><pubDate>Mon, 30 Nov 2026 14:51:59 GMT</pubDate><description>250-750 USD | I need an AI-powered chat assistant added to my WordPress site so visitors can ask questions and get instant, accurate answers. The assistant must draw information from two sources: everything already published on the site (pages and blog posts) and a concise FAQ document that I will supply. Whenever the bot genuinely does not have an answer, it should clearly say so and point the visitor toward the most relevant pages instead of pushing them to email or a form.  
-
-Please handle the full setup: selecting or configuring the most suitable WordPress-compatible AI plugin (OpenAI, GPT-based, or similar), connecting it to the content sources mentioned, styling the widget so it matches my existing theme, and testing to be sure responses remain on-brand and helpful. I also have a handful of outdated images that need swapping for new ones while you are already working in the media library.  
-
-Deliverables  
-• Installed and configured AI chat plugin trained on live site content and my FAQ PDF/Doc  
-• Front-end widget styled to fit current theme colors and typography  
-• Logic verified: if the bot cannot answer, it states that and recommends related pages  
-• Outdated images replaced with the new files I provide  
-• Brief hand-off notes showing me where to update training data in future  
-
-The job is straightforward but I want it done carefully; clean, well-commented settings or snippets are a must so I can maintain the system myself after launch.</description></item>
 <item><title>Claude.ai Pro Subscription Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/Claude-Pro-Subscription-Setup</link><guid isPermaLink="false">freelancer:40842584</guid><pubDate>Mon, 30 Nov 2026 06:34:08 GMT</pubDate><description>2-8 USD/hr | Claude.ai Pro Subscription Assistant -- 2</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
