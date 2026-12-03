@@ -3,6 +3,21 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WooCommerce Store Conversion Audit &amp; Fix</title><link>https://www.freelancer.com/projects/conversion-rate-optimization/WooCommerce-Store-Conversion-Audit-Fix</link><guid isPermaLink="false">freelancer:40849005</guid><pubDate>Thu, 03 Dec 2026 17:32:35 GMT</pubDate><description>750-1500 USD | I need a seasoned WooCommerce specialist to step into my online printing store, dissect every step of the shopping journey, and turn that insight into higher sales. My biggest priority is boosting completed purchases; I’m not certain where shoppers abandon us—product pages, cart, or payment—so I want clear data-driven answers rather than guesses.
+
+You’ll start with a thorough conversion-rate audit that covers site speed, mobile experience, product page structure, cart flow, checkout UX, trust signals, payment integrations, and any friction unique to printing items such as custom artwork uploads. Because we sell mainly stickers, vinyl lettering, banners, and retractable banners, any recommendations must respect the customization options and artwork-preview tools that drive those sales.
+
+Once the issues are mapped, I expect a concise report that:
+
+• pinpoints the bottlenecks in the path to purchase,  
+• quantifies their impact, and  
+• lays out a prioritized, step-by-step fix plan (quick wins vs. deeper work).
+
+After approval, you will implement the fixes yourself—whether that means optimizing WooCommerce settings, improving theme code, refining product-option plugins, tightening tracking (Google Analytics, GA4, Meta Pixel), or installing A/B tests to validate changes. Anything you modify needs clean, documented code and clear rollback notes.
+
+Acceptance criteria: the live store reflects every agreed change; analytics show proper event tracking; and I receive a before/after performance snapshot so we can measure uplift.
+
+If you’re confident navigating WooCommerce, CRO best practices, and the quirks of customized print products, I’d like to get started right away.</description></item>
 <item><title>Remote Staffing Lead-Gen Website</title><link>https://www.freelancer.com/projects/web-design/Remote-Staffing-Lead-Gen-Website</link><guid isPermaLink="false">freelancer:40848967</guid><pubDate>Thu, 03 Dec 2026 17:06:04 GMT</pubDate><description>250-750 GBP | I want a clean, persuasive website that turns visiting business owners into solid enquiries for Zainexis Ltd’s remote-workforce services. The copy and layout must quickly show how we help companies tap high-quality Administrative &amp; Customer Support, Sales &amp; Marketing, and Finance/IT/Specialist talent while cutting their employment overheads.
 
 Primary audience
@@ -899,22 +914,6 @@ Acceptance criteria
 • Phone link dials correctly on iOS, Android, and desktop telephony apps  
 
 If you can meet these points and turn it around quickly, let’s get started right away.</description></item>
-<item><title>Shopify POD Store Setup</title><link>https://www.freelancer.com/projects/web-development/Shopify-POD-Store-Setup-40845330</link><guid isPermaLink="false">freelancer:40845330</guid><pubDate>Tue, 01 Dec 2026 17:49:00 GMT</pubDate><description>250-750 USD | I’m ready to move beyond Amazon and open a Shopify storefront that works like a streamlined CaféPress—aimed squarely at print-on-demand home and gift items such as mugs, posters, and phone cases. Shoppers need to land on a clean, mobile-friendly site, pick a product, and then:
-
-• upload their own photos or artwork,  
-• add custom text or choose from ready-made templates, or  
-• simply purchase the pre-designed products I upload.
-
-Once an order is placed it must route straight to our in-house production workflow, so instead of a Printful or Printify integration we’ll need an internal fulfillment setup that passes the print file, packing slip, and shipping details to my team and then updates the order status when we ship.
-
-Here’s what I need from you:  
-1. Select or lightly customize a fast, conversion-oriented Shopify theme and brand it to match our look.  
-2. Configure a robust product-customizer app (Customily, Teeinblue, or a tool you trust) and style it so the editor feels native to the site.  
-3. Provide a working CSV/Excel bulk-upload template so I can import new SKUs and design variations in batches.  
-4. Set up payments, taxes, and straightforward US shipping rates.  
-5. Deliver a concise Loom or written guide showing my staff how to add new templates, review artwork, and push orders through our existing print stations.
-
-I’ll supply logos, initial design files, and sample product images; you bring the Shopify expertise to weave everything into a store that’s production-ready. Let me know which apps you recommend, any past projects you’ve done with on-site fulfillment, and how quickly you can have us live.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
