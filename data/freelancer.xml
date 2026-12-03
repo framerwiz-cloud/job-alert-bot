@@ -3,6 +3,14 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Header “Read More” Button</title><link>https://www.freelancer.com/projects/web-development/Fix-Header-Read-More-Button</link><guid isPermaLink="false">freelancer:40848460</guid><pubDate>Thu, 03 Dec 2026 10:54:38 GMT</pubDate><description>5-6 GBP/hr | The “Read More” button that sits in the header hero of https://kalimatagoldentemple.co.uk/ looks fine but, on many screen sizes, nothing happens when it’s clicked. I need it to take visitors to another page (I’ll supply the exact URL once we start).  
+
+Your job is to:  
+• trace why the click event is being lost or blocked (HTML, CSS, JavaScript, z-index, media query, overlay—whatever the culprit)  
+• implement a clean fix so the button behaves correctly on mobile, tablet and desktop in all modern browsers  
+• keep the existing layout, styles and performance intact  
+
+I’ll give you the required access to theme files or hosting control panel. Please document the changes briefly so I can follow what was done. The task is complete when the button reliably links to the provided page across all responsive breakpoints.</description></item>
 <item><title>Mobile and Tablet Website Optimization</title><link>https://www.freelancer.com/projects/web-design/Mobile-Tablet-Website-Optimization</link><guid isPermaLink="false">freelancer:40848414</guid><pubDate>Thu, 03 Dec 2026 10:39:38 GMT</pubDate><description>250-750 GBP | I need a skilled web developer to optimize my website for mobile and tablet devices. The goal is to ensure that all pages of the site work seamlessly on these devices.
 
 Key Requirements:
