@@ -3,16 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Complete Static HTML Site Clone</title><link>https://www.freelancer.com/projects/web-development/Complete-Static-HTML-Site-Clone</link><guid isPermaLink="false">freelancer:40847754</guid><pubDate>Thu, 03 Dec 2026 02:24:06 GMT</pubDate><description>30-250 USD | I need every page of my current website reproduced as static HTML, CSS, and vanilla JavaScript while keeping the design, layout, and content exactly the same. All menus, sliders, pop-ups, and image galleries must continue to work in the static version so visitors experience the site exactly as they do now—just without any server-side code.
-
-You may scrape or export the live site, but the final files must be clean, well-structured, and ready to drop onto a CDN or shared hosting environment. Please keep paths relative, preserve SEO meta tags, and match fonts, breakpoints, and animations pixel-for-pixel.
-
-Deliverables  
-• Full folder structure containing every page as .html plus /css, /js, and /assets directories  
-• Fully functional front-end interactions (navigation, sliders, pop-ups, galleries)  
-• Readme with brief instructions for editing global elements and adding new pages
-
-I will share the URL and sitemap once we start so you can confirm page count and timeline. Let me know how quickly you can turn this around and any tools you prefer to use.</description></item>
 <item><title>global events app</title><link>https://www.freelancer.com/projects/ios/global-events-app</link><guid isPermaLink="false">freelancer:40847709</guid><pubDate>Thu, 03 Dec 2026 01:39:54 GMT</pubDate><description>750-1500 CAD | # Project: Ready-Made White-Label Mobile App for Exhibition &amp; Trade Fair Management (Android &amp; iOS)
 
 **Company:** Global Events &amp; Exhibitions Ltd.  
@@ -1002,6 +992,18 @@ Here is how I would like you to approach it:
 • Document what you changed so I can maintain the site confidently going forward.  
 
 Acceptance criteria: the same page layout, assets, and URLs must load identically for every tester I provide, across multiple sessions and devices. Once that is proven, the job is finished.</description></item>
+<item><title>WordPress AI Assistant Integration</title><link>https://www.freelancer.com/projects/php/WordPress-Assistant-Integration</link><guid isPermaLink="false">freelancer:40843295</guid><pubDate>Mon, 30 Nov 2026 14:51:59 GMT</pubDate><description>250-750 USD | I need an AI-powered chat assistant added to my WordPress site so visitors can ask questions and get instant, accurate answers. The assistant must draw information from two sources: everything already published on the site (pages and blog posts) and a concise FAQ document that I will supply. Whenever the bot genuinely does not have an answer, it should clearly say so and point the visitor toward the most relevant pages instead of pushing them to email or a form.  
+
+Please handle the full setup: selecting or configuring the most suitable WordPress-compatible AI plugin (OpenAI, GPT-based, or similar), connecting it to the content sources mentioned, styling the widget so it matches my existing theme, and testing to be sure responses remain on-brand and helpful. I also have a handful of outdated images that need swapping for new ones while you are already working in the media library.  
+
+Deliverables  
+• Installed and configured AI chat plugin trained on live site content and my FAQ PDF/Doc  
+• Front-end widget styled to fit current theme colors and typography  
+• Logic verified: if the bot cannot answer, it states that and recommends related pages  
+• Outdated images replaced with the new files I provide  
+• Brief hand-off notes showing me where to update training data in future  
+
+The job is straightforward but I want it done carefully; clean, well-commented settings or snippets are a must so I can maintain the system myself after launch.</description></item>
 <item><title>Claude.ai Pro Subscription Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/Claude-Pro-Subscription-Setup</link><guid isPermaLink="false">freelancer:40842584</guid><pubDate>Mon, 30 Nov 2026 06:34:08 GMT</pubDate><description>2-8 USD/hr | Claude.ai Pro Subscription Assistant -- 2</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
