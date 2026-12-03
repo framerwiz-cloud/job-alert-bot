@@ -3,6 +3,27 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Update Website Design &amp; Layout</title><link>https://www.freelancer.com/projects/web-design/Update-Website-Design-Layout</link><guid isPermaLink="false">freelancer:40848955</guid><pubDate>Thu, 03 Dec 2026 16:55:05 GMT</pubDate><description>30-250 USD | I’m ready to give our company website a fresh look and need someone who can handle both the creative and technical sides of a design refresh. The focus is purely on design and page-layout changes—no new features, databases, or back-end work at this stage.
+
+What I need improved  
+• Home page and main navigation: a cleaner hero section, clearer menu structure, and an overall contemporary feel.  
+• Service / product pages: more engaging layouts that highlight key benefits and visuals.  
+• Contact page and enquiry forms: streamlined design that looks professional on all devices.
+
+The goal is simple: make the entire site appear modern and professional while preserving our existing content and functionality. Responsive behaviour is essential; the site must look just as sharp on mobile as it does on desktop.
+
+Process I imagine  
+1. Review the current site and discuss style inspiration.  
+2. Present initial mock-ups or wireframes (Figma, Adobe XD, Sketch—whichever you prefer).  
+3. Iterate quickly based on feedback.  
+4. Implement approved designs in our live codebase (HTML, CSS, JavaScript, or within our CMS theme).  
+
+Deliverables  
+• High-fidelity page designs for the areas listed above  
+• Production-ready front-end code or theme files, fully responsive  
+• Handover of design assets and any style guides you create
+
+Quality checkpoints will be based on pixel accuracy to approved designs, mobile responsiveness, and clean, well-commented code. If this sounds like your kind of project, let’s talk timelines and get started.</description></item>
 <item><title>Site or App Development Project</title><link>https://www.freelancer.com/projects/web-development/Site-App-Development-Project</link><guid isPermaLink="false">freelancer:40848883</guid><pubDate>Thu, 03 Dec 2026 16:03:08 GMT</pubDate><description>250-750 USD | I need a complete build-out of a modern digital product—either a responsive website, a mobile app, or a web application—depending on what you recommend after reviewing my goals. I am open to the stack and architecture, but the end result must be fast, secure, and easy to maintain. 
 
 The work includes planning the information flow, creating an intuitive UI/UX, coding the front-end and back-end, connecting any required APIs, and deploying to a live environment. Clean, well-documented code (whether you choose React, Vue, Angular, Flutter, or something else) is essential so future updates remain straightforward.
@@ -893,24 +914,6 @@ We are looking for an experienced E-commerce Developer to create a new online st
 Responsibilities include developing the website architecture, implementing product catalogs and category pages, setting up shopping cart and checkout functionality, integrating payment gateways and shipping services, configuring customer accounts, and developing custom features. The project will also involve third-party API integrations, database management, performance optimization, and ensuring the overall reliability of the platform.
 
 The ideal candidate should have strong experience in e-commerce development, frontend and backend technologies, PHP, JavaScript, HTML, CSS, and database management. Experience with platforms such as Magento, WooCommerce, Shopify, or PrestaShop is highly desirable.</description></item>
-<item><title>Loan Brokerage &amp; CRM Web App</title><link>https://www.freelancer.com/projects/web-development/Loan-Brokerage-CRM-Web-App</link><guid isPermaLink="false">freelancer:40844538</guid><pubDate>Tue, 01 Dec 2026 07:59:09 GMT</pubDate><description>250-750 GBP | I need a straightforward, fully-functional web application that lets my loan brokerage run from one place. I only have a basic understanding of tech, so please keep everything as simple and intuitive as possible.
-
-What I’m after  
-• Client Loan Application – Clients must be able to fill in a simple form, upload ID or bank statements, submit, and then log back in to see status updates. Brokers should use the same page to sign in and view assigned files.  
-• Lead Marketplace – Approved brokers log in and spend lead credits (issued by me) to unlock and view new leads. No direct online payments for leads; just the credit system.  
-• Lender Panel – Lenders must be able to log in, review leads, and post term sheets for each opportunity so brokers can compare and share with clients.  
-• Case-Tracking CRM – One shared dashboard where company staff, brokers, and lenders track every case from application to funding, leave notes, and upload further documents.
-
-Account control  
-Only the company administrator and the brokers I approve should be able to create or manage broker, lender, or staff accounts.
-
-Tech &amp; usability  
-I’m open to PHP/Laravel, Node.js, or any modern stack you’re comfortable with, as long as it is secure, mobile-friendly, and easy for a non-technical owner to maintain. Clean code, clear navigation, and a brief hand-over guide are essential so I can operate the system myself.
-
-Budget &amp; delivery  
-My total budget is £500, broken into sensible milestones once we agree on the build plan. The finished site should be live, tested, and ready for real users.
-
-If this scope is clear and achievable for you, I’d love to see how you’d approach it and how quickly we can get started.</description></item>
 <item><title>Claude.ai Pro Subscription Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/Claude-Pro-Subscription-Setup</link><guid isPermaLink="false">freelancer:40842584</guid><pubDate>Mon, 30 Nov 2026 06:34:08 GMT</pubDate><description>2-8 USD/hr | Claude.ai Pro Subscription Assistant -- 2</description></item>
 <item><title>Luxury Footstools E-commerce Optimization</title><link>https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization</link><guid isPermaLink="false">freelancer:40841948</guid><pubDate>Sun, 29 Nov 2026 20:45:29 GMT</pubDate><description>2-5 GBP/hr | I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main goal is to increase online orders. 
 
