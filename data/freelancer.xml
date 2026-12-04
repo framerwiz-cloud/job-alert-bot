@@ -3,6 +3,22 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Optimize WordPress Speed and Core Web Vitals</title><link>https://www.freelancer.com/projects/google-website-optimizer/Optimize-WordPress-Speed-Core-Web</link><guid isPermaLink="false">freelancer:40850844</guid><pubDate>Fri, 04 Dec 2026 20:37:30 GMT</pubDate><description>30-250 EUR | My WordPress website is slow and I need an experienced developer to speed it up.
+
+Scope of work:
+1. Audit: measure current speed (Google PageSpeed Insights / GTmetrix, Core Web Vitals) on mobile and desktop and find the main causes (heavy plugins, theme, images, database, hosting, scripts).
+2. Optimization: set up caching, minify and combine CSS/JS, defer/lazy-load scripts and images, compress and convert images to WebP, clean up the database, remove or replace slow plugins, enable a CDN if useful.
+3. Testing: make sure the site looks and works exactly as before (forms, menus, pages, checkout if any) on desktop and mobile.
+4. Report: before/after scores and a short list of what was changed.
+
+Requirements:
+- Proven experience with WordPress speed optimization (please share before/after examples).
+- Free or reputable plugins only; no paid plugins or hosting changes without my approval.
+- Full backup before any changes.
+
+I will provide the website address and admin access to the selected freelancer.
+
+In your bid, please include your experience, the results you usually achieve, your price and the estimated delivery time.</description></item>
 <item><title>Quick Two-Page WordPress Refresh</title><link>https://www.freelancer.com/projects/web-development/Quick-Two-Page-WordPress-Refresh</link><guid isPermaLink="false">freelancer:40850802</guid><pubDate>Fri, 04 Dec 2026 19:47:06 GMT</pubDate><description>30-250 USD | I have a very small WordPress site—just a landing page and a secondary page—that needs a light but tidy refresh.
  The priorities are straightforward:
 
@@ -568,85 +584,6 @@ Deliverables
 4. Two weeks of post-launch support for any tweaks or bug fixes.
 
 I have logos, color guidelines, and draft copy ready to share once we get started.</description></item>
-<item><title>Automotive Car Website</title><link>https://www.freelancer.com/projects/web-design/Local-Service-Info-Website-40847227</link><guid isPermaLink="false">freelancer:40847227</guid><pubDate>Wed, 02 Dec 2026 17:32:49 GMT</pubDate><description>30-250 USD | I'm looking for a freelance web developer to create a modern, professional, and user-friendly website for a used car dealership. I want the website to have a similar layout, functionality, and overall feel to Xtreme Auto Mall.
-
-The primary purpose of the website is to showcase our available vehicle inventory, attract potential buyers, generate leads, and make it easy for customers to inquire about vehicles.
-
-Required Website Features
-
-1. Homepage
-
-Clean, modern, and professional design.
-
-Dealership branding, logo, and contact information.
-
-Featured or recently added vehicles.
-
-Easy-to-navigate menu.
-
-Prominent buttons for browsing inventory and contacting the dealership.
-
-2. Vehicle Inventory Page
-
-Display available vehicles in an organized grid or listing format.
-
-Each vehicle should have photos, year, make, model, mileage, and asking price.
-
-Search and filtering options (price, make, model, year, and vehicle type).
-
-Individual vehicle listing pages with additional photos and specifications.
-
-3. Individual Vehicle Pages
-
-Multiple vehicle photos.
-
-Vehicle description and specifications.
-
-Price, mileage, VIN, and stock number.
-
-Contact or inquiry button.
-
-Option to call or text the dealership directly.
-
-4. Financing &amp; Contact
-
-Financing inquiry form.
-
-General contact form for potential buyers.
-
-Dealership phone number, email, address, and business hours.
-
-Direct links to call, text, and Google Maps.
-
-5. Mobile-Friendly Design
-
-Website must work properly on desktop, tablets, and mobile devices.
-
-Simple navigation and fast-loading pages.
-
-Additional Preferences
-
-Easy-to-use backend where I can add, edit, and remove vehicle listings without needing a developer.
-
-Ability to upload vehicle photos and update pricing.
-
-Basic SEO setup to help the dealership appear in Google search results.
-
-Social media integration.
-
-Design Inspiration
-
-Reference website: https://www.xtremeautomd.com/
-
-I am looking for a similar overall structure and functionality, but with original branding, colors, images, and content for my dealership. I do not want an exact copy.
-
-Budget &amp; Expectations
-
-My current budget is $30–$300. I am open to using WordPress, Wix, or another affordable website platform.
-
-I would prefer a developer who can use an existing automotive dealership template and customize it rather than building everything from scratch.
-
-Please include examples of previous dealership, automotive, or inventory-based websites you have developed.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
