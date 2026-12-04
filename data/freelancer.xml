@@ -3,6 +3,39 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>AI Assistant for Limousine Operations</title><link>https://www.freelancer.com/projects/ai-chatbot/Assistant-for-Limousine-Operations</link><guid isPermaLink="false">freelancer:40850218</guid><pubDate>Fri, 04 Dec 2026 11:35:04 GMT</pubDate><description>250-750 USD | I need a single, well-integrated AI assistant that can sit at the heart of my limousine company’s day-to-day workflow. The assistant must immediately take over three critical functions:
+
+• Rapidly reply to booking and quote requests  
+• Create and schedule marketing posts  
+• Manage live reservations, changes, and cancellations  
+
+On top of those core duties, it should also create and manage our social media accounts and make light content or copy changes directly on the website when needed.
+
+Communication Channels  
+The assistant has to work seamlessly across our website chat widget, standard email, and the direct-message inboxes of our active social media pages. One unified inbox or clear hand-off rules are essential so nothing slips through the cracks.
+
+Booking Workflow  
+Before it sends a price or locks in a ride, it must collect:  
+• Exact pickup and drop-off locations  
+• Date, time, and passenger count  
+• Desired vehicle type plus any special requests (child seats, champagne, red-carpet service, etc.)
+
+Tools &amp; Tech  
+I’m flexible on the stack—ChatGPT, Dialogflow, ManyChat, Zapier, Hootsuite, Buffer, a simple PHP widget, or any combo that keeps costs sensible and can be updated without heavy coding each time our rates change. The key is that the solution be cloud-based, easy to train, and able to push confirmed bookings straight into our existing reservation software (or a lightweight CRM you help select).
+
+Deliverables  
+1. Fully configured AI assistant live on site, email, and social channels  
+2. Tested conversation flows for quotes, reservations, and basic FAQs  
+3. Scheduling dashboard for marketing posts with two weeks of sample content loaded  
+4. Short hand-off guide so my staff can update rates, promos, and vehicle availability without you
+
+Acceptance  
+I’ll consider the project complete once:  
+• A test booking flows from website chat through to our reservation calendar without manual intervention  
+• The assistant sends a correctly priced quote via email in under one minute after data entry  
+• Two scheduled marketing posts publish automatically to at least one social platform
+
+If this sounds like your wheelhouse, let’s get it launched.</description></item>
 <item><title>WordPress Local SEO Launch Audit (to filter auto bids) what is 1plu5_7...=..? -- 2</title><link>https://www.freelancer.com/projects/seo-auditing/WordPress-Local-SEO-Launch-Audit</link><guid isPermaLink="false">freelancer:40849850</guid><pubDate>Fri, 04 Dec 2026 06:56:41 GMT</pubDate><description>25-50 USD/hr | Job Description: MUST be a native English speaker
 
 I have a freelancer redesigning my WordPress website ( and need an experienced web builder and local SEO specialist to audit the finished staging site before we push it live around December 28–30.
@@ -794,18 +827,6 @@ What is included in your SEO services
 Post-launch support options
 
 I am interested in establishing a professional relationship with a designer who may also assist with future website updates as the practice grows.</description></item>
-<item><title>U-Haul Storage Unit Payment Link</title><link>https://www.freelancer.com/projects/api-integration/Haul-Storage-Unit-Payment-Link</link><guid isPermaLink="false">freelancer:40845979</guid><pubDate>Wed, 02 Dec 2026 03:18:16 GMT</pubDate><description>25-100 USD | I need a single, share-able payment link that plugs directly into U-Haul’s payment gateway so customers can secure a brand-new self-storage rental in just a few clicks. Before they pay, the link must let them pick the unit size, desired move-in date, and facility location. Only sizes that are actually available at that moment should appear, so a live call to U-Haul’s inventory is essential—no manual updates.
-
-Here’s what I expect:
-
-• A branded, mobile-friendly checkout page (or embeddable widget) that connects to U-Haul’s backend for both real-time availability and secure card processing.  
-• Smooth selection flow: location ➝ size ➝ move-in date ➝ pay.  
-• Clear confirmation screen plus an email receipt that includes unit details and payment reference.  
-• Simple way for me to pull basic reports or view transactions later (even if that’s routed through U-Haul’s existing dashboard).  
-
-Tech stack is up to you—JavaScript, PHP, or any framework that plays nicely with U-Haul’s API and supports HTTPS. Just keep it lightweight and easy for me to drop onto my website or send as a standalone link.
-
-When you hand it over, I’ll need the fully-commented source, deployment instructions, and a short video or text walkthrough so I can tweak branding or wording later.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
