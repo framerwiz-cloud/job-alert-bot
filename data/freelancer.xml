@@ -3,6 +3,27 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Shopify E-Commerce Store Build</title><link>https://www.freelancer.com/projects/shopify-development/Shopify-Commerce-Store-Build-40850730</link><guid isPermaLink="false">freelancer:40850730</guid><pubDate>Fri, 04 Dec 2026 18:33:11 GMT</pubDate><description>2000-2500 USD | We are planning to launch a new e-commerce business targeting the US consumer market.
+We are looking for an experienced developer to build a modern, professional, and scalable e-commerce website supporting online purchases and recurring subscriptions.
+Detailed project requirements and technical specifications are provided in the attached file.
+
+IMPORTANT: DO NOT SUBMIT A PROPOSAL WITHOUT READING THE ATTACHED PROJECT REQUIREMENTS. GENERIC AND AUTOMATED PROPOSALS WILL BE REJECTED.
+
+To prevent automated AI-generated proposals, Copy the first line of README.md exactly as written and include it at the very beginning of your proposal.
+password: 123456
+
+Proposal Requirements
+- Brief professional introduction.
+- Relevant technical skills and experience.
+- Portfolio of similar completed projects.
+- Understanding of the project requirements.
+- Proposed development approach.
+- Estimated project cost and development timeline.
+- Availability for ongoing maintenance and support.
+
+We are only interested in qualified developers who carefully review project requirements and demonstrate genuine technical expertise, attention to detail, and professional communication.
+Generic, irrelevant, or automatically generated proposals that fail to address our specific requirements will not be considered.
+We are interested in establishing a long-term professional relationship with a reliable developer.</description></item>
 <item><title>Hotel booking platform (website + iOS/Android app) with AI search and voice assistant -- 2</title><link>https://www.freelancer.com/projects/mobile-app-development/Hotel-booking-platform-website-iOS</link><guid isPermaLink="false">freelancer:40850582</guid><pubDate>Fri, 04 Dec 2026 16:29:38 GMT</pubDate><description>10000-20000 USD | I want to build a complete hotel booking platform from scratch (website + Android and iOS apps) with the following specifications:
 
 1. UI &amp; design: custom premium design, fully responsive, Arabic (RTL) plus 20 other languages and 70+ currencies.
@@ -614,7 +635,6 @@ Please include examples of previous dealership, automotive, or inventory-based w
 The codebase may be plain HTML/CSS/JS, React, or something in between—I’m not entirely sure—so you’ll need to inspect the project, install any dependencies if a build step is required, and handle the transfer with Git, SSH or FTP as you see fit.
 
 The job is complete when the corrected pages are visible on Shinjiru and the repository reflects the same text updates. Let me know up-front if you need SSH keys, DNS tweaks, or any other access so I can provide it quickly. A fast turnaround is appreciated.</description></item>
-<item><title>AI UK Accounting Practice MVP</title><link>https://www.freelancer.com/projects/postgresql/Accounting-Practice-MVP</link><guid isPermaLink="false">freelancer:40846970</guid><pubDate>Wed, 02 Dec 2026 14:36:17 GMT</pubDate><description>250-750 USD | Build an AI-powered UK accounting practice MVP using Next.js, TypeScript, Tailwind CSS and PostgreSQL. Include secure login, role-based access, dashboard, client management, onboarding, document uploads, OCR and AI-assisted bookkeeping. The AI workbench must extract data, categorise transactions, score confidence and detect anomalies. Add Green/Amber/Red risk levels, specialist escalation, tasks, notifications, deadlines, approval centre, client portal and audit trail. Use deterministic financial calculations, encrypted storage, tenant separation and version control. AI may prepare and recommend but must never approve advice, payroll, payments or submissions. Require human approval and separate submission authorisation. Start with mocked AI and integrations, demo data and automated tests. Design multi-tenant SaaS and subscription support. Add VAT, Self Assessment, Corporation Tax, payroll, accounting software, HMRC and Companies House integrations in later releases. Mobile-first setup.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
