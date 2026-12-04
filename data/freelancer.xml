@@ -3,6 +3,26 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Secure Legal Client Portal Build</title><link>https://www.freelancer.com/projects/web-development/Secure-Legal-Client-Portal-Build</link><guid isPermaLink="false">freelancer:40850938</guid><pubDate>Fri, 04 Dec 2026 22:30:06 GMT</pubDate><description>30-250 USD | I want to give every existing client a private, password-protected space where they can log in 24/7 and immediately see three things:
+
+• A clear status bar that shows where their matter stands and any upcoming key dates.  
+• All documents connected to the file—pleadings, letters, discovery, court notices, and the signed retainer—ready for download or in-browser viewing.  
+• A running feed of the messages and notes I post so they never miss an update.
+
+The portal must be encrypted end-to-end, sit behind two-factor authentication, and scale without exposing other clients’ data. A clean, mobile-responsive layout is essential; most of my clients check updates from their phone.
+
+I’m platform-agnostic as long as it meets typical law-firm security standards (role-based access, audit logs, SSL/TLS, regular backups). If you’re leaning toward WordPress with a hardened member-area plugin, a Laravel or Django build, or even a React frontend backed by Firebase or AWS Cognito, let me know—just explain how you’ll keep the data locked down and the interface intuitive.
+
+Deliverables  
+• Fully functional web portal deployed to my hosting or cloud environment  
+• Admin dashboard where my team can upload documents, add notes, and update case milestones  
+• Client dashboard mirroring those entries in real time  
+• Role and permission schema ensuring each user only sees their own file  
+• Basic style guide so we can extend the design later  
+
+Acceptance criteria: the portal must pass a penetration test, load in under two seconds on 4G, and allow me to add a new client—from account creation to first document upload—in under five minutes.
+
+If you have relevant experience building HIPAA-, GDPR-, or SOC-compliant portals, highlight it; that mindset translates well to legal confidentiality. Looking forward to your plan and timeline.</description></item>
 <item><title>Build My Online Store Website</title><link>https://www.freelancer.com/projects/web-development/Build-Online-Store-Website-40850889</link><guid isPermaLink="false">freelancer:40850889</guid><pubDate>Fri, 04 Dec 2026 21:23:17 GMT</pubDate><description>250-750 AUD | I need a complete, ready-to-launch online store built from scratch. My focus is on a clean, modern design that is mobile-responsive, quick to load, and simple for me to update once it is live. I have product photos, descriptions, and basic branding assets ready; what I lack is a polished e-commerce site that can turn visitors into paying customers.
 
 Core functionality must include secure payment processing, inventory and shipping rules, discount codes, and an intuitive admin area. Search-engine friendliness, clear analytics, and the ability to grow into Facebook / Instagram shopping later are also important to me. If you prefer Shopify, WooCommerce, Magento, or another framework, let me know why—I'm flexible as long as the end result is stable, scalable, and easy to manage.
@@ -552,29 +572,6 @@ This is an opportunity to build a long-term working relationship with someone wh
 Please tell me about yourself, your previous experience, your main skills, and your hourly rate.
 
 I'm not simply looking for someone to complete individual tasks. I'm interested in finding a dependable person who can support my business on an ongoing basis as new projects and responsibilities arise.</description></item>
-<item><title>Non-Profit Website &amp; Donation Integration</title><link>https://www.freelancer.com/projects/web-development/Non-Profit-Website-Donation-Integration</link><guid isPermaLink="false">freelancer:40847333</guid><pubDate>Wed, 02 Dec 2026 18:52:27 GMT</pubDate><description>5000-10000 USD | I need a complete, modern website built for my non-profit that clearly explains who we are, highlights our work, and makes it simple for supporters to give. The site should feel welcoming, load quickly, and be easy for my small team to update without touching code.
-
-Pages &amp; sections  
-• About Us, Our Work, and clear Contact details so visitors immediately understand our mission and can reach out.  
-• News, Events, and Success Stories presented in a blog-style format that we can update ourselves to keep momentum high.  
-• A dedicated Donation &amp; Fund page that supports one-time online gifts, monthly recurring contributions, and a link-out option to an existing external donation portal.
-
-Donation flow  
-The on-site donation form must process secure payments (Stripe, PayPal, or a similar PCI-compliant gateway—open to your recommendation) and automatically send receipts. Recurring donors should be able to manage their own subscriptions from a simple dashboard or emailed link.
-
-Content management  
-WordPress, Wix, Squarespace, or another mainstream CMS is fine, provided it lets us:  
-• add new posts with images and video,  
-• edit page text easily, and  
-• track basic site analytics.
-
-Deliverables  
-1. Fully-functional live website on our domain, mobile-responsive and SEO-ready.  
-2. Integrated donation system covering all three options above, tested end-to-end.  
-3. Administrator guide (brief screencast or PDF) showing how to add content, edit pages, and pull donation reports.  
-4. Two weeks of post-launch support for any tweaks or bug fixes.
-
-I have logos, color guidelines, and draft copy ready to share once we get started.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
