@@ -3,6 +3,28 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Quick Two-Page WordPress Refresh</title><link>https://www.freelancer.com/projects/web-development/Quick-Two-Page-WordPress-Refresh</link><guid isPermaLink="false">freelancer:40850802</guid><pubDate>Fri, 04 Dec 2026 19:47:06 GMT</pubDate><description>30-250 USD | I have a very small WordPress site—just a landing page and a secondary page—that needs a light but tidy refresh.
+ The priorities are straightforward:
+
+• Landing page tweaks: I’d like to add or remove a few content sections. Specifically, the contact details/address block and our brief “Services / Key Information” area need an update, and there may be a single image swap to keep the visuals consistent. No deep redesign—just sensible edits so the flow feels cleaner.
+
+• Copy &amp; address edits: Small text corrections and an updated street address must be worked into both pages.
+
+• New disclaimer page: Please spin up a simple page that outlines the “Terms for using the website or services,” then drop a link to it in the lower navigation so it’s visible but unobtrusive.
+
+The site is already built in WordPress, so you’ll be working directly in the admin dashboard. Once done, I’d like a brief note of what you changed so I can keep internal records up to date.
+
+That’s the whole scope—quick, clear, and ready to start.</description></item>
+<item><title>Shopify Store Conversion-Focused Redesign</title><link>https://www.freelancer.com/projects/html/Shopify-Store-Conversion-Focused</link><guid isPermaLink="false">freelancer:40850778</guid><pubDate>Fri, 04 Dec 2026 19:45:15 GMT</pubDate><description>8-15 USD/hr | My current Shopify store is overdue for a strategic makeover that directly lifts sales and conversion rates. I want every pixel and interaction to feel luxury-grade, from the color palette and typography through to the micro-animations that build trust and excitement.  
+
+The redesign must elevate three revenue-critical areas:  
+• Homepage &amp; navigation – guide visitors smoothly into collections and spotlight key offers without clutter.  
+• Product pages &amp; photography – larger imagery, persuasive copy blocks, and trust badges that echo a premium brand.  
+• Checkout &amp; payment flow – simplified steps, upfront shipping info, and mobile-first optimizations that remove friction.  
+
+I’ll supply brand assets, current theme access, and analytics snapshots so you can ground decisions in data. Expect to work directly in Shopify’s theme editor and, where needed, custom Liquid sections. Attention to mobile UX, page-load performance, and SEO tags is essential; the final build should pass Shopify’s speed recommendations and Google Lighthouse audits.  
+
+I’ll review progress in two milestones: first the homepage/navigation prototype, then the full site hand-off. When the updated theme is live, I’ll verify that key metrics—add-to-cart rate and checkout completion—track upward over the first two weeks. If you’re confident crafting a premium aesthetic that converts, let’s make this store feel as valuable as the products it sells.</description></item>
 <item><title>Shopify E-Commerce Store Build</title><link>https://www.freelancer.com/projects/shopify-development/Shopify-Commerce-Store-Build-40850730</link><guid isPermaLink="false">freelancer:40850730</guid><pubDate>Fri, 04 Dec 2026 18:33:11 GMT</pubDate><description>2000-2500 USD | We are planning to launch a new e-commerce business targeting the US consumer market.
 We are looking for an experienced developer to build a modern, professional, and scalable e-commerce website supporting online purchases and recurring subscriptions.
 Detailed project requirements and technical specifications are provided in the attached file.
@@ -625,16 +647,6 @@ My current budget is $30–$300. I am open to using WordPress, Wix, or another a
 I would prefer a developer who can use an existing automotive dealership template and customize it rather than building everything from scratch.
 
 Please include examples of previous dealership, automotive, or inventory-based websites you have developed.</description></item>
-<item><title>Migrate loveable Site to Shinjiru via GitHub and changing text</title><link>https://www.freelancer.com/projects/git/Migrate-loveable-Site-Shinjiru-via</link><guid isPermaLink="false">freelancer:40846979</guid><pubDate>Wed, 02 Dec 2026 16:31:00 GMT</pubDate><description>30-250 EUR | I already have full GitHub access to the site’s repository as well as my Shinjiru hosting login. What I need is straightforward:
-
-• clone or pull the repo,  
-• adjust several pieces of page wording, headings and descriptions that I will specify,  
-• commit those edits back to GitHub,  
-• deploy the updated build to my Shinjiru account so the live domain shows the changes.
-
-The codebase may be plain HTML/CSS/JS, React, or something in between—I’m not entirely sure—so you’ll need to inspect the project, install any dependencies if a build step is required, and handle the transfer with Git, SSH or FTP as you see fit.
-
-The job is complete when the corrected pages are visible on Shinjiru and the repository reflects the same text updates. Let me know up-front if you need SSH keys, DNS tweaks, or any other access so I can provide it quickly. A fast turnaround is appreciated.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
