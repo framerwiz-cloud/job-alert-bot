@@ -586,17 +586,6 @@ We already have mockups available and will share them with the selected develope
 Please let us know if you have experience converting websites from one purpose to another, provide examples of similar projects you have completed.
 
 Thank you.</description></item>
-<item><title>Build Local Services Marketplace</title><link>https://www.freelancer.com/projects/web-development/Build-Local-Services-Marketplace</link><guid isPermaLink="false">freelancer:40846209</guid><pubDate>Wed, 02 Dec 2026 06:14:19 GMT</pubDate><description>250-750 USD | We are looking for an experienced designer and developer to build a WordPress-based local marketplace that connects people with trusted local workers and small business vendors.
-
-The platform will allow users to find and hire local workers for services such as painting, cleaning, moving assistance, home repairs, landscaping, and other short-term jobs. It will also provide a marketplace where local men and women can showcase and sell products or services to people within their communities, including those in remote and underserved areas.
-
-We already have visual mockups and a clear vision for the platform. The website must be mobile-friendly, easy to manage, scalable, and designed for future growth.
-
-Experience with WordPress, local marketplaces, service-booking platforms, vendor marketplaces, user verification, and payment integration is highly preferred.
-
-Please share examples of similar projects you have completed and let us know whether you have built comparable WordPress marketplace platforms before.
-
-Thank you.</description></item>
 <item><title>Direct Primary Care Site Build</title><link>https://www.freelancer.com/projects/api-integration/Direct-Primary-Care-Site-Build</link><guid isPermaLink="false">freelancer:40846001</guid><pubDate>Wed, 02 Dec 2026 03:38:13 GMT</pubDate><description>250-750 USD | Project Overview
 
 I am a family medicine physician developing Bluewater Direct Primary Care, a physician-led, membership-based primary care practice in San Diego, California.
@@ -844,6 +833,18 @@ What is included in your SEO services
 Post-launch support options
 
 I am interested in establishing a professional relationship with a designer who may also assist with future website updates as the practice grows.</description></item>
+<item><title>U-Haul Storage Unit Payment Link</title><link>https://www.freelancer.com/projects/api-integration/Haul-Storage-Unit-Payment-Link</link><guid isPermaLink="false">freelancer:40845979</guid><pubDate>Wed, 02 Dec 2026 03:18:16 GMT</pubDate><description>25-100 USD | I need a single, share-able payment link that plugs directly into U-Haul’s payment gateway so customers can secure a brand-new self-storage rental in just a few clicks. Before they pay, the link must let them pick the unit size, desired move-in date, and facility location. Only sizes that are actually available at that moment should appear, so a live call to U-Haul’s inventory is essential—no manual updates.
+
+Here’s what I expect:
+
+• A branded, mobile-friendly checkout page (or embeddable widget) that connects to U-Haul’s backend for both real-time availability and secure card processing.  
+• Smooth selection flow: location ➝ size ➝ move-in date ➝ pay.  
+• Clear confirmation screen plus an email receipt that includes unit details and payment reference.  
+• Simple way for me to pull basic reports or view transactions later (even if that’s routed through U-Haul’s existing dashboard).  
+
+Tech stack is up to you—JavaScript, PHP, or any framework that plays nicely with U-Haul’s API and supports HTTPS. Just keep it lightweight and easy for me to drop onto my website or send as a standalone link.
+
+When you hand it over, I’ll need the fully-commented source, deployment instructions, and a short video or text walkthrough so I can tweak branding or wording later.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
