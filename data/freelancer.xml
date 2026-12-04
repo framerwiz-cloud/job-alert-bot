@@ -3,6 +3,29 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Hotel booking platform (website + iOS/Android app) with AI search and voice assistant -- 2</title><link>https://www.freelancer.com/projects/mobile-app-development/Hotel-booking-platform-website-iOS</link><guid isPermaLink="false">freelancer:40850582</guid><pubDate>Fri, 04 Dec 2026 16:29:38 GMT</pubDate><description>10000-20000 USD | I want to build a complete hotel booking platform from scratch (website + Android and iOS apps) with the following specifications:
+
+1. UI &amp; design: custom premium design, fully responsive, Arabic (RTL) plus 20 other languages and 70+ currencies.
+2. Search: search across 500,000+ hotels worldwide at room level (not only hotel level), with filters (stars, view, room type, neighborhood, price, breakfast, free cancellation), and list, map and video views.
+3. AI search: the customer types the request in plain language (e.g. in Gulf Arabic dialect) and the system understands it and shows the matching rooms.
+4. Bed bank integration (e.g. Bedsonline): live rates, availability, booking, cancellation, and passing the supplier's certification.
+5. Hotel and room pages: photos, descriptions, reviews, policies, map, nearby places, and real room videos.
+6. Booking &amp; payment: secure checkout with a price-hold timer, tax breakdown, card and installment (BNPL) payments, coupons and special offers, and customer emails.
+7. One AI assistant that works on the website (text and voice, in Arabic) and on WhatsApp and Instagram, searching and comparing with live rates.
+8. An MCP server that lets users search hotels from inside Claude.
+9. Accounts &amp; admin: email and Google login, and a full admin dashboard.
+10. Technical SEO at scale: pages for every hotel, city and destination in all languages, sitemaps, hreflang, structured data.
+11. Android and iOS app connected to the same backend.
+
+Speed &amp; quality requirements:
+- Hotel page loads in under 1 second.
+- Mobile Lighthouse: SEO 100, Accessibility 95+.
+- Handles hundreds of thousands of indexed pages without errors.
+- Pricing and payments calculated server-side with full security.
+
+In your bid please include: total price with a breakdown per item, timeline, team size, similar past work (especially bed bank integrations), and monthly maintenance cost.
+
+Note: the budget is an estimate. Please state your real cost for the full project and the timeline you consider realistic, even if it is higher.</description></item>
 <item><title>WordPress Elementor Website Design For Book Launch</title><link>https://www.freelancer.com/projects/php/WordPress-Elementor-Website-Design</link><guid isPermaLink="false">freelancer:40850573</guid><pubDate>Fri, 04 Dec 2026 16:21:45 GMT</pubDate><description>15-25 USD/hr | The full project is attached in files.
 
 I am a developer myself, but I do not have the time to get this up and running. Using AI and the HTML widget in Elementor, I created the mockups in less than 20 minutes. These are only 3 web pages. I'm looking for someone who can get this done in 10 hours or less of work. 
@@ -158,28 +181,6 @@ I’ll consider the project complete once:
 • Two scheduled marketing posts publish automatically to at least one social platform
 
 If this sounds like your wheelhouse, let’s get it launched.</description></item>
-<item><title>WordPress Local SEO Launch Audit (to filter auto bids) what is 1plu5_7...=..? -- 2</title><link>https://www.freelancer.com/projects/seo-auditing/WordPress-Local-SEO-Launch-Audit</link><guid isPermaLink="false">freelancer:40849850</guid><pubDate>Fri, 04 Dec 2026 06:56:41 GMT</pubDate><description>25-50 USD/hr | Job Description: MUST be a native English speaker
-
-I have a freelancer redesigning my WordPress website ( and need an experienced web builder and local SEO specialist to audit the finished staging site before we push it live around December 28–30.
-
-This is not just a visual check—we are relocating our clinic to a new city and shifting our core positioning to Golf, Tennis &amp; Pickleball Physical Therapy right before updating our Google Business Profile. I need a thorough, actionable audit to make sure our developer didn't miss anything that could hurt our rankings or conversions during the move.
-What You Will Be Auditing:
-
-• Local SEO &amp; Location Migration: Verify that all NAP (Name, Address, Phone) details, footer/contact info, embedded maps, title tags, H1s, and LocalBusiness/MedicalClinic JSON-LD schema are properly updated to our new Brookfield, WI address—while ensuring our old city service-area page (/service-area/elm-grove-wi/) is properly preserved and linked so we don't lose existing organic rankings.
-
-• Keyword &amp; Niche Alignment: Check that page titles, headings, URLs, internal links, and image alt tags target real patient search terms (Golf, Tennis &amp; Pickleball physical therapy in Brookfield, WI) rather than generic filler or leftover copy from our old site.
-• Technical Web Build &amp; Redirects: Check for broken links, missing 301 redirects on changed URLs, mobile responsiveness, Core Web Vitals/page speed, indexing settings (noindex tags left on from staging), and proper booking/contact form functionality.
-
-• Conversion &amp; UX Check: Review above-the-fold clarity, call-to-action flow, and mobile usability to make sure high-intent visitors can easily book a consultation.
-Deliverable:
-
-A clear, prioritized punch-list (Loom video walkthrough + written checklist) separating critical fixes that must be handled before launch from nice-to-have improvements.
-Requirements:
-
-• Proven track record with WordPress builds and Local SEO / GBP migrations (please share 1–2 examples of local service websites you've audited or built).
-• You will give me specific, developer-ready instructions I can hand straight back to my web creator to fix—not an automated PDF export from SEMrush or Ahrefs.
-
-If English is not your first language, please do not apply.</description></item>
 <item><title>Polish My Wix Lead Magnet</title><link>https://www.freelancer.com/projects/wix/Polish-Wix-Lead-Magnet</link><guid isPermaLink="false">freelancer:40849671</guid><pubDate>Fri, 04 Dec 2026 04:50:34 GMT</pubDate><description>30-250 AUD | I already have a functioning lead-magnet landing page in Wix, but the design still feels amateur. I want a designer who knows the Wix editor inside out to overhaul the layout so the page immediately looks credible and trustworthy.
 
 Here’s what I need you to tackle:
@@ -653,7 +654,6 @@ Please include examples of previous dealership, automotive, or inventory-based w
 The codebase may be plain HTML/CSS/JS, React, or something in between—I’m not entirely sure—so you’ll need to inspect the project, install any dependencies if a build step is required, and handle the transfer with Git, SSH or FTP as you see fit.
 
 The job is complete when the corrected pages are visible on Shinjiru and the repository reflects the same text updates. Let me know up-front if you need SSH keys, DNS tweaks, or any other access so I can provide it quickly. A fast turnaround is appreciated.</description></item>
-<item><title>AI UK Accounting Practice MVP</title><link>https://www.freelancer.com/projects/postgresql/Accounting-Practice-MVP</link><guid isPermaLink="false">freelancer:40846970</guid><pubDate>Wed, 02 Dec 2026 14:36:17 GMT</pubDate><description>250-750 USD | Build an AI-powered UK accounting practice MVP using Next.js, TypeScript, Tailwind CSS and PostgreSQL. Include secure login, role-based access, dashboard, client management, onboarding, document uploads, OCR and AI-assisted bookkeeping. The AI workbench must extract data, categorise transactions, score confidence and detect anomalies. Add Green/Amber/Red risk levels, specialist escalation, tasks, notifications, deadlines, approval centre, client portal and audit trail. Use deterministic financial calculations, encrypted storage, tenant separation and version control. AI may prepare and recommend but must never approve advice, payroll, payments or submissions. Require human approval and separate submission authorisation. Start with mocked AI and integrations, demo data and automated tests. Design multi-tenant SaaS and subscription support. Add VAT, Self Assessment, Corporation Tax, payroll, accounting software, HMRC and Companies House integrations in later releases. Mobile-first setup.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
