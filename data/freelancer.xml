@@ -3,6 +3,19 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Website Change Monitoring Scraper</title><link>https://www.freelancer.com/projects/php/Website-Change-Monitoring-Scraper</link><guid isPermaLink="false">freelancer:40849471</guid><pubDate>Fri, 04 Dec 2026 02:13:13 GMT</pubDate><description>250-750 USD | I need a web scraper to monitor specific websites for changes. The scraper should track:
+
+- New pages or blog posts
+- Changes to existing content (text, images, links)
+- New listings or announcements
+
+Alerts should be sent via email. 
+
+Ideal Skills and Experience:
+- Experience with web scraping tools and technologies
+- Familiarity with monitoring website changes
+- Proficient in setting up and managing email alerts
+- Knowledge of handling various types of website content changes</description></item>
 <item><title>Dental Office Social Profiles Creation</title><link>https://www.freelancer.com/projects/social-media-management/Dental-Office-Social-Profiles-Creation</link><guid isPermaLink="false">freelancer:40849463</guid><pubDate>Fri, 04 Dec 2026 02:06:04 GMT</pubDate><description>30-250 USD | I need five fresh, fully-branded social channels built from the ground up—Indeed Company Page, Instagram Business profile, Facebook Business Page, Yelp listing, and TikTok account—using copy, photos, and branding that already live on my existing dental website.  
 
 The single purpose for every profile is simple: drive more first-time patient appointments. To make that happen, each page has to spotlight our three core service areas (general dentistry with cleanings and check-ups, cosmetic work such as whitening and veneers, and urgent needs like implants or other emergency care) while keeping the tone friendly, trustworthy, and consistent across all platforms.
@@ -814,18 +827,6 @@ What is included in your SEO services
 Post-launch support options
 
 I am interested in establishing a professional relationship with a designer who may also assist with future website updates as the practice grows.</description></item>
-<item><title>U-Haul Storage Unit Payment Link</title><link>https://www.freelancer.com/projects/api-integration/Haul-Storage-Unit-Payment-Link</link><guid isPermaLink="false">freelancer:40845979</guid><pubDate>Wed, 02 Dec 2026 03:18:16 GMT</pubDate><description>25-100 USD | I need a single, share-able payment link that plugs directly into U-Haul’s payment gateway so customers can secure a brand-new self-storage rental in just a few clicks. Before they pay, the link must let them pick the unit size, desired move-in date, and facility location. Only sizes that are actually available at that moment should appear, so a live call to U-Haul’s inventory is essential—no manual updates.
-
-Here’s what I expect:
-
-• A branded, mobile-friendly checkout page (or embeddable widget) that connects to U-Haul’s backend for both real-time availability and secure card processing.  
-• Smooth selection flow: location ➝ size ➝ move-in date ➝ pay.  
-• Clear confirmation screen plus an email receipt that includes unit details and payment reference.  
-• Simple way for me to pull basic reports or view transactions later (even if that’s routed through U-Haul’s existing dashboard).  
-
-Tech stack is up to you—JavaScript, PHP, or any framework that plays nicely with U-Haul’s API and supports HTTPS. Just keep it lightweight and easy for me to drop onto my website or send as a standalone link.
-
-When you hand it over, I’ll need the fully-commented source, deployment instructions, and a short video or text walkthrough so I can tweak branding or wording later.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
