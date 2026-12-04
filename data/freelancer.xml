@@ -3,6 +3,23 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Website Design for a Small AI Development Team-US only</title><link>https://www.freelancer.com/projects/web-design/Website-Design-for-Small-Development</link><guid isPermaLink="false">freelancer:40850542</guid><pubDate>Fri, 04 Dec 2026 15:51:28 GMT</pubDate><description>250-750 USD | The task is to design and build a polished website that introduces my AI development team, outlines the services we provide, and—most importantly—lets visitors dive into our past work. When someone lands on the site, I want them to quickly explore the projects we have delivered and understand exactly how we can help them.
+
+Key content to spotlight
+• Detailed case studies with measurable results  
+• A clear, well-structured list of our AI services and capabilities  
+• Engaging project images, demos, or short videos that bring our solutions to life  
+
+I am completely open to discussing layout, navigation, copy, and visual style together before any coding begins; collaboration on wireframes or mood boards is welcome. A responsive build, smooth performance, basic on-page SEO, and an intuitive CMS for future updates are all part of the brief. Tools are flexible—whether you prefer WordPress, Webflow, or a lightweight React setup, I’m happy to hear your recommendations.
+
+Because I’d like to support emerging talent, I’m giving priority to U.S.-based developers who are still building their portfolios and eager to form a long-term professional relationship. Reliability, creativity, and clear communication matter more to me than a long résumé.
+
+Deliverables
+• Approved design mockups (desktop &amp; mobile)  
+• Fully developed, live site with all agreed pages and media  
+• CMS access with brief hand-off documentation  
+
+Before we start, we will outline milestones, timelines, and the best channels for staying in touch so the project runs smoothly from first concept to launch. If this sounds like the kind of project that excites you, let’s talk details and get moving.</description></item>
 <item><title>Lab Supply Catalog Website</title><link>https://www.freelancer.com/projects/css/Lab-Supply-Catalog-Website</link><guid isPermaLink="false">freelancer:40850533</guid><pubDate>Fri, 04 Dec 2026 15:42:49 GMT</pubDate><description>30-250 USD | I need a website to showcase our lab consumables, such as gloves, tubes, and pipettes. The site should allow users to browse a comprehensive product catalog and request quotes for items.
 
 Key Requirements:
@@ -627,18 +644,6 @@ The codebase may be plain HTML/CSS/JS, React, or something in between—I’m no
 
 The job is complete when the corrected pages are visible on Shinjiru and the repository reflects the same text updates. Let me know up-front if you need SSH keys, DNS tweaks, or any other access so I can provide it quickly. A fast turnaround is appreciated.</description></item>
 <item><title>AI UK Accounting Practice MVP</title><link>https://www.freelancer.com/projects/postgresql/Accounting-Practice-MVP</link><guid isPermaLink="false">freelancer:40846970</guid><pubDate>Wed, 02 Dec 2026 14:36:17 GMT</pubDate><description>250-750 USD | Build an AI-powered UK accounting practice MVP using Next.js, TypeScript, Tailwind CSS and PostgreSQL. Include secure login, role-based access, dashboard, client management, onboarding, document uploads, OCR and AI-assisted bookkeeping. The AI workbench must extract data, categorise transactions, score confidence and detect anomalies. Add Green/Amber/Red risk levels, specialist escalation, tasks, notifications, deadlines, approval centre, client portal and audit trail. Use deterministic financial calculations, encrypted storage, tenant separation and version control. AI may prepare and recommend but must never approve advice, payroll, payments or submissions. Require human approval and separate submission authorisation. Start with mocked AI and integrations, demo data and automated tests. Design multi-tenant SaaS and subscription support. Add VAT, Self Assessment, Corporation Tax, payroll, accounting software, HMRC and Companies House integrations in later releases. Mobile-first setup.</description></item>
-<item><title>Data Dashboard UI/UX Web Design</title><link>https://www.freelancer.com/projects/ui-design/Data-Dashboard-Web-Design</link><guid isPermaLink="false">freelancer:40846917</guid><pubDate>Wed, 02 Dec 2026 14:12:17 GMT</pubDate><description>250-750 USD | I’m building a data-centric web app whose sole purpose is to surface reports and live dashboards in a way that feels effortless for end-users. I already have the backend logic underway; what I need now is a thoughtful UI and UX that turns raw numbers into an intuitive visual story.
-
-Here’s what I have in mind. Users land on a clean, responsive workspace where key metrics and interactive charts are immediately visible. They should be able to drill down, filter or search through datasets, and—even better—export a snapshot of the insights when they need to share results. Smooth micro-interactions, clear typography, and an accessible colour palette are important to me because the audience ranges from data-savvy analysts to casual viewers who just want the headline numbers.
-
-To get there, I’ll need:
-
-• Low-fidelity wireframes to confirm layout and flow  
-• High-fidelity mock-ups or an interactive Figma prototype that captures every state (normal, loading, error)  
-• A reusable design system: colours, typography, component library, icon set  
-• Handoff assets and style guidelines so my developers can translate the design into code without friction
-
-If you’re comfortable shaping dashboards that feel as good as they look and you can work iteratively with quick feedback loops, I’d love to see your approach and a couple of relevant samples.</description></item>
 <item><title>WordPress Course Site Redesign - from Craft CMS to WP</title><link>https://www.freelancer.com/projects/woocommerce/WordPress-Course-Site-Redesign-from</link><guid isPermaLink="false">freelancer:40844672</guid><pubDate>Tue, 01 Dec 2026 09:39:26 GMT</pubDate><description>18-36 GBP/hr | I’m ready to move our one-day training-course website from Craft CMS to WordPress and give it the competitive edge our rivals enjoy. The work breaks into two complementary streams that can be handled together or separately:
 
 1. A fresh, professional design that keeps the personality of our current site while out-shining competitor layouts.  
