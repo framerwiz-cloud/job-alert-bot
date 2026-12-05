@@ -3,6 +3,30 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Directory Website Rebuild &amp; Upgrade</title><link>https://www.freelancer.com/projects/laravel/Directory-Website-Rebuild-Upgrade</link><guid isPermaLink="false">freelancer:40852110</guid><pubDate>Sat, 05 Dec 2026 18:38:51 GMT</pubDate><description>250-750 USD | My business directory has outgrown its WordPress stack; plug-ins conflict, the theme is dated, and extending new features has become painful. I want the entire site rebuilt in lean, well-commented PHP—Laravel, Slim, or even vanilla MVC is fine—as long as the final codebase is fast, secure, and easy for me to maintain.
+
+Core functions that must carry over and improve
+• Business listings searchable by category
+• Self-service user accounts to add or edit listings
+• An admin panel for reviewing, editing, and approving submissions
+
+User discovery experience
+Visitors should be able to find listings by keyword and category, drill down on a map, and refine results with filters such as service type, rating, or opening hours. Autocomplete, location biasing, and clean URL structures are highly desirable.
+
+Design and performance
+A fresh, mobile-first interface is a priority. Please keep the page weight minimal, follow modern accessibility guidelines, and protect all forms with CSRF tokens and prepared SQL statements.
+
+Data migration
+I will supply a full WordPress database export; the new build must migrate those records cleanly so no listings, user accounts, or images are lost.
+
+Deliverables
+1. Source code (PHP + any framework you choose) stored in a Git repository
+2. SQL schema and migration scripts
+3. Responsive front-end templates and assets
+4. One-click installation or clear setup documentation
+5. A brief handover session to walk me through the system
+
+The faster the core directory is up and running, the sooner I can decommission WordPress, so a phased rollout approach is welcome.</description></item>
 <item><title>Dynamic Interactive Engineering Website Build</title><link>https://www.freelancer.com/projects/web-development/Dynamic-Interactive-Engineering-Website</link><guid isPermaLink="false">freelancer:40852084</guid><pubDate>Sat, 05 Dec 2026 18:11:28 GMT</pubDate><description>250-750 GBP | I need a visually striking website that instantly positions my engineering firm as forward-thinking and innovative. The site has to feel alive: animated engineering diagrams should illustrate core capabilities, while interactive 3D models let visitors explore completed client projects from every angle—zoom, rotate and explode views included. These elements must load quickly, run smoothly on desktop and mobile, and remain intuitive for non-technical users.
 
 Brand consistency is important, yet I want the design to push boundaries with motion, depth, and subtle micro-interactions. Think WebGL, Three.js, Lottie or similar libraries for the 3D and animation layers; pair that with a solid front-end stack (React, Vue or vanilla JS if you prefer) and a lightweight CMS so my team can swap in new projects without touching code.
@@ -542,19 +566,6 @@ Selected candidates will complete a short paid trial assignment before being con
 
 Company: RYDORA RIDESHARE
 Website: https://rydorarideshare.cc</description></item>
-<item><title>WooCommerce High-Load Diagnosis &amp; Fix</title><link>https://www.freelancer.com/projects/woocommerce/WooCommerce-High-Load-Diagnosis-Fix</link><guid isPermaLink="false">freelancer:40848356</guid><pubDate>Thu, 03 Dec 2026 09:54:18 GMT</pubDate><description>20-250 GBP | Our WooCommerce site keeps going down under high load. I need you to find the cause and recommend the fix.
-The problem
-• Down twice in 15 days, plus 500, 521, 522 and 525 errors over Black Friday weekend.
-• 27 Nov: requests to /shop/?filter_… URLs filled all 150 Apache slots and the admin became unreachable.
-• Black Friday: about 750k requests to /shop/ in 24 hours from rotating residential proxies.
-• Cloudflare's cache hit rate is only about 0.09%, so nearly every request reaches the server.
-Setup
-VPS with 3 CPU and 5 GB RAM, AlmaLinux 8, cPanel/WHM, Apache with PHP-FPM, Cloudflare in front. WordPress + WooCommerce, about 200 products.
-What I need
-1.  Find what is causing the high load.
-2.  Recommend the fix, so the site stays up at sale peaks of at least 500 shoppers an hour with paid ads running.
-3.  Tell me whether the server is big enough.
-No changes to the live site without my approval. Please quote a fixed price and timeframe.</description></item>
 <item><title>TikTok Shop Live Setup Guidance</title><link>https://www.freelancer.com/projects/tiktok/TikTok-Shop-Live-Setup-Guidance</link><guid isPermaLink="false">freelancer:40847455</guid><pubDate>Wed, 02 Dec 2026 21:09:30 GMT</pubDate><description>25-50 USD/hr | I’m gearing up to start selling crystals during TikTok Shop lives, but I still need a clear, step-by-step walk-through before my first broadcast. The main priority is getting my personal checking account linked so payouts reach me without delays. Once that’s squared away, I also want to feel confident adding individual crystal listings and setting the right shipping rates and labels so customers see accurate costs during checkout.
 
 Here’s how I picture our collaboration:
