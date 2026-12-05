@@ -20,132 +20,6 @@ What I expect from you
 – Hand over source code, design files, and store-ready builds, plus brief documentation for future maintenance.
 
 If you have solid experience in UX/UI for SaaS or AI tools and can deliver production-grade Flutter, React Native, or native code, let’s talk. I’m ready to move quickly once we agree on milestones and timelines.</description></item>
-<item><title>Interactive Robinson R22 Training Model</title><link>https://www.freelancer.com/projects/3d-modelling/Interactive-Robinson-Training-Model</link><guid isPermaLink="false">freelancer:40851543</guid><pubDate>Sat, 05 Dec 2026 09:13:15 GMT</pubDate><description>30-250 USD | Robinson R22 Beta II – Detailed Interactive 3D Model for Aviation Training
-
-Project Overview
-
-I am looking for an experienced 3D artist to develop a highly accurate, interactive 3D model of a Robinson R22 Beta II helicopter for an aviation training application.
-
-The objective is to replicate various procedures outlined in the Robinson R22 Pilot’s Operating Handbook (POH), allowing students to virtually familiarize themselves with helicopter components, conduct inspections, practice procedural checklists and work through emergency scenarios.
-
-This is not intended to be a full flight simulator. The focus is on aircraft familiarization, procedural knowledge and interactive scenario-based learning.
-
-1. Exterior and Preflight Inspection
-
-The model must be sufficiently detailed to support a complete virtual preflight walk-around, including:
-
-* Cabin and interior inspection
-* Left and right cowling inspections
-* Main rotor and rotor hub assembly
-* Pitch links, pitch horns and rotor hinges
-* Swashplate and flight control linkages
-* Main and auxiliary fuel tanks
-* Engine compartment
-* Carburetor and carburetor heat system
-* Magnetos
-* V-belts, clutch and drive system
-* Main rotor gearbox
-* Tail rotor gearbox
-* Tail rotor assembly
-* Tail boom and empennage
-* Landing skids
-* Oil system and inspection points
-* Battery and electrical components
-* Air intakes and exhaust system
-
-Cowling panels, doors and relevant inspection access points should be independently movable to reveal internal components.
-
-2. Detailed Interactive Cockpit
-
-The cockpit should accurately represent the Robinson R22 Beta II, including:
-
-* Dual-needle engine and rotor RPM gauge
-* Manifold pressure gauge
-* Airspeed indicator
-* Altimeter
-* Vertical speed indicator
-* Engine temperature and pressure instruments
-* Carburetor air temperature gauge
-* Fuel gauges
-* Ammeter
-* Warning and caution lights
-* Cyclic
-* Collective
-* Twist-grip throttle
-* Anti-torque pedals
-* Carburetor heat control
-* Mixture control
-* Clutch switch
-* Governor switch
-* Magneto and ignition switch
-* Circuit breakers
-* Relevant electrical switches and controls
-
-Instrument needles, switches, warning lights and flight controls must be independently addressable and capable of being manipulated programmatically.
-
-3. Training Scenarios
-
-The model will be used to develop interactive training experiences covering:
-
-* Preflight walk-around
-* Before-start checklist
-* Engine starting procedures
-* Engine run-up
-* Before-takeoff checks
-* Normal operating procedures
-* Engine shutdown
-* Low rotor RPM warning
-* Engine failure and autorotation familiarization
-* Carburetor icing
-* Electrical and alternator failures
-* Clutch warning scenarios
-* Governor failure
-* Other POH-defined emergency procedures
-
-The freelancer is not expected to develop the underlying training logic. However, the model must provide the necessary visual assets, movable components and independent object controls to support these scenarios.
-
-4. Technical Requirements
-
-* Accurate proportions and mechanical representation of the R22 Beta II
-* Fully modeled exterior, cockpit and relevant internal mechanical systems
-* Individually named and selectable components
-* Proper object hierarchy and pivot points
-* Movable cowling panels, doors, switches and controls
-* Independently controllable instrument needles and warning lights
-* PBR materials and textures
-* Optimized geometry for real-time web and mobile rendering
-* Support for close-up inspection without significant loss of visual quality
-* Ability to isolate, highlight, hide or make individual components transparent
-* Export in GLB/glTF format
-* Original editable Blender or equivalent source files
-
-5. Expected Deliverables
-
-* Complete textured 3D helicopter model
-* Detailed cockpit model
-* Engine and mechanical component models
-* Rigged movable components
-* Organized and documented object hierarchy
-* Optimized web/mobile-ready model
-* Original editable source files and textures
-* Commercial usage and modification rights
-
-6. Freelancer Qualifications
-
-Preference will be given to freelancers with experience in:
-
-* Aviation or aircraft modeling
-* Mechanical and engineering visualization
-* Interactive 3D training applications
-* Real-time game assets
-* Blender and glTF/GLB workflows
-* Web and mobile 3D optimization
-
-Please include examples of relevant previous work, your estimated timeline, proposed technical approach and project cost.
-
-I can provide POH references, aircraft photographs, component diagrams and procedural requirements to support the development process.
-
-Accuracy, interactivity and usability are more important than cinematic photorealism.</description></item>
 <item><title>Solana Meme Coin Tracker Website -- 2</title><link>https://www.freelancer.com/projects/web-development/Solana-Meme-Coin-Tracker-Website-40851537</link><guid isPermaLink="false">freelancer:40851537</guid><pubDate>Sat, 05 Dec 2026 09:09:19 GMT</pubDate><description>20-250 GBP | I need a website, some screen or app that tracks any Solana meme coin a visitor searches for. The site should display:
 
 - Price history
@@ -653,6 +527,15 @@ What I need
 2.  Recommend the fix, so the site stays up at sale peaks of at least 500 shoppers an hour with paid ads running.
 3.  Tell me whether the server is big enough.
 No changes to the live site without my approval. Please quote a fixed price and timeframe.</description></item>
+<item><title>Clone Full Website in Wix</title><link>https://www.freelancer.com/projects/wix/Clone-Full-Website-Wix</link><guid isPermaLink="false">freelancer:40848101</guid><pubDate>Thu, 03 Dec 2026 06:55:07 GMT</pubDate><description>250-750 AUD | I need my existing website fully recreated in Wix, including all pages, content, images, branding, design, features, and navigation. I own the website and have permission to reuse all materials.
+
+The new site must be responsive across desktop, tablet, and mobile, and include fully functional contact/quote request forms with appropriate notifications.
+
+Ideal freelancer:
+- Strong Wix design and development experience
+- Proven ability to accurately replicate existing websites
+- Experience with responsive layouts and Wix forms
+- Attention to detail, SEO basics, and clean site structure</description></item>
 <item><title>TikTok Shop Live Setup Guidance</title><link>https://www.freelancer.com/projects/tiktok/TikTok-Shop-Live-Setup-Guidance</link><guid isPermaLink="false">freelancer:40847455</guid><pubDate>Wed, 02 Dec 2026 21:09:30 GMT</pubDate><description>25-50 USD/hr | I’m gearing up to start selling crystals during TikTok Shop lives, but I still need a clear, step-by-step walk-through before my first broadcast. The main priority is getting my personal checking account linked so payouts reach me without delays. Once that’s squared away, I also want to feel confident adding individual crystal listings and setting the right shipping rates and labels so customers see accurate costs during checkout.
 
 Here’s how I picture our collaboration:
