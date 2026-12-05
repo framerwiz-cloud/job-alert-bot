@@ -3,6 +3,18 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Dynamic Interactive Engineering Website Build</title><link>https://www.freelancer.com/projects/web-development/Dynamic-Interactive-Engineering-Website</link><guid isPermaLink="false">freelancer:40852084</guid><pubDate>Sat, 05 Dec 2026 18:11:28 GMT</pubDate><description>250-750 GBP | I need a visually striking website that instantly positions my engineering firm as forward-thinking and innovative. The site has to feel alive: animated engineering diagrams should illustrate core capabilities, while interactive 3D models let visitors explore completed client projects from every angle—zoom, rotate and explode views included. These elements must load quickly, run smoothly on desktop and mobile, and remain intuitive for non-technical users.
+
+Brand consistency is important, yet I want the design to push boundaries with motion, depth, and subtle micro-interactions. Think WebGL, Three.js, Lottie or similar libraries for the 3D and animation layers; pair that with a solid front-end stack (React, Vue or vanilla JS if you prefer) and a lightweight CMS so my team can swap in new projects without touching code.
+
+Key deliverables:
+• Fully responsive multi-page site with custom animations and 3D viewers integrated  
+• At least three interactive project models showcasing our past work, optimised for web performance  
+• Clear hand-over: documented source code, asset files, and a short video walkthrough of the CMS workflow  
+
+Acceptance criteria: each animation and 3D element must render at 60 fps on current-gen browsers; all pages achieve a minimum 90/100 on Google Lighthouse performance and accessibility audits.
+
+If this excites you, tell me which tools you plan to use and examples of similar animated or 3D-rich sites you’ve built—then we can line up milestones and get started.</description></item>
 <item><title>Professional Website Revamp With Automations</title><link>https://www.freelancer.com/projects/graphic-design/Professional-Website-Revamp-With</link><guid isPermaLink="false">freelancer:40851812</guid><pubDate>Sat, 05 Dec 2026 13:30:11 GMT</pubDate><description>30-250 USD | My current site needs a full-scale refresh so it instantly builds trust and clearly showcases our services. I want you to redesign the layout for a polished, high-end look, replace outdated photos, and expand each page with strong visuals, team bios, and our company story.
 
 Key upgrades I’m after:
@@ -206,6 +218,22 @@ The redesign must elevate three revenue-critical areas:
 I’ll supply brand assets, current theme access, and analytics snapshots so you can ground decisions in data. Expect to work directly in Shopify’s theme editor and, where needed, custom Liquid sections. Attention to mobile UX, page-load performance, and SEO tags is essential; the final build should pass Shopify’s speed recommendations and Google Lighthouse audits.  
 
 I’ll review progress in two milestones: first the homepage/navigation prototype, then the full site hand-off. When the updated theme is live, I’ll verify that key metrics—add-to-cart rate and checkout completion—track upward over the first two weeks. If you’re confident crafting a premium aesthetic that converts, let’s make this store feel as valuable as the products it sells.</description></item>
+<item><title>Law Firm Website Development</title><link>https://www.freelancer.com/projects/web-development/Law-Firm-Website-Development-40850676</link><guid isPermaLink="false">freelancer:40850676</guid><pubDate>Fri, 04 Dec 2026 17:51:30 GMT</pubDate><description>25-50 USD/hr | I’m Brandon Scott, a licensed U.S. attorney getting ready to open my own practice online. My top priority is turning visitors into booked consultations, so the heart of the build is a clean, prominent “Book a Consultation” flow: a form that gathers name, phone, email, the legal issue they’re facing, and their preferred contact time. When someone hits “submit,” I need their details stored securely, an automatic confirmation sent to them, and the full form data dropped straight into my inbox (or a lightweight CRM you recommend).
+
+Around that, I want a professional yet modern site—Home, About, Practice Areas, Blog/Articles, and Contact—on a stack that lets me add pages and publish future articles without touching code. WordPress with a custom theme, a React front end on a headless CMS, or another full-stack approach is fine as long as it remains fast, secure, and easy to maintain. Responsive design, ADA compliance, SSL, and basic on-page SEO setup are must-haves from day one.
+
+What I’m expecting from you  
+• End-to-end development: wireframes, visual design, coding, content migration, and launch  
+• Secure consultation form with the exact fields noted above  
+• Mobile-first performance, clean typography, and a professional aesthetic suitable for a boutique law firm  
+• Google Analytics integration and guidance on hosting if needed
+
+In your proposal, please share:  
+1. Links to recent full-stack sites you built—legal or other professional service sectors preferred  
+2. A short overview of the technologies you plan to use and why  
+3. A reasonable, itemised quote with milestones and a timeline from kickoff to launch
+
+Prior experience working with attorneys or regulated industries is a plus, because translating legal professionalism into an intuitive user experience matters to me. I look forward to seeing how you can bring this site to life and help me start booking clients right away.</description></item>
 <item><title>Hotel booking platform (website + iOS/Android app) with AI search and voice assistant -- 2</title><link>https://www.freelancer.com/projects/mobile-app-development/Hotel-booking-platform-website-iOS</link><guid isPermaLink="false">freelancer:40850582</guid><pubDate>Fri, 04 Dec 2026 16:29:38 GMT</pubDate><description>10000-20000 USD | I want to build a complete hotel booking platform from scratch (website + Android and iOS apps) with the following specifications:
 
 1. UI &amp; design: custom premium design, fully responsive, Arabic (RTL) plus 20 other languages and 70+ currencies.
@@ -527,15 +555,6 @@ What I need
 2.  Recommend the fix, so the site stays up at sale peaks of at least 500 shoppers an hour with paid ads running.
 3.  Tell me whether the server is big enough.
 No changes to the live site without my approval. Please quote a fixed price and timeframe.</description></item>
-<item><title>Clone Full Website in Wix</title><link>https://www.freelancer.com/projects/wix/Clone-Full-Website-Wix</link><guid isPermaLink="false">freelancer:40848101</guid><pubDate>Thu, 03 Dec 2026 06:55:07 GMT</pubDate><description>250-750 AUD | I need my existing website fully recreated in Wix, including all pages, content, images, branding, design, features, and navigation. I own the website and have permission to reuse all materials.
-
-The new site must be responsive across desktop, tablet, and mobile, and include fully functional contact/quote request forms with appropriate notifications.
-
-Ideal freelancer:
-- Strong Wix design and development experience
-- Proven ability to accurately replicate existing websites
-- Experience with responsive layouts and Wix forms
-- Attention to detail, SEO basics, and clean site structure</description></item>
 <item><title>TikTok Shop Live Setup Guidance</title><link>https://www.freelancer.com/projects/tiktok/TikTok-Shop-Live-Setup-Guidance</link><guid isPermaLink="false">freelancer:40847455</guid><pubDate>Wed, 02 Dec 2026 21:09:30 GMT</pubDate><description>25-50 USD/hr | I’m gearing up to start selling crystals during TikTok Shop lives, but I still need a clear, step-by-step walk-through before my first broadcast. The main priority is getting my personal checking account linked so payouts reach me without delays. Once that’s squared away, I also want to feel confident adding individual crystal listings and setting the right shipping rates and labels so customers see accurate costs during checkout.
 
 Here’s how I picture our collaboration:
