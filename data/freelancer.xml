@@ -3,6 +3,21 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Professional Website Revamp With Automations</title><link>https://www.freelancer.com/projects/graphic-design/Professional-Website-Revamp-With</link><guid isPermaLink="false">freelancer:40851812</guid><pubDate>Sat, 05 Dec 2026 13:30:11 GMT</pubDate><description>30-250 USD | My current site needs a full-scale refresh so it instantly builds trust and clearly showcases our services. I want you to redesign the layout for a polished, high-end look, replace outdated photos, and expand each page with strong visuals, team bios, and our company story.
+
+Key upgrades I’m after:
+• Service pages and customer reviews rewritten and laid out for credibility.  
+• Fresh, optimized images across the site plus a dedicated “Meet the Team” and company-history section.  
+• Modern contact options—an easy web form, live chat, and smart follow-ups that (a) book a call or generate a quote request, (b) confirm receipt with the visitor, and (c) automatically forward every submission to our legal assistant for tracking.  
+
+Please weave an SEO builder into the CMS so I can adjust keywords and meta data myself later, and set up any necessary client automations in tools like Mailchimp, HubSpot, or similar—whichever integrates cleanly with our stack.
+
+Deliverables will be:
+1. Fully redesigned, mobile-responsive site deployed to our hosting.
+2. Automated workflows tested and documented.
+3. SEO toolkit enabled with a quick start guide.
+
+If you have a portfolio of sleek service-based sites and can handle both design and light marketing automation, let’s talk timeline and milestones.</description></item>
 <item><title>Car Wash Booking Marketplace Development</title><link>https://www.freelancer.com/projects/web-development/Car-Wash-Booking-Marketplace-Development</link><guid isPermaLink="false">freelancer:40851715</guid><pubDate>Sat, 05 Dec 2026 11:52:58 GMT</pubDate><description>8-15 AUD/hr | I want to launch a complete marketplace—web first, mobile-friendly—that brings local car-wash operators and drivers together. Shops need their own dashboard to register, post services, set prices and time slots, while customers must be able to search, filter, pick a service, reserve a time and receive status notifications. A flexible payment module is required: start with secure online checkout (Stripe, PayPal or a comparable gateway) and leave room to activate pay-at-shop later. 
 
 The build should include an admin panel for onboarding new wash shops, monitoring bookings, managing disputes and pulling basic sales reports. Please use a modern, maintainable stack—React, Next.js, Flutter, Node, Laravel or similar—that supports future scaling and the addition of native apps.
@@ -541,18 +556,6 @@ Ideal freelancer:
 - Proven ability to accurately replicate existing websites
 - Experience with responsive layouts and Wix forms
 - Attention to detail, SEO basics, and clean site structure</description></item>
-<item><title>Lead Generating Service Landing Page for SureBath</title><link>https://www.freelancer.com/projects/web-design/Lead-Generating-Service-Landing-Page</link><guid isPermaLink="false">freelancer:40847860</guid><pubDate>Thu, 03 Dec 2026 03:50:09 GMT</pubDate><description>250-750 USD | I need a clean, conversion-oriented landing page that briefly showcases my services and, above all, drives visitors to reach out. The page’s single, clear call to action will be a prominently placed contact form that asks for a visitor’s name, email, phone number, and preferred contact time.  
-
-The look and feel should inspire trust—concise copy, engaging visuals, fast loading, and fully responsive on mobile. I’m open to WordPress, Webflow, or a lightweight HTML/CSS build; whichever you prefer, just ensure the form routes messages straight to my email and can be expanded later if I add more services. Basic on-page SEO (proper headings, meta tags, alt text) is expected so people searching locally can find me.  
-
-Please handle design, development, and deployment to my hosting. When the page is live and tested, hand over editable source files and a short walkthrough so I can update text or images myself.  
-
-Deliverables:  
-• One-page website/landing page, mobile responsive  
-• Integrated contact form (name, email, phone, preferred time) with email notifications  
-• Source files and quick update guide  
-
-I’ll provide logo, service details, and any imagery you need as soon as we start.</description></item>
 <item><title>TikTok Shop Live Setup Guidance</title><link>https://www.freelancer.com/projects/tiktok/TikTok-Shop-Live-Setup-Guidance</link><guid isPermaLink="false">freelancer:40847455</guid><pubDate>Wed, 02 Dec 2026 21:09:30 GMT</pubDate><description>25-50 USD/hr | I’m gearing up to start selling crystals during TikTok Shop lives, but I still need a clear, step-by-step walk-through before my first broadcast. The main priority is getting my personal checking account linked so payouts reach me without delays. Once that’s squared away, I also want to feel confident adding individual crystal listings and setting the right shipping rates and labels so customers see accurate costs during checkout.
 
 Here’s how I picture our collaboration:
