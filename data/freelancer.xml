@@ -3,6 +3,19 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Manual Doctor Consultation Pilot Setup</title><link>https://www.freelancer.com/projects/booking-system-development/Manual-Doctor-Consultation-Pilot-Setup</link><guid isPermaLink="false">freelancer:40852137</guid><pubDate>Sat, 05 Dec 2026 19:20:21 GMT</pubDate><description>5-10 GBP/hr | I want to run a very small-scale proof-of-concept for online doctor consultations focused solely on general medical advice in one city. No custom app is needed; the entire flow will rely on a lightweight website or Typeform-style page plus WhatsApp Business for all patient interactions and voice/video calls.
+
+Here’s what I need from you:
+
+• Identify and onboard a handful of licensed, English-speaking doctors in the selected city who are open to taking paid WhatsApp consultations.  
+• Build or configure a simple booking/form page where patients first describe their symptoms and receive quick guidance before any time slot is confirmed.  
+• Integrate that form with a dedicated WhatsApp Business number so every lead drops straight into chat, ready for manual follow-up and scheduling.  
+• Set up a clear, trackable process for collecting either a small upfront booking fee or a doctor-commission that we agree with each physician.  
+• Run the pilot for a short period, monitor usage, and gather feedback from both patients and doctors to determine whether this model merits further investment in software.
+
+Success looks like: at least a few completed WhatsApp voice or video consultations, payment collected without friction, and honest qualitative feedback compiled into a short report.
+
+If you have experience in telehealth ops, basic web forms, and local doctor outreach, let’s talk.</description></item>
 <item><title>Directory Website Rebuild &amp; Upgrade</title><link>https://www.freelancer.com/projects/laravel/Directory-Website-Rebuild-Upgrade</link><guid isPermaLink="false">freelancer:40852110</guid><pubDate>Sat, 05 Dec 2026 18:38:51 GMT</pubDate><description>250-750 USD | My business directory has outgrown its WordPress stack; plug-ins conflict, the theme is dated, and extending new features has become painful. I want the entire site rebuilt in lean, well-commented PHP—Laravel, Slim, or even vanilla MVC is fine—as long as the final codebase is fast, secure, and easy for me to maintain.
 
 Core functions that must carry over and improve
