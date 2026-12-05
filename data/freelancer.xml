@@ -172,26 +172,6 @@ Ideal skills and experience:
 - Familiarity with SEO best practices to enhance site visibility
 
 Please provide examples of your previous work and an estimated timeline.</description></item>
-<item><title>Secure Legal Client Portal Build</title><link>https://www.freelancer.com/projects/web-development/Secure-Legal-Client-Portal-Build</link><guid isPermaLink="false">freelancer:40850938</guid><pubDate>Fri, 04 Dec 2026 22:30:06 GMT</pubDate><description>30-250 USD | I want to give every existing client a private, password-protected space where they can log in 24/7 and immediately see three things:
-
-• A clear status bar that shows where their matter stands and any upcoming key dates.  
-• All documents connected to the file—pleadings, letters, discovery, court notices, and the signed retainer—ready for download or in-browser viewing.  
-• A running feed of the messages and notes I post so they never miss an update.
-
-The portal must be encrypted end-to-end, sit behind two-factor authentication, and scale without exposing other clients’ data. A clean, mobile-responsive layout is essential; most of my clients check updates from their phone.
-
-I’m platform-agnostic as long as it meets typical law-firm security standards (role-based access, audit logs, SSL/TLS, regular backups). If you’re leaning toward WordPress with a hardened member-area plugin, a Laravel or Django build, or even a React frontend backed by Firebase or AWS Cognito, let me know—just explain how you’ll keep the data locked down and the interface intuitive.
-
-Deliverables  
-• Fully functional web portal deployed to my hosting or cloud environment  
-• Admin dashboard where my team can upload documents, add notes, and update case milestones  
-• Client dashboard mirroring those entries in real time  
-• Role and permission schema ensuring each user only sees their own file  
-• Basic style guide so we can extend the design later  
-
-Acceptance criteria: the portal must pass a penetration test, load in under two seconds on 4G, and allow me to add a new client—from account creation to first document upload—in under five minutes.
-
-If you have relevant experience building HIPAA-, GDPR-, or SOC-compliant portals, highlight it; that mindset translates well to legal confidentiality. Looking forward to your plan and timeline.</description></item>
 <item><title>Build My Online Store Website</title><link>https://www.freelancer.com/projects/web-development/Build-Online-Store-Website-40850889</link><guid isPermaLink="false">freelancer:40850889</guid><pubDate>Fri, 04 Dec 2026 21:23:17 GMT</pubDate><description>250-750 AUD | I need a complete, ready-to-launch online store built from scratch. My focus is on a clean, modern design that is mobile-responsive, quick to load, and simple for me to update once it is live. I have product photos, descriptions, and basic branding assets ready; what I lack is a polished e-commerce site that can turn visitors into paying customers.
 
 Core functionality must include secure payment processing, inventory and shipping rules, discount codes, and an intuitive admin area. Search-engine friendliness, clear analytics, and the ability to grow into Facebook / Instagram shopping later are also important to me. If you prefer Shopify, WooCommerce, Magento, or another framework, let me know why—I'm flexible as long as the end result is stable, scalable, and easy to manage.
@@ -547,6 +527,15 @@ What I need
 2.  Recommend the fix, so the site stays up at sale peaks of at least 500 shoppers an hour with paid ads running.
 3.  Tell me whether the server is big enough.
 No changes to the live site without my approval. Please quote a fixed price and timeframe.</description></item>
+<item><title>Clone Full Website in Wix</title><link>https://www.freelancer.com/projects/wix/Clone-Full-Website-Wix</link><guid isPermaLink="false">freelancer:40848101</guid><pubDate>Thu, 03 Dec 2026 06:55:07 GMT</pubDate><description>250-750 AUD | I need my existing website fully recreated in Wix, including all pages, content, images, branding, design, features, and navigation. I own the website and have permission to reuse all materials.
+
+The new site must be responsive across desktop, tablet, and mobile, and include fully functional contact/quote request forms with appropriate notifications.
+
+Ideal freelancer:
+- Strong Wix design and development experience
+- Proven ability to accurately replicate existing websites
+- Experience with responsive layouts and Wix forms
+- Attention to detail, SEO basics, and clean site structure</description></item>
 <item><title>TikTok Shop Live Setup Guidance</title><link>https://www.freelancer.com/projects/tiktok/TikTok-Shop-Live-Setup-Guidance</link><guid isPermaLink="false">freelancer:40847455</guid><pubDate>Wed, 02 Dec 2026 21:09:30 GMT</pubDate><description>25-50 USD/hr | I’m gearing up to start selling crystals during TikTok Shop lives, but I still need a clear, step-by-step walk-through before my first broadcast. The main priority is getting my personal checking account linked so payouts reach me without delays. Once that’s squared away, I also want to feel confident adding individual crystal listings and setting the right shipping rates and labels so customers see accurate costs during checkout.
 
 Here’s how I picture our collaboration:
