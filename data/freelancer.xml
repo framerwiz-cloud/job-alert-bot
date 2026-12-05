@@ -3,6 +3,18 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Car Wash Booking Marketplace Development</title><link>https://www.freelancer.com/projects/web-development/Car-Wash-Booking-Marketplace-Development</link><guid isPermaLink="false">freelancer:40851715</guid><pubDate>Sat, 05 Dec 2026 11:52:58 GMT</pubDate><description>8-15 AUD/hr | I want to launch a complete marketplace—web first, mobile-friendly—that brings local car-wash operators and drivers together. Shops need their own dashboard to register, post services, set prices and time slots, while customers must be able to search, filter, pick a service, reserve a time and receive status notifications. A flexible payment module is required: start with secure online checkout (Stripe, PayPal or a comparable gateway) and leave room to activate pay-at-shop later. 
+
+The build should include an admin panel for onboarding new wash shops, monitoring bookings, managing disputes and pulling basic sales reports. Please use a modern, maintainable stack—React, Next.js, Flutter, Node, Laravel or similar—that supports future scaling and the addition of native apps.
+
+Deliverables on hand-off:
+• Fully responsive marketplace (front end, back end, database) deployed to my hosting
+• Vendor, customer and admin dashboards
+• Integrated payment gateway with test credentials
+• Notification system (email and push/SMS ready)
+• Source code in Git with setup instructions and brief technical documentation
+
+The project is complete when I can create a shop account, list services, place a booking as a customer, and see the transaction appear in the admin panel without errors.</description></item>
 <item><title>AI Platform UX Revamp &amp; Apps</title><link>https://www.freelancer.com/projects/user-experience-design/Platform-Revamp-Apps</link><guid isPermaLink="false">freelancer:40851569</guid><pubDate>Sat, 05 Dec 2026 09:32:40 GMT</pubDate><description>30-250 USD | I already have an AI-powered services website online, but the user journey still feels clunky and I don’t yet offer a companion mobile experience. I want to tackle both issues in one project:
 
 • Re-work the existing web interface so visitors can reach our AI tools and place service orders with the fewest possible clicks.  
