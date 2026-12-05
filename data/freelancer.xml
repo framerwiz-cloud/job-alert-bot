@@ -3,6 +3,18 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Ongoing Web Development &amp; Social Ads</title><link>https://www.freelancer.com/projects/web-development/Ongoing-Web-Development-Social-Ads</link><guid isPermaLink="false">freelancer:40852156</guid><pubDate>Sat, 05 Dec 2026 19:41:09 GMT</pubDate><description>30-250 AUD | I manage a steady flow of digital projects and I’m looking for a dependable partner who can move easily between two core needs: building modern, responsive websites/web apps and designing eye-catching social media ads that grow brand awareness.
+
+On the development side you’ll take ideas from wireframe to launch, handling front-end layout, clean semantic code, CMS or custom back-end work where needed, and the inevitable tweaks that follow a live release. Fast load times, mobile-first responsiveness, and clear, maintainable code are non-negotiable.
+
+Between builds I’ll send you briefs for social posts and ad creatives aimed squarely at boosting our brand reach. That means thumb-stopping visuals sized correctly for channels like Facebook, Instagram, LinkedIn, or X, plus layered source files so I can edit copy later.
+
+Key deliverables for each assignment  
+• Fully-tested website or web app pushed to production (or staging)  
+• Optimised graphics for the requested social platforms, with editable originals  
+• Concise documentation or hand-off notes explaining what was done and how to iterate
+
+Consistency, clear communication, and the ability to juggle overlapping timelines matter more to me than a single standout portfolio piece. If you’re comfortable switching hats between coder and designer and you enjoy long-term collaboration, let’s talk about the first project and set up a smooth workflow for everything that follows.</description></item>
 <item><title>Manual Doctor Consultation Pilot Setup</title><link>https://www.freelancer.com/projects/booking-system-development/Manual-Doctor-Consultation-Pilot-Setup</link><guid isPermaLink="false">freelancer:40852137</guid><pubDate>Sat, 05 Dec 2026 19:20:21 GMT</pubDate><description>5-10 GBP/hr | I want to run a very small-scale proof-of-concept for online doctor consultations focused solely on general medical advice in one city. No custom app is needed; the entire flow will rely on a lightweight website or Typeform-style page plus WhatsApp Business for all patient interactions and voice/video calls.
 
 Here’s what I need from you:
@@ -527,18 +539,6 @@ Deliverables:
 If you have a preferred tech stack or proven workflow that fits projects of this scope, let me know so we can agree on the best path forward and schedule the milestones.</description></item>
 <item><title>Build WooCommerce PWA with Zoho AI</title><link>https://www.freelancer.com/projects/woocommerce/Build-WooCommerce-PWA-with-Zoho</link><guid isPermaLink="false">freelancer:40848716</guid><pubDate>Thu, 03 Dec 2026 14:09:34 GMT</pubDate><description>30-250 USD | Rice &amp;  &amp; Cotton E-commerce PWA (WordPress/WooCommerce + Zoho + AI Chatbot)Summary:
 We are building a single-seller online shop for rice and cotton (retail, wholesale, and export), launched first as an installable PWA. Full SRS with 106 numbered requirements is ready — you build, we supply the specs.Key points:Platform: WordPress + WooCommerce as a PWA (add to home screen, offline cart, push notifications). Android/iOS apps later, after PWA acceptance.Two listing types: factory-direct items (no stock count, "Procuring" status, fresh-to-order) and branch-stocked items (live stock per city).Modular pricing: goods (per kg/quintal) + packing + transport — quoted together, separate, or all-in; self-pickup supported.Three payment paths by customer choice: online (UPI, cards, CCAvenue, PayPal, wallets, COD), escrow, and direct bank transfer with reference verification.Shipping: editable admin rate table; ShipRocket now; DHL/other international services later — all partners switchable from admin, never hard-coded.Export module: document tracking per order (commercial invoice, Certificate of Origin, phytosanitary, inspection certs), Incoterm-based quoting, editable destination compliance checklists.AI chatbot (live from day one): Zoho SalesIQ Zobot with ChatGPT-class LLM — voice + text, multilingual (Telugu, Kannada, Hindi priority), on site + WhatsApp/Telegram/Messenger/Instagram; role-scoped answers for staff levels; handles returns/exchanges with escalation.100% Zoho automation: Zoho Flow wiring WooCommerce → Books (GST/IGST invoicing), Inventory (ShipRocket), CRM, Desk, Analytics, Sign, Cliq. Humans only for defined exceptions.8 roles with permissions: Super Admin, Voice Admin, Admin, Sub-admin, Location In Charge, Finance, Field Agent, Customer — plus audit logs.3-phase delivery with live demos and written acceptance checklists before each payment.Required bug-fix list from a prior build review must be demonstrated fixed.Skills: WordPress, WooCommerce, PHP/Plugin Development, PWA, Zoho One (Flow, Books, Inventory, SalesIQ, Desk, Analytics), Payment Gateway Integration (UPI/CCAvenue/PayPal), ShipRocket API, AI Chatbot Integration</description></item>
-<item><title>Mobile and Tablet Website Optimization</title><link>https://www.freelancer.com/projects/web-design/Mobile-Tablet-Website-Optimization</link><guid isPermaLink="false">freelancer:40848414</guid><pubDate>Thu, 03 Dec 2026 10:39:38 GMT</pubDate><description>250-750 GBP | I need a skilled web developer to optimize my website for mobile and tablet devices. The goal is to ensure that all pages of the site work seamlessly on these devices.
-
-Key Requirements:
-- Adjust layout to make text, images, and buttons fit the screen without losing the current design aesthetic
-- Improve usability by making small design enhancements while adjusting the layout
-
-Ideal Skills and Experience:
-- Proven experience in responsive web design
-- Strong understanding of UX/UI principles
-- Ability to make design improvements while maintaining brand identity
-
-Please provide examples of previous work and a timeline for completion.</description></item>
 <item><title>Rideshare Virtual Admin Assistant Needed</title><link>https://www.freelancer.com/projects/virtual-assistant/Rideshare-Virtual-Admin-Assistant-Needed</link><guid isPermaLink="false">freelancer:40848426</guid><pubDate>Thu, 03 Dec 2026 10:31:39 GMT</pubDate><description>2-8 USD/hr | RYDORA RIDESHARE is seeking an affordable, dependable, and experienced virtual administrative assistant to help manage the daily operations of our private transportation and rideshare business.
 
 We are looking for someone who takes initiative, completes assignments independently, and requires minimal supervision.
