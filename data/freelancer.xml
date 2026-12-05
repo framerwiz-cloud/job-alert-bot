@@ -667,24 +667,6 @@ Ideal Skills and Experience:
 - Familiarity with integrating customer reviews and trust badges
 
 Looking for a freelancer who can make my brand look more premium and trustworthy while simplifying the customer journey to boost orders.</description></item>
-<item><title>WordPress AI Chat Assistant Setup</title><link>https://www.freelancer.com/projects/ai-chatbot/WordPress-Chat-Assistant-Setup</link><guid isPermaLink="false">freelancer:40840258</guid><pubDate>Sat, 28 Nov 2026 15:25:26 GMT</pubDate><description>15-25 USD/hr | I want to add an AI-powered assistant to my WordPress site so visitors can ask natural-language questions about our products and services and get accurate answers. The assistant should pull its knowledge from two places: everything already published on the site (pages, posts, custom post types) and a small library of PDFs / FAQ docs that I will upload through the dashboard.  
-
-Instead of a floating widget, the conversation will live on its own “Chat With Us” page that I’ll place in the main menu. When a user loads that page, the chat interface should appear immediately, styled to match my theme and fully responsive on mobile.  
-
-Key pieces I need from you  
-• Recommend or build the integration (e.g., OpenAI API + LangChain, ChatGPT-style plugins, or a lightweight custom solution) so the assistant can index and continuously re-index new site content.  
-• Create an upload area in WP-Admin where I can add, replace, or remove documents; the assistant must automatically include these in its context window.  
-• Configure prompt engineering, caching, and any rate-limit handling so answers stay on-topic, reflect current site info, and load quickly.  
-• Add the chat page to the menu and carry over my brand fonts, colours, and logo.  
-• Provide a brief hand-off guide covering API keys, how to retrain or update the index, and any costs the external AI service might charge.
-
-Acceptance criteria  
-1. User can open the chat page and receive a helpful answer sourced from live site content or an uploaded document.  
-2. When I change a page or re-upload a document, the assistant reflects the update within a reasonable interval (or on-demand trigger).  
-3. All styling matches the existing theme without breaking Core Web Vitals.  
-4. No private keys are hard-coded; everything lives in wp-config or the plugin settings page.
-
-If you have previous experience wiring AI chat into WordPress, please mention the stack you used and share a working demo or screenshots with your bid.</description></item>
 <item><title>Full-Service Amazon Store Management</title><link>https://www.freelancer.com/projects/ecommerce/Full-Service-Amazon-Store-Management</link><guid isPermaLink="false">freelancer:38906699</guid><pubDate>Wed, 18 Dec 2024 21:31:45 GMT</pubDate><description>8-15 USD/hr | We're launching an Amazon store and need a comprehensive, end-to-end management service. We need you to build out the store design per our concepts. And then expert marketing to drive visibility and sales. Mainly clothing, accessories, home &amp; living items. 
 
 Requirements:
