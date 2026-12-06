@@ -316,30 +316,6 @@ Here’s what I need from you:
 Success looks like: at least a few completed WhatsApp voice or video consultations, payment collected without friction, and honest qualitative feedback compiled into a short report.
 
 If you have experience in telehealth ops, basic web forms, and local doctor outreach, let’s talk.</description></item>
-<item><title>Directory Website Rebuild &amp; Upgrade</title><link>https://www.freelancer.com/projects/laravel/Directory-Website-Rebuild-Upgrade</link><guid isPermaLink="false">freelancer:40852110</guid><pubDate>Sat, 05 Dec 2026 18:38:51 GMT</pubDate><description>250-750 USD | My business directory has outgrown its WordPress stack; plug-ins conflict, the theme is dated, and extending new features has become painful. I want the entire site rebuilt in lean, well-commented PHP—Laravel, Slim, or even vanilla MVC is fine—as long as the final codebase is fast, secure, and easy for me to maintain.
-
-Core functions that must carry over and improve
-• Business listings searchable by category
-• Self-service user accounts to add or edit listings
-• An admin panel for reviewing, editing, and approving submissions
-
-User discovery experience
-Visitors should be able to find listings by keyword and category, drill down on a map, and refine results with filters such as service type, rating, or opening hours. Autocomplete, location biasing, and clean URL structures are highly desirable.
-
-Design and performance
-A fresh, mobile-first interface is a priority. Please keep the page weight minimal, follow modern accessibility guidelines, and protect all forms with CSRF tokens and prepared SQL statements.
-
-Data migration
-I will supply a full WordPress database export; the new build must migrate those records cleanly so no listings, user accounts, or images are lost.
-
-Deliverables
-1. Source code (PHP + any framework you choose) stored in a Git repository
-2. SQL schema and migration scripts
-3. Responsive front-end templates and assets
-4. One-click installation or clear setup documentation
-5. A brief handover session to walk me through the system
-
-The faster the core directory is up and running, the sooner I can decommission WordPress, so a phased rollout approach is welcome.</description></item>
 <item><title>Dynamic Interactive Engineering Website Build</title><link>https://www.freelancer.com/projects/web-development/Dynamic-Interactive-Engineering-Website</link><guid isPermaLink="false">freelancer:40852084</guid><pubDate>Sat, 05 Dec 2026 18:11:28 GMT</pubDate><description>250-750 GBP | I need a visually striking website that instantly positions my engineering firm as forward-thinking and innovative. The site has to feel alive: animated engineering diagrams should illustrate core capabilities, while interactive 3D models let visitors explore completed client projects from every angle—zoom, rotate and explode views included. These elements must load quickly, run smoothly on desktop and mobile, and remain intuitive for non-technical users.
 
 Brand consistency is important, yet I want the design to push boundaries with motion, depth, and subtle micro-interactions. Think WebGL, Three.js, Lottie or similar libraries for the 3D and animation layers; pair that with a solid front-end stack (React, Vue or vanilla JS if you prefer) and a lightweight CMS so my team can swap in new projects without touching code.
@@ -723,6 +699,17 @@ Ideal Skills and Experience:
 All photos are already retouched and sized; just guide me on optimal dimensions and I’ll send them over. No online ordering or reservation modules are needed right now, but I’d like the build to be flexible enough to add those later without a full redesign.
 
 Please craft it to load quickly on mobile, follow basic SEO best practices, and hand off with clear instructions so I can update prices or hours myself—WordPress, Webflow, or a lightweight static framework are fine as long as edits stay straightforward. Send a brief outline of your approach and an estimated timeline, and we can get started.</description></item>
+<item><title>Fast Mobile-Friendly Service Website</title><link>https://www.freelancer.com/projects/web-design/Fast-Mobile-Friendly-Service-Website</link><guid isPermaLink="false">freelancer:40849275</guid><pubDate>Thu, 03 Dec 2026 22:19:20 GMT</pubDate><description>250-750 USD | I need a clean, lightweight website that loads quickly on mobile and desktop alike. It will represent a home- or local-service business—think repairs, cleaning, or similar trades—so the design must inspire trust and make it effortless for visitors to get in touch.
+
+Scope  
+• Four core pages: Home, About, Services, and Contact  
+• Responsive layout tested across modern smartphones, tablets, and desktops  
+• Clear calls-to-action that encourage customer enquiries  
+• SEO-ready structure, fast page speed, and secure HTTPS setup
+
+On the Contact page I’d like a straightforward form plus prominently displayed phone and email details so prospects can choose their preferred way to reach out.
+
+You’re free to build in WordPress, Webflow, or a hand-coded stack so long as the final site is easy for me to update. Please include brief notes on any plugins, frameworks, or assets you plan to use when you submit.</description></item>
 <item><title>Rideshare Virtual Admin Assistant Needed</title><link>https://www.freelancer.com/projects/virtual-assistant/Rideshare-Virtual-Admin-Assistant-Needed</link><guid isPermaLink="false">freelancer:40848426</guid><pubDate>Thu, 03 Dec 2026 10:31:39 GMT</pubDate><description>2-8 USD/hr | RYDORA RIDESHARE is seeking an affordable, dependable, and experienced virtual administrative assistant to help manage the daily operations of our private transportation and rideshare business.
 
 We are looking for someone who takes initiative, completes assignments independently, and requires minimal supervision.
