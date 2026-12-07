@@ -3,6 +3,62 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>AI-Powered Travel Booking Platform</title><link>https://www.freelancer.com/projects/react-js/Powered-Travel-Booking-Platform</link><guid isPermaLink="false">freelancer:40855395</guid><pubDate>Mon, 07 Dec 2026 23:27:03 GMT</pubDate><description>10000-20000 USD | Hello everyone!
+
+I'm looking for a skilled and passionate developer or development team to help me create a modern, professional, and AI-powered travel and hotel booking platform.
+
+My goal is to build a beautiful, reliable, and user-friendly website where customers can discover destinations, compare hotels, book accommodations, and receive personalized travel recommendations.
+
+**Main Project Requirements:**
+
+- Modern, elegant, and responsive website design.
+- Hotel and accommodation search with advanced filters.
+- Hotel listings with detailed descriptions, images, and reviews.
+- Online booking and reservation management.
+- Secure payment gateway integration.
+- AI-powered travel planning assistant.
+- Personalized destination and hotel recommendations.
+- Interactive Google Maps integration.
+- Customer accounts and booking history.
+- Multilingual and multi-currency support.
+- Email notifications and WhatsApp integration.
+- Comprehensive administration dashboard.
+- Third-party hotel booking API integration.
+- SEO, security, and performance optimization.
+- Complete testing, deployment, and documentation.
+
+**Preferred Skills and Technologies:**
+
+- React.js
+- Next.js
+- JavaScript
+- TypeScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Node.js
+- Python
+- Django
+- PostgreSQL
+- Artificial Intelligence
+- OpenAI API
+- REST API Integration
+- AWS
+- UI/UX Design
+
+**Budget:** $15000–$30000 USD
+
+**Delivery Deadline:** 15 days
+
+I'm happy to consider existing frameworks, templates, and third-party services to accelerate development without compromising quality.
+
+I'm looking for someone who communicates clearly, takes pride in their work, and genuinely cares about delivering a great product.
+
+Please kindly share your portfolio, relevant experience, recommended technology stack, and proposed implementation plan.
+
+I'm also interested in establishing a long-term working relationship for future projects and platform improvements.
+
+Thank you very much for taking the time to review my project. I'm looking forward to your proposals and hopefully working together!</description></item>
 <item><title>Build Premium AI Car Marketplace</title><link>https://www.freelancer.com/projects/react-js/Build-Premium-Car-Marketplace</link><guid isPermaLink="false">freelancer:40855383</guid><pubDate>Mon, 07 Dec 2026 23:16:14 GMT</pubDate><description>50+ USD/hr | Hello everyone!
 
 I'm looking for a talented, experienced, and creative developer or development team to help me build a modern, premium, and fully functional car marketplace website.
@@ -950,21 +1006,6 @@ Key deliverables:
 Acceptance criteria: each animation and 3D element must render at 60 fps on current-gen browsers; all pages achieve a minimum 90/100 on Google Lighthouse performance and accessibility audits.
 
 If this excites you, tell me which tools you plan to use and examples of similar animated or 3D-rich sites you’ve built—then we can line up milestones and get started.</description></item>
-<item><title>Professional Website Revamp With Automations</title><link>https://www.freelancer.com/projects/graphic-design/Professional-Website-Revamp-With</link><guid isPermaLink="false">freelancer:40851812</guid><pubDate>Sat, 05 Dec 2026 13:30:11 GMT</pubDate><description>30-250 USD | My current site needs a full-scale refresh so it instantly builds trust and clearly showcases our services. I want you to redesign the layout for a polished, high-end look, replace outdated photos, and expand each page with strong visuals, team bios, and our company story.
-
-Key upgrades I’m after:
-• Service pages and customer reviews rewritten and laid out for credibility.  
-• Fresh, optimized images across the site plus a dedicated “Meet the Team” and company-history section.  
-• Modern contact options—an easy web form, live chat, and smart follow-ups that (a) book a call or generate a quote request, (b) confirm receipt with the visitor, and (c) automatically forward every submission to our legal assistant for tracking.  
-
-Please weave an SEO builder into the CMS so I can adjust keywords and meta data myself later, and set up any necessary client automations in tools like Mailchimp, HubSpot, or similar—whichever integrates cleanly with our stack.
-
-Deliverables will be:
-1. Fully redesigned, mobile-responsive site deployed to our hosting.
-2. Automated workflows tested and documented.
-3. SEO toolkit enabled with a quick start guide.
-
-If you have a portfolio of sleek service-based sites and can handle both design and light marketing automation, let’s talk timeline and milestones.</description></item>
 <item><title>Car Wash Booking Marketplace Development</title><link>https://www.freelancer.com/projects/web-development/Car-Wash-Booking-Marketplace-Development</link><guid isPermaLink="false">freelancer:40851715</guid><pubDate>Sat, 05 Dec 2026 11:52:58 GMT</pubDate><description>8-15 AUD/hr | I want to launch a complete marketplace—web first, mobile-friendly—that brings local car-wash operators and drivers together. Shops need their own dashboard to register, post services, set prices and time slots, while customers must be able to search, filter, pick a service, reserve a time and receive status notifications. A flexible payment module is required: start with secure online checkout (Stripe, PayPal or a comparable gateway) and leave room to activate pay-at-shop later. 
 
 The build should include an admin panel for onboarding new wash shops, monitoring bookings, managing disputes and pulling basic sales reports. Please use a modern, maintainable stack—React, Next.js, Flutter, Node, Laravel or similar—that supports future scaling and the addition of native apps.
