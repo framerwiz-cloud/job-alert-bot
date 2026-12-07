@@ -3,6 +3,13 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build AI Real Estate Platform</title><link>https://www.freelancer.com/projects/nextjs/Build-Real-Estate-Platform</link><guid isPermaLink="false">freelancer:40855376</guid><pubDate>Mon, 07 Dec 2026 23:11:55 GMT</pubDate><description>3000-5000 USD | I need a modern, premium, responsive real estate platform for buying, selling, and renting properties. The website should provide a smooth experience for users browsing listings, connecting with agents, and managing their property-related activity.
+
+The platform should include advanced property search and filtering, interactive map integration, user registration and profile management, AI-powered property recommendations, appointment booking, and real-time messaging between buyers and agents. I also need an admin dashboard to manage users, listings, and overall platform activity.
+
+My preferred stack is Next.js and TypeScript for the frontend, with Python, Django, PostgreSQL, and the OpenAI API for backend functionality and AI recommendations. I am open to using reliable existing templates and third-party APIs where appropriate to reduce development costs without compromising quality.
+
+The completed platform must be optimized for SEO, security, performance, and mobile responsiveness, with full testing and deployment included. Please share relevant real estate or marketplace projects from your portfolio, along with your proposed implementation plan and recommended third-party services or integrations. Successful delivery may lead to long-term collaboration.</description></item>
 <item><title>Phoenix Site Plan for Permit</title><link>https://www.freelancer.com/projects/building-regulations/Phoenix-Site-Plan-for-Permit</link><guid isPermaLink="false">freelancer:40855250</guid><pubDate>Mon, 07 Dec 2026 21:08:22 GMT</pubDate><description>250-750 USD | I need a detailed site plan for a permit application in Phoenix. The plan is for a new building or addition.
 
 Requirements:
@@ -917,23 +924,6 @@ Deliverables on hand-off:
 • Source code in Git with setup instructions and brief technical documentation
 
 The project is complete when I can create a shop account, list services, place a booking as a customer, and see the transaction appear in the admin panel without errors.</description></item>
-<item><title>AI Platform UX Revamp &amp; Apps</title><link>https://www.freelancer.com/projects/user-experience-design/Platform-Revamp-Apps</link><guid isPermaLink="false">freelancer:40851569</guid><pubDate>Sat, 05 Dec 2026 09:32:40 GMT</pubDate><description>30-250 USD | I already have an AI-powered services website online, but the user journey still feels clunky and I don’t yet offer a companion mobile experience. I want to tackle both issues in one project:
-
-• Re-work the existing web interface so visitors can reach our AI tools and place service orders with the fewest possible clicks.  
-• Build matching Android and iOS apps (publish-ready for Google Play and the Apple Store) that mirror the same streamlined flow.
-
-Core actions I must enable for every platform
-• استخدام أدوات الذكاء الاصطناعي وطلب الخدمات  
-• تبسيط خطوات استخدام أدوات الذكاء الاصطناعي وطلب الخدمة  
-
-What I expect from you
-– Audit the current journey, map friction points, and propose a cleaner navigation structure.  
-– Design new, intuitive screens (Figma, Sketch, or comparable) for web, Android, and iOS.  
-– Develop and integrate the mobile apps, ensuring feature parity with the refreshed site.  
-– Connect all front ends to my existing backend and payment logic.  
-– Hand over source code, design files, and store-ready builds, plus brief documentation for future maintenance.
-
-If you have solid experience in UX/UI for SaaS or AI tools and can deliver production-grade Flutter, React Native, or native code, let’s talk. I’m ready to move quickly once we agree on milestones and timelines.</description></item>
 <item><title>Consult on MDRAKIBHASAN Project</title><link>https://www.freelancer.com/projects/web-development/Consult-MDRAKIBHASAN-Project</link><guid isPermaLink="false">freelancer:40851206</guid><pubDate>Sat, 05 Dec 2026 04:45:16 GMT</pubDate><description>2-8 AUD/hr | I’m in the early stages of shaping the MDRAKIBHASAN initiative and need a seasoned professional to clarify the best next steps. At this point I’m open-minded: the work could involve building a full website, crafting a distinct logo and visual identity, or mapping out an online-promotion strategy—perhaps a mix of all three.  
 
 What I’m looking for right now is a clear, actionable roadmap. After an initial discussion about my goals, target audience, and budget constraints, I’d like you to outline:  
