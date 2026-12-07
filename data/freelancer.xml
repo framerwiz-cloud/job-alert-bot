@@ -3,6 +3,59 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build AI-Powered CRM SaaS Platform</title><link>https://www.freelancer.com/projects/react-js/Build-Powered-CRM-SaaS-Platform</link><guid isPermaLink="false">freelancer:40855417</guid><pubDate>Mon, 07 Dec 2026 23:49:52 GMT</pubDate><description>250-750 USD | Hi everyone!
+
+I'm looking for an experienced and enthusiastic full-stack developer or development team to help me build a modern, AI-powered CRM and business automation platform.
+
+The goal is to create a powerful yet easy-to-use SaaS solution that helps businesses manage customers, automate repetitive tasks, generate leads, and improve their sales processes.
+
+**Main Project Requirements:**
+
+- Modern, professional, and responsive UI/UX design.
+- Customer relationship management system.
+- Lead generation and management.
+- Interactive sales pipeline dashboard.
+- AI-powered customer support assistant.
+- Automated email and WhatsApp workflows.
+- AI-powered lead scoring and sales recommendations.
+- Business analytics and reporting.
+- User authentication and role-based permissions.
+- Multi-tenant SaaS architecture.
+- Stripe payment and subscription integration.
+- Third-party API integrations.
+- Comprehensive administration dashboard.
+- Database optimization and security.
+- Complete testing, cloud deployment, and technical documentation.
+
+**Preferred Skills and Technologies:**
+
+- React.js
+- Next.js
+- TypeScript
+- JavaScript
+- Node.js
+- NestJS
+- Python
+- FastAPI
+- PostgreSQL
+- Redis
+- Artificial Intelligence
+- OpenAI API
+- LangChain
+- REST API Development
+- Docker
+- AWS
+- UI/UX Design
+
+**Project Budget:** $250–$500 USD
+
+**Delivery Deadline:** 15 days for the initial functional release.
+
+I'm open to your professional suggestions regarding the architecture, technology stack, and implementation approach. Existing frameworks and third-party services are absolutely welcome if they help us deliver a reliable, high-quality product.
+
+Please kindly include your portfolio, relevant SaaS development experience, estimated milestones, and proposed technical approach in your application.
+
+I'm</description></item>
 <item><title>Build AI-Powered Learning Platform</title><link>https://www.freelancer.com/projects/react-js/Build-Powered-Learning-Platform</link><guid isPermaLink="false">freelancer:40855408</guid><pubDate>Mon, 07 Dec 2026 23:36:59 GMT</pubDate><description>50000-100000 USD | Hello everyone!
 
 I'm currently looking for a talented and reliable developer or development team to help me build a modern, innovative online learning platform with AI-powered features.
@@ -1049,18 +1102,6 @@ Here’s what I need from you:
 Success looks like: at least a few completed WhatsApp voice or video consultations, payment collected without friction, and honest qualitative feedback compiled into a short report.
 
 If you have experience in telehealth ops, basic web forms, and local doctor outreach, let’s talk.</description></item>
-<item><title>Dynamic Interactive Engineering Website Build</title><link>https://www.freelancer.com/projects/web-development/Dynamic-Interactive-Engineering-Website</link><guid isPermaLink="false">freelancer:40852084</guid><pubDate>Sat, 05 Dec 2026 18:11:28 GMT</pubDate><description>250-750 GBP | I need a visually striking website that instantly positions my engineering firm as forward-thinking and innovative. The site has to feel alive: animated engineering diagrams should illustrate core capabilities, while interactive 3D models let visitors explore completed client projects from every angle—zoom, rotate and explode views included. These elements must load quickly, run smoothly on desktop and mobile, and remain intuitive for non-technical users.
-
-Brand consistency is important, yet I want the design to push boundaries with motion, depth, and subtle micro-interactions. Think WebGL, Three.js, Lottie or similar libraries for the 3D and animation layers; pair that with a solid front-end stack (React, Vue or vanilla JS if you prefer) and a lightweight CMS so my team can swap in new projects without touching code.
-
-Key deliverables:
-• Fully responsive multi-page site with custom animations and 3D viewers integrated  
-• At least three interactive project models showcasing our past work, optimised for web performance  
-• Clear hand-over: documented source code, asset files, and a short video walkthrough of the CMS workflow  
-
-Acceptance criteria: each animation and 3D element must render at 60 fps on current-gen browsers; all pages achieve a minimum 90/100 on Google Lighthouse performance and accessibility audits.
-
-If this excites you, tell me which tools you plan to use and examples of similar animated or 3D-rich sites you’ve built—then we can line up milestones and get started.</description></item>
 <item><title>Car Wash Booking Marketplace Development</title><link>https://www.freelancer.com/projects/web-development/Car-Wash-Booking-Marketplace-Development</link><guid isPermaLink="false">freelancer:40851715</guid><pubDate>Sat, 05 Dec 2026 11:52:58 GMT</pubDate><description>8-15 AUD/hr | I want to launch a complete marketplace—web first, mobile-friendly—that brings local car-wash operators and drivers together. Shops need their own dashboard to register, post services, set prices and time slots, while customers must be able to search, filter, pick a service, reserve a time and receive status notifications. A flexible payment module is required: start with secure online checkout (Stripe, PayPal or a comparable gateway) and leave room to activate pay-at-shop later. 
 
 The build should include an admin panel for onboarding new wash shops, monitoring bookings, managing disputes and pulling basic sales reports. Please use a modern, maintainable stack—React, Next.js, Flutter, Node, Laravel or similar—that supports future scaling and the addition of native apps.
