@@ -3,6 +3,13 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Audit and Launch Credit2Home</title><link>https://www.freelancer.com/projects/database-management/Audit-Launch-Credit-Home</link><guid isPermaLink="false">freelancer:40855510</guid><pubDate>Tue, 08 Dec 2026 01:24:11 GMT</pubDate><description>3000-5000 USD | I need an experienced, established software development team to independently audit and complete Credit2Home, an existing AI-powered financial education, forensic credit analysis, consumer coaching, and mortgage-readiness SaaS platform.
+
+Considerable development has already been completed across the public website, member dashboards, AI infrastructure, analytical tools, database architecture, and third-party integrations. Your first priority is to audit the current deployment, verify what is functional, document what remains before launch, and then complete the outstanding work required for commercial deployment.
+
+A key focus after the audit will be verifying that the defined AI analysis is working properly. This includes reviewing the AI workflows, data handling, analysis accuracy, reliability, and integration with the existing platform experience.
+
+The final deliverable should include a clear audit of the current application, a practical launch-readiness plan identifying completed and outstanding items, and a completed, tested platform ready for commercial deployment.</description></item>
 <item><title>Build AI-Powered CRM SaaS Platform</title><link>https://www.freelancer.com/projects/react-js/Build-Powered-CRM-SaaS-Platform</link><guid isPermaLink="false">freelancer:40855417</guid><pubDate>Mon, 07 Dec 2026 23:49:52 GMT</pubDate><description>250-750 USD | Hi everyone!
 
 I'm looking for an experienced and enthusiastic full-stack developer or development team to help me build a modern, AI-powered CRM and business automation platform.
@@ -1070,25 +1077,6 @@ Deliverables
 I’ll supply product photos, descriptions, and branding assets once the build begins. Hand off the finished code, deployment instructions, and a brief walkthrough video so I can manage routine updates myself.</description></item>
 <item><title>Wix Site Final Tweaks</title><link>https://www.freelancer.com/projects/google-website-optimizer/Wix-Site-Final-Tweaks</link><guid isPermaLink="false">freelancer:40852169</guid><pubDate>Sat, 05 Dec 2026 19:53:22 GMT</pubDate><description>15-25 CAD/hr | My Wix website is live but still behaving like a construction zone: a few links lead nowhere, the main pages need to be rearranged, and the site on your mobile app isn't organized properly. 
 Need help rearranging pages, creating donate buttons from the tabs already installed, and making it mobile friendly.</description></item>
-<item><title>Book Website Development</title><link>https://www.freelancer.com/projects/graphic-design/Book-Website-Development</link><guid isPermaLink="false">freelancer:40852161</guid><pubDate>Sat, 05 Dec 2026 19:48:38 GMT</pubDate><description>250-750 USD | I'm looking for a skilled web developer to create a website for my upcoming book. The site will primarily serve to inform visitors about the book and myself as the author. 
-
-The site needs to support multiple purchasing options: 
-- Buy a printed copy
-- Buy a digital copy
-- Pre-order before the release
-
-Content requirements:
-- Book summary and sample chapters
-- Author biography and photos
-- Reviews and media mentions
-
-Ideal skills and experience:
-- Proven experience in developing e-commerce websites
-- Strong design skills to create an engaging and professional layout
-- Familiarity with SEO best practices to ensure the site is easily discoverable
-- Ability to integrate secure payment gateways
-
-I'm looking for a developer who can bring my vision to life and create a site that will attract and inform potential readers.</description></item>
 <item><title>Manual Doctor Consultation Pilot Setup</title><link>https://www.freelancer.com/projects/booking-system-development/Manual-Doctor-Consultation-Pilot-Setup</link><guid isPermaLink="false">freelancer:40852137</guid><pubDate>Sat, 05 Dec 2026 19:20:21 GMT</pubDate><description>5-10 GBP/hr | I want to run a very small-scale proof-of-concept for online doctor consultations focused solely on general medical advice in one city. No custom app is needed; the entire flow will rely on a lightweight website or Typeform-style page plus WhatsApp Business for all patient interactions and voice/video calls.
 
 Here’s what I need from you:
