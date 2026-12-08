@@ -3,6 +3,64 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Restaurant Ordering Platform Development</title><link>https://www.freelancer.com/projects/react-js/Restaurant-Ordering-Platform-Development</link><guid isPermaLink="false">freelancer:40855590</guid><pubDate>Tue, 08 Dec 2026 02:33:02 GMT</pubDate><description>1500-3000 USD | Hi there!
+
+I'm looking for a skilled and creative full-stack developer or development team to help me build a modern restaurant management and online food ordering platform.
+
+My goal is to create an attractive, intuitive, and reliable solution that allows customers to order food online while helping restaurant owners manage their daily operations more efficiently.
+
+**Main Project Requirements:**
+
+- Premium and responsive website design.
+- Restaurant listings and digital menu management.
+- Online food ordering and shopping cart.
+- Secure payment gateway integration.
+- Customer accounts and order history.
+- Real-time order status tracking.
+- Restaurant management dashboard.
+- AI-powered food recommendations.
+- Intelligent customer support chatbot.
+- Table reservation system.
+- Inventory and sales management.
+- Promotional offers and discount coupons.
+- Customer reviews and ratings.
+- Email, SMS, and WhatsApp notifications.
+- Business analytics and reporting.
+- Complete testing, deployment, and documentation.
+
+**Preferred Skills and Technologies:**
+
+- React.js
+- Next.js
+- React Native
+- JavaScript
+- TypeScript
+- Tailwind CSS
+- Node.js
+- Express.js
+- Python
+- FastAPI
+- PostgreSQL
+- Redis
+- Artificial Intelligence
+- OpenAI API
+- Stripe API
+- Google Maps API
+- Docker
+- AWS
+- UI/UX Design
+
+**Project Budget:**monthly 2500USD
+
+**Delivery Deadline:** 15 days for the initial functional release.
+
+I'm open to different technical approaches and would greatly appreciate your professional recommendations. Existing templates, frameworks, and third-party APIs are welcome.
+
+Please share some examples of your previous work, relevant experience, preferred technology stack, and proposed development milestones.
+
+I'm looking for someone who is dependable, communicates well, and genuinely enjoys creating high-quality digital products. I'd also be delighted to establish a long-term working relationship for future improvements and additional projects.
+
+Thank you so much for taking the time to read my project description. I look forward to hearing from you and hopefully building something wonderful together!</description></item>
 <item><title>Build a Turnkey Shopify Fashion Store</title><link>https://www.freelancer.com/projects/shopify-site/Build-Turnkey-Shopify-Fashion-Store</link><guid isPermaLink="false">freelancer:40855578</guid><pubDate>Tue, 08 Dec 2026 02:18:25 GMT</pubDate><description>750-1500 AUD | I need a fully functional Shopify e-commerce store launched within 7 to 10 days to support a retail brand with online sales and marketing.
 
 The scope covers a complete turnkey setup, including:
@@ -962,19 +1020,6 @@ F. Final Deployment &amp; Handover
 The objective is to successfully migrate and upgrade the existing **My HSE platform** while retaining its current design and functionality, improving its performance, introducing additional HSE management features, and making the mobile application publicly available on both Google Play Store and Apple App Store.
 
 **Please provide your quotation, estimated timeline, technical approach, and portfolio of similar completed projects.**</description></item>
-<item><title>Urgent WordPress Ownership Security Review</title><link>https://www.freelancer.com/projects/cloudflare/Urgent-WordPress-Ownership-Security</link><guid isPermaLink="false">freelancer:40852374</guid><pubDate>Sun, 06 Dec 2026 01:56:17 GMT</pubDate><description>30-250 AUD | I’m looking for a WordPress security specialist who can start today. Google Search Console reported owners our team does not recognise for our public WordPress website. We have also identified a Google verification HTML file on the site. The site is hosted on AWS and uses Cloudflare.
-
-I need help establishing how ownership was verified, whether anyone still has unauthorised access, and what we should do to secure the site.
-
-For the first milestone, please preserve the relevant evidence, review the verification details and available logs, and give me a short written report. I’d like to know what you could confirm, what remains uncertain, and which actions you recommend in priority order. If you find evidence of ongoing access, please contact me immediately so I can approve containment.
-
-The scope is our public website and its relevant hosting records. Our separate customer application and customer data are outside scope. We will agree on the access you need and provide an individual login where required. Please obtain approval before changing the live site or removing accounts or files.
-
-In your bid, please include:
-• Your earliest start time and when I can expect your first update. I’m in Queensland, Australia (AEST).
-• Your fixed price in AUD for the initial investigation.
-• One example of a similar WordPress or Search Console incident you handled.
-• The first evidence you would review and the minimum access you would need to begin.</description></item>
 <item><title>Wix Site Final Tweaks</title><link>https://www.freelancer.com/projects/google-website-optimizer/Wix-Site-Final-Tweaks</link><guid isPermaLink="false">freelancer:40852169</guid><pubDate>Sat, 05 Dec 2026 19:53:22 GMT</pubDate><description>15-25 CAD/hr | My Wix website is live but still behaving like a construction zone: a few links lead nowhere, the main pages need to be rearranged, and the site on your mobile app isn't organized properly. 
 Need help rearranging pages, creating donate buttons from the tabs already installed, and making it mobile friendly.</description></item>
 <item><title>Manual Doctor Consultation Pilot Setup</title><link>https://www.freelancer.com/projects/booking-system-development/Manual-Doctor-Consultation-Pilot-Setup</link><guid isPermaLink="false">freelancer:40852137</guid><pubDate>Sat, 05 Dec 2026 19:20:21 GMT</pubDate><description>5-10 GBP/hr | I want to run a very small-scale proof-of-concept for online doctor consultations focused solely on general medical advice in one city. No custom app is needed; the entire flow will rely on a lightweight website or Typeform-style page plus WhatsApp Business for all patient interactions and voice/video calls.
