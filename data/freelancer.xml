@@ -3,6 +3,23 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Car Admin Data Issues</title><link>https://www.freelancer.com/projects/smtp/Fix-Car-Admin-Data-Issues</link><guid isPermaLink="false">freelancer:40856750</guid><pubDate>Tue, 08 Dec 2026 16:41:21 GMT</pubDate><description>30-250 USD | Title: WordPress Developer Needed – Minor Website Changes
+
+I’m looking for an experienced WordPress developer to make a few small changes to my existing website.
+
+The work required is:
+
+1. Replace all references to “Auto Tax Pro” with “Roadtax Services UK”.
+2. Add a Direct Debit warning underneath the sort code and account number fields on the checkout form.
+3. Ensure Direct Debit details are saved correctly and linked to customer orders.
+4. Update order notification emails to include the required Direct Debit information.
+5. Investigate and fix an issue with Outlook order notification emails (SMTP configuration).
+
+WordPress login credentials are working correctly. I will provide the additional SMTP/email access needed.
+
+This is a small job, not a website redesign. I simply need these changes made and the checkout and email process tested to ensure everything works correctly.
+
+Please provide a fixed-price quote and estimated completion time.</description></item>
 <item><title>Templatization Demo for Sales Sheets</title><link>https://www.freelancer.com/projects/sales-management/Templatization-Demo-for-Sales-Sheets</link><guid isPermaLink="false">freelancer:40856713</guid><pubDate>Tue, 08 Dec 2026 16:21:46 GMT</pubDate><description>250-750 USD | I'm looking for an experienced Canva consultant to provide a demo on creating reusable Canva templates, specifically for sales sheets. The idea is, one editable Canva template, for multiple parties to edit as they wish.. 
 
 The Canva demo should focus on:
@@ -822,19 +839,6 @@ F. Final Deployment &amp; Handover
 The objective is to successfully migrate and upgrade the existing **My HSE platform** while retaining its current design and functionality, improving its performance, introducing additional HSE management features, and making the mobile application publicly available on both Google Play Store and Apple App Store.
 
 **Please provide your quotation, estimated timeline, technical approach, and portfolio of similar completed projects.**</description></item>
-<item><title>Urgent WordPress Ownership Security Review</title><link>https://www.freelancer.com/projects/cloudflare/Urgent-WordPress-Ownership-Security</link><guid isPermaLink="false">freelancer:40852374</guid><pubDate>Sun, 06 Dec 2026 01:56:17 GMT</pubDate><description>30-250 AUD | I’m looking for a WordPress security specialist who can start today. Google Search Console reported owners our team does not recognise for our public WordPress website. We have also identified a Google verification HTML file on the site. The site is hosted on AWS and uses Cloudflare.
-
-I need help establishing how ownership was verified, whether anyone still has unauthorised access, and what we should do to secure the site.
-
-For the first milestone, please preserve the relevant evidence, review the verification details and available logs, and give me a short written report. I’d like to know what you could confirm, what remains uncertain, and which actions you recommend in priority order. If you find evidence of ongoing access, please contact me immediately so I can approve containment.
-
-The scope is our public website and its relevant hosting records. Our separate customer application and customer data are outside scope. We will agree on the access you need and provide an individual login where required. Please obtain approval before changing the live site or removing accounts or files.
-
-In your bid, please include:
-• Your earliest start time and when I can expect your first update. I’m in Queensland, Australia (AEST).
-• Your fixed price in AUD for the initial investigation.
-• One example of a similar WordPress or Search Console incident you handled.
-• The first evidence you would review and the minimum access you would need to begin.</description></item>
 <item><title>Wix Site Final Tweaks</title><link>https://www.freelancer.com/projects/google-website-optimizer/Wix-Site-Final-Tweaks</link><guid isPermaLink="false">freelancer:40852169</guid><pubDate>Sat, 05 Dec 2026 19:53:22 GMT</pubDate><description>15-25 CAD/hr | My Wix website is live but still behaving like a construction zone: a few links lead nowhere, the main pages need to be rearranged, and the site on your mobile app isn't organized properly. 
 Need help rearranging pages, creating donate buttons from the tabs already installed, and making it mobile friendly.</description></item>
 <item><title>Manual Doctor Consultation Pilot Setup</title><link>https://www.freelancer.com/projects/booking-system-development/Manual-Doctor-Consultation-Pilot-Setup</link><guid isPermaLink="false">freelancer:40852137</guid><pubDate>Sat, 05 Dec 2026 19:20:21 GMT</pubDate><description>5-10 GBP/hr | I want to run a very small-scale proof-of-concept for online doctor consultations focused solely on general medical advice in one city. No custom app is needed; the entire flow will rely on a lightweight website or Typeform-style page plus WhatsApp Business for all patient interactions and voice/video calls.
