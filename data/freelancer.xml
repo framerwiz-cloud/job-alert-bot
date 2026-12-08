@@ -3,11 +3,12 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Build Two Websites With Zoho Integration</title><link>https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho</link><guid isPermaLink="false">freelancer:40856545</guid><pubDate>Tue, 08 Dec 2026 14:13:01 GMT</pubDate><description>3000-5000 GBP | UK-based organisation seeks a freelance developer to move two live WordPress websites to Rust or equivalent, self-hosted on infrastructure we control.
+<item><title>Build Two Websites With Zoho Integration - Freelance Developer – WordPress to Rust (or Equivalent) Migration and Webhook Integration</title><link>https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho</link><guid isPermaLink="false">freelancer:40856545</guid><pubDate>Tue, 08 Dec 2026 14:34:45 GMT</pubDate><description>3000-5000 GBP | UK-based organisation seeks a freelance developer to move two live WordPress websites to Rust or equivalent, self-hosted on infrastructure we control.
+
 The work
 • Build our two finished HTML designs on the new platform
 • Migrate all WordPress content, keeping URLs and SEO
-• Rebuild our webhook system so every integration works as it does today, including live listings and Zoho forms
+• Rebuild our webhook system so every integration works as it does today, including the Zoho integration that supplies page data, attachments and some forms
 • Set up self-hosting with backups and monitoring, plus a simple way for staff to edit content
 • Test on staging, launch with no downtime, and hand over documentation
 All code lives in our GitHub repository.
