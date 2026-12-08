@@ -3,11 +3,25 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Build Two Websites With Zoho Integration</title><link>https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho</link><guid isPermaLink="false">freelancer:40856545</guid><pubDate>Tue, 08 Dec 2026 14:03:03 GMT</pubDate><description>3000-5000 GBP | I need two website projects completed by 14th December.
+<item><title>Build Two Websites With Zoho Integration</title><link>https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho</link><guid isPermaLink="false">freelancer:40856545</guid><pubDate>Tue, 08 Dec 2026 14:13:01 GMT</pubDate><description>3000-5000 GBP | UK-based organisation seeks a freelance developer to move two live WordPress websites to Rust or equivalent, self-hosted on infrastructure we control.
+The work
+• Build our two finished HTML designs on the new platform
+• Migrate all WordPress content, keeping URLs and SEO
+• Rebuild our webhook system so every integration works as it does today, including live listings and Zoho forms
+• Set up self-hosting with backups and monitoring, plus a simple way for staff to edit content
+• Test on staging, launch with no downtime, and hand over documentation
+All code lives in our GitHub repository.
 
-For the first website, I need my existing site updated and implemented according to a newly created Claude design. It must include a form connected through a Zoho webhook so each submission will create or update a lead in Zoho CRM.
+You'll need
+• Production experience in Rust or equivalent
+• Webhook and API development
+• Experience migrating sites off WordPress
+• Linux, Docker and self-hosting
+• Git and GitHub
+Nice to have: Zoho, a self-hosted headless CMS, WCAG 2.2 AA, CI/CD.
 
-For the second website, I need a new website built from a design I will provide. Please ensure both sites are responsive, accurately reflect their respective designs, and are fully functional on delivery.</description></item>
+To apply
+Both websites must be live by 14 Dec 2026. Apply as soon as possible with examples of your work, your proposed stack, your day rate or fixed price, and confirmation that you can deliver by that date.</description></item>
 <item><title>Build Luxury Haircare E-Commerce Store</title><link>https://www.freelancer.com/projects/web-design/Build-Luxury-Haircare-Commerce-Store</link><guid isPermaLink="false">freelancer:40856248</guid><pubDate>Tue, 08 Dec 2026 10:15:26 GMT</pubDate><description>30-250 AUD | Hi, I’m looking for a reliable web designer/developer to build and launch a clean, modern, mobile-friendly e-commerce store on my existing Hosting.com account for MK Professional (professional haircare and styling tools, including BONTX Majestic Hair Botox, MK Botox Vials, Biotin Hair Therapy, Platinum Blonde, and titanium hot tools).
 What I already have:
 • Active Hosting.com account
