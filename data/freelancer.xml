@@ -3,6 +3,21 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Professional Website Redesign with SEO</title><link>https://www.freelancer.com/projects/web-design/Professional-Website-Redesign-with-SEO</link><guid isPermaLink="false">freelancer:40856917</guid><pubDate>Tue, 08 Dec 2026 18:49:45 GMT</pubDate><description>750-1500 USD | I need my Canva-based professional website redone to increase client enquiries. I want to keep the current text and images, but I need a fresh design and SEO to improve search visibility.
+
+Key Requirements:
+- Redesign the website for better client engagement
+- Maintain existing text and images
+- Implement SEO strategies to boost search rankings
+- Ensure site is user-friendly and professional
+
+Ideal Skills and Experience:
+- Proven web design expertise
+- SEO knowledge and experience
+- Familiarity with Canva and its limitations
+- Strong portfolio showcasing similar projects
+
+Looking forward to your bids!</description></item>
 <item><title>Optimize Business Website Engagement</title><link>https://www.freelancer.com/projects/web-design/Optimize-Business-Website-Engagement</link><guid isPermaLink="false">freelancer:40856857</guid><pubDate>Tue, 08 Dec 2026 18:00:26 GMT</pubDate><description>250-750 USD | I need my existing business website updated to improve engagement, visitor flow, functionality, and search visibility. The main goal is to encourage visitors to contact me or request a quote.
 
 Please improve the homepage wording and calls to action, refresh service pages with stronger search engine text, and update photos, layout, and mobile usability. The finished website should feel clear, professional, easy to navigate, and optimized to turn more visitors into enquiries.
@@ -494,233 +509,6 @@ Ideal Skills &amp; Experience:
 - Experience using AI tools
 
 This will be an ongoing engagement, averaging 10 hours per month.</description></item>
-<item><title>Build Secure Self-Hosted AI Platform</title><link>https://www.freelancer.com/projects/website-design/Build-Secure-Self-Hosted-Platform</link><guid isPermaLink="false">freelancer:40853673</guid><pubDate>Mon, 07 Dec 2026 00:18:11 GMT</pubDate><description>250-750 CAD | Development of a Private AI Platform Using Self-Hosted Open-Source LLM
-
-Project Overview
-
-We are looking for an experienced AI/LLM developer to design and develop a centralized, private AI platform using self-hosted open-source or open-weight Large Language Models (LLMs).
-
-The objective is to develop an independent, secure and reusable AI platform that can be integrated with multiple existing and future business applications through APIs.
-
-The platform must support private data processing, public web research, document analysis, content generation and knowledge-based AI responses without disclosing confidential business or customer information to external AI providers.
-
-1. Scope of Work
-
-A. Self-Hosted LLM
-
-* Evaluate suitable open-source or open-weight models, such as Qwen, DeepSeek, Llama and Mistral.
-* Recommend an appropriate model based on accuracy, performance, licensing and hardware requirements.
-* Install and configure the selected model.
-* Configure an appropriate inference engine, such as Ollama or vLLM.
-* Optimize model performance and resource utilization.
-* Support future model upgrades and replacements.
-
-B. Centralized AI API Service
-
-* Develop an independent, reusable AI backend service.
-* Provide secure REST APIs for integration with multiple applications.
-* Support application-specific authentication and authorization.
-* Support multiple simultaneous requests.
-* Support streaming AI responses.
-* Implement request handling, error management and timeout controls.
-* Maintain application-level data isolation.
-
-C. Public Web Research
-
-* Integrate public internet search capabilities.
-* Retrieve and analyse content from specific public URLs.
-* Support research restricted to authorized websites and domains.
-* Extract relevant information from HTML pages and public PDF documents.
-* Generate research-based responses with source citations and URLs.
-* Support general web research without exposing confidential information.
-
-Preference will be given to suitable open-source search and web extraction technologies.
-
-D. Document Processing
-
-Support processing and analysis of:
-
-* PDF documents.
-* Microsoft Word documents.
-* Excel spreadsheets.
-* Plain text documents.
-* Scanned documents using OCR, where required.
-
-The platform should support document summarization, information extraction, document comparison and question answering.
-
-E. AI Content Generation
-
-Support AI-assisted generation of:
-
-* Articles and knowledge content.
-* Reports and summaries.
-* Professional correspondence.
-* Training material.
-* Frequently asked questions.
-* Checklists and procedures.
-* Structured content using predefined templates.
-
-The platform should support follow-up instructions, content revisions and structured output.
-
-F. Prompt and Template Management
-
-* Centralized prompt management.
-* Reusable prompt templates.
-* Application-specific system instructions.
-* Dynamic prompt parameters.
-* Structured response formats, including JSON.
-* Prompt version management.
-
-G. Knowledge-Based AI — RAG
-
-Design and implement Retrieval-Augmented Generation capabilities to allow AI to:
-
-* Retrieve information from authorized internal knowledge sources.
-* Generate context-aware responses.
-* Reference source documents.
-* Respect application and user-level access permissions.
-* Reduce unsupported or inaccurate responses.
-
-Recommend an appropriate vector search solution where required.
-
-H. Security and Data Privacy
-
-Data privacy is a critical requirement of this project.
-
-The solution must ensure:
-
-* Confidential information is processed within private infrastructure.
-* Private documents and prompts are not transmitted to external AI providers.
-* Model telemetry and unauthorized outbound communication are disabled.
-* Public internet research is performed through a controlled research service.
-* Confidential information is prevented from entering external search queries.
-* Application-specific data isolation is enforced.
-* API authentication and authorization are implemented.
-* Sensitive information is protected in logs and stored records.
-* External content cannot trigger unauthorized actions or information disclosure.
-* Security and privacy controls are documented and tested.
-
-The fundamental principle is:
-
-Public information may be retrieved from the internet, but confidential information must not leave the private infrastructure.
-
-I. Administration and Monitoring
-
-Provide appropriate administrative capabilities for:
-
-* Model configuration.
-* Application API access management.
-* Prompt and template management.
-* Authorized research sources.
-* AI request monitoring.
-* Resource utilization.
-* Usage statistics.
-* Error logs.
-* System health monitoring.
-
-2. Preferred Technology
-
-* Python and/or Node.js
-* REST APIs
-* Ollama / vLLM
-* Open-source or open-weight LLMs
-* RAG and vector search
-* SearXNG or equivalent search technology
-* Crawl4AI, Firecrawl or equivalent web extraction technology
-* Docker
-* Linux
-* GPU-based inference
-
-Alternative technologies may be proposed with appropriate justification.
-
-3. Development Phases
-
-Phase 1 — Proof of Concept
-
-* Model evaluation and selection.
-* Local model installation.
-* Basic AI API.
-* Document summarization.
-* Public URL reading.
-* Basic content generation.
-* Performance and hardware assessment.
-* Verification of private data processing.
-
-Phase 2 — Core AI Platform
-
-* Production-ready API architecture.
-* Application authentication.
-* Prompt and template management.
-* Document processing.
-* Security and data isolation.
-
-Phase 3 — Research and Knowledge Integration
-
-* Public web search.
-* Authorized source research.
-* Source citations.
-* RAG implementation.
-* Internal knowledge retrieval.
-
-Phase 4 — Administration and Production Deployment
-
-* Administration interface.
-* Usage monitoring.
-* Performance optimization.
-* Security testing.
-* Production deployment.
-* Technical documentation and handover.
-
-4. Expected Deliverables
-
-* Complete source code.
-* Working self-hosted AI platform.
-* Secure and documented REST APIs.
-* Deployment and configuration scripts.
-* Architecture documentation.
-* Hardware and infrastructure recommendations.
-* Security and privacy documentation.
-* API integration examples.
-* Testing and performance reports.
-* Installation and maintenance documentation.
-* Complete technical handover.
-
-All custom-developed source code and project deliverables must be transferred to us. Third-party models and components must have suitable licences for the intended commercial use.
-
-5. Required Freelancer Experience
-
-The freelancer should have demonstrated experience in:
-
-* Self-hosted LLM deployment.
-* Open-source AI models.
-* AI application development.
-* RAG architecture.
-* Prompt engineering.
-* Web search and content extraction.
-* Document processing.
-* API development.
-* GPU infrastructure and model optimization.
-* Data security and privacy.
-* Linux and Docker deployment.
-
-6. Proposal Requirements
-
-Please include the following in your proposal:
-
-1. Relevant previous AI/LLM projects.
-2. Recommended LLM and technology stack.
-3. Proposed system architecture.
-4. Minimum and recommended hardware requirements.
-5. Approach to public web research.
-6. Approach to protecting confidential information.
-7. Estimated development hours for each phase.
-8. Fixed-price quotation for the proof of concept.
-9. Estimated cost for the complete platform.
-10. Expected ongoing infrastructure and maintenance costs.
-
-We prefer a phased development approach, starting with a proof of concept before proceeding with the complete platform.
-
-We are looking for a developer with practical experience in deploying private AI solutions, rather than someone who has only integrated commercial AI APIs.</description></item>
 <item><title>WordPress Site Management Needed</title><link>https://www.freelancer.com/projects/wordpress-design/WordPress-Site-Management-Needed</link><guid isPermaLink="false">freelancer:40853589</guid><pubDate>Sun, 06 Dec 2026 22:37:02 GMT</pubDate><description>25-50 USD/hr | I'm looking for an experienced WordPress developer to manage and fix issues on my existing site. 
 
 Key Tasks:
