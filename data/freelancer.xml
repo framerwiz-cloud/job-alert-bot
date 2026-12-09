@@ -3,6 +3,38 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Modern Italian Restaurant Website Redesign</title><link>https://www.freelancer.com/projects/frontend-development/Modern-Italian-Restaurant-Website</link><guid isPermaLink="false">freelancer:40858962</guid><pubDate>Wed, 09 Dec 2026 23:40:18 GMT</pubDate><description>30-250 EUR | Hello,
+ 
+We are looking for a skilled frontend web developer/designer to create a modern, responsive website redesign (clean HTML5, CSS3, and vanilla JavaScript) for a family-run Italian restaurant in Germany.
+ 
+1. DESIGN &amp; STYLE
+- Warm, modern, and elegant Italian look (clean layout, plenty of whitespace, NO clipart or outdated patterns).
+- Color palette: Dark red / burgundy (#6E141C), warm cream background (#FAF7F2), and dark charcoal text for high readability.
+- Mobile-first design that looks great on smartphones, tablets, and desktops.
+ 
+2. KEY LAYOUT &amp; SECTIONS
+- Header: Visible navigation links on desktop (NO hidden hamburger menu on desktop; hamburger menu on mobile only) + prominent "Book a Table" button.
+- Hero Section ("Above the Fold" – visible immediately without scrolling):
+  * Compact key-facts bar showing opening hours, address, and a click-to-call phone link.
+  * An easy-to-edit announcement banner for holidays or seasonal specials.
+  * Two large, prominent Call-to-Action buttons side by side: "Tisch reservieren" (Book a Table) and "Gutschein kaufen" (Buy a Voucher).
+- Existing Widget Integration (NO backend coding needed):
+  * We already use Gastronovi for table reservations and vouchers. You only need to cleanly integrate our two existing embed/iframe codes (e.g., opening in a clean modal pop-up or dedicated section when clicking the buttons).
+- Food Menu Section: Clean, interactive menu with clickable category tabs (Antipasti, Pizza, Pasta, Salads, etc.) that is easy for us to update in the code.
+- Highlights &amp; Gallery: Short visual showcase for our beer garden, our mobile event "Pizza Ship", and an "About Us" block.
+- Contact &amp; Legal Pages: Address/location section plus clean subpages/modals for German Legal Notice (Impressum) and Privacy Policy (Datenschutz).
+ 
+3. ASSETS &amp; TECHNICAL REQUIREMENTS
+- All German texts, menu items/prices, logo, fotos, and the two widget embed codes will be provided by us (no German language skills required, just accurate copy-paste).
+- GDPR compliance: Fonts must be self-hosted locally in the project folder (no external Google Fonts CDN links or external trackers).
+- Deliverables: Hosted live preview link during development + final clean, well-commented source code as a ZIP file.
+ 
+4. TIMELINE, REVISIONS &amp; BUDGET
+- Timeline: 7 to 10 days (we need a structured process, not a 24-hour rush job).
+- Revisions: Must include 2 rounds of revisions / change requests after the first live preview.
+- Fixed Budget: €80 - €85 total.
+ 
+To show that you actually read this description (and are not an automated bot), please start your proposal with the word "BORDEAUX" and include 2 links to live websites you have designed.</description></item>
 <item><title>Medical Consultation Platform Development</title><link>https://www.freelancer.com/projects/web-development/Medical-Consultation-Platform</link><guid isPermaLink="false">freelancer:40858931</guid><pubDate>Wed, 09 Dec 2026 23:17:12 GMT</pubDate><description>25-50 USD/hr | I need a complete medical consultant website built by frontend, backend, and blockchain developers. The main focus is enabling patients to book consultations with doctors through a clear, user-friendly experience.
 
 The platform should also include a medical articles and advice section where approved doctors and medical experts can publish content. Visitors must be able to read and search articles, as well as leave comments.
@@ -827,19 +859,6 @@ Considerable development has already been completed across the public website, m
 A key focus after the audit will be verifying that the defined AI analysis is working properly. This includes reviewing the AI workflows, data handling, analysis accuracy, reliability, and integration with the existing platform experience.
 
 The final deliverable should include a clear audit of the current application, a practical launch-readiness plan identifying completed and outstanding items, and a completed, tested platform ready for commercial deployment.</description></item>
-<item><title>Phoenix Site Plan for Permit</title><link>https://www.freelancer.com/projects/building-regulations/Phoenix-Site-Plan-for-Permit</link><guid isPermaLink="false">freelancer:40855250</guid><pubDate>Mon, 07 Dec 2026 21:08:22 GMT</pubDate><description>250-750 USD | I need a detailed site plan for a permit application in Phoenix. The plan is for a new building or addition.
-
-Requirements:
-- Accurate representation of property layout
-- Compliance with local zoning and building regulations
-- Detailed dimensions and scale
-- Inclusion of all required elements for permit approval
-
-Ideal Skills and Experience:
-- Experience with Phoenix permitting process
-- Proficiency in creating professional site plans
-- Knowledge of local zoning laws and regulations
-- Attention to detail and accuracy</description></item>
 <item><title>Child Support Calculator Assistance</title><link>https://www.freelancer.com/projects/financial-analysis/Child-Support-Calculator-Assistance</link><guid isPermaLink="false">freelancer:40855096</guid><pubDate>Mon, 07 Dec 2026 18:52:18 GMT</pubDate><description>15-25 USD/hr | I need help completing my state's official child support calculator for my divorce case. 
 
 I already have the following information ready to enter:
