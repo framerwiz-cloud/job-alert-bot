@@ -3,9 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Build a Public AI-Powered App</title><link>https://www.freelancer.com/projects/ai-app-development/Build-Public-Powered-App</link><guid isPermaLink="false">freelancer:40855416</guid><pubDate>Wed, 09 Dec 2026 13:16:29 GMT</pubDate><description>250-750 USD | I need an AI-powered website or app designed for customers or the general public. The product should provide a smooth, intuitive user experience while integrating AI functionality reliably and securely.
-
-Please handle the full development process, including the web application, AI integration, and a responsive interface suitable for public-facing use. I am open to discussing the most suitable architecture, AI tools, and deployment approach based on the product requirements.</description></item>
 <item><title>Add Housekeeping and Import Features</title><link>https://www.freelancer.com/projects/html/Add-Housekeeping-Import-Features</link><guid isPermaLink="false">freelancer:40858237</guid><pubDate>Wed, 09 Dec 2026 13:09:08 GMT</pubDate><description>250-750 USD | I run a SaaS for mountain resorts (Next.js, NestJS, PostgreSQL with row-level security, GitHub Actions deploy to my Ubuntu VPS, no Docker). The MVP is live. I need two features added to the existing code.
 
 1) Housekeeping
