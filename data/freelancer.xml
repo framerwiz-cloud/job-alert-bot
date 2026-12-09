@@ -3,6 +3,43 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)</title><link>https://www.freelancer.com/projects/ai-agent-swarms/Developer-Wanted-Build-Secure-Broking</link><guid isPermaLink="false">freelancer:40857718</guid><pubDate>Wed, 09 Dec 2026 07:17:30 GMT</pubDate><description>8-15 AUD/hr | Developer Wanted to Build a Secure AI Broking Assistant (Australian-Hosted)
+
+About the project We are looking to develop a private AI agent built for insurance brokers. It will start as an in-house tool for one brokerage and later be packaged and sold as a standalone product to other brokers, so it needs to be built as a scalable, multi-tenant platform from day one.
+
+What the agent does Agent acts as an assistant to the broker. It processes requests for and on behalf of the broker, such as:
+reading and sorting incoming emails and requests filing correspondence and documents against the right client, policy, claim or renewal record preparing draft emails, quotes and renewal communications for the broker to review tracking follow-ups and job status through a task queue The broker stays in control. The agent prepares and drafts, and anything sent to clients, insurers or staff needs the broker's approval unless a pre-set rule allows it.
+
+Key requirements
+Private LLM deployment: a self-hosted or private-tenancy model, with no customer data used to train public models.
+Australian data sovereignty: all data, model hosting, backups and logs stay on Australian servers only, for example AWS Sydney or Melbourne, Azure Australia East, or an Australian sovereign cloud.
+
+Post-quantum encryption: quantum-resistant encryption at rest and in transit, using NIST post-quantum standards (such as ML-KEM and ML-DSA) alongside AES-256.
+
+Blockchain audit trail: every agent action (read, file, draft, send, update) is recorded on a tamper-proof, permissioned blockchain or ledger, so it can be traced and audited for compliance.
+Integrations: email (Microsoft 365/Outlook), a CRM or work management platform (such as Monday.com), document storage, and insurer portals Permissions and approvals: role-based access, approval steps before anything goes out, and per-user rules.
+
+Compliance-ready: designed for the Australian Privacy Act and for financial services record-keeping obligations.
+
+Commercial-ready: multi-tenant design, admin console, user onboarding and usage tracking, so it can be marketed as a standalone package.
+
+What we're looking for
+Proven experience building LLM-based agents, for example with tool or function calling, retrieval-augmented generation (RAG) and agent frameworks.
+
+Strong cloud security background, ideally with post-quantum cryptography or high-compliance industries such as finance, insurance or health.
+Experience with blockchain or immutable ledger audit systems.
+
+Ability to deliver a working MVP for internal use first, with a roadmap to a commercial SaaS product.
+
+To apply, please include
+
+Examples of AI agent or LLM projects you've built.
+
+Your proposed tech stack and hosting approach.
+A rough timeline and cost estimate for an MVP.
+How you'd approach the encryption and audit trail requirements.
+
+Confidentiality and IP assignment agreements will be required before project details are shared.</description></item>
 <item><title>QR Café Ordering Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Caf-Ordering-Website-Redesign</link><guid isPermaLink="false">freelancer:40857492</guid><pubDate>Wed, 09 Dec 2026 04:38:07 GMT</pubDate><description>8-15 AUD/hr | I need my café ordering website redesigned from the ground up while keeping the existing Square connection.
 
 Customers should be able to scan a different QR code for each table, view the menu, place their order, and pay online through a smooth mobile-friendly experience. The new design should feel modern, easy to navigate, and suitable for quick in-café ordering.
