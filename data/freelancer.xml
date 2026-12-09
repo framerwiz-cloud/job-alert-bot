@@ -3,6 +3,15 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Website 404 Errors Fast</title><link>https://www.freelancer.com/projects/website-development/Fix-Website-Errors-Fast</link><guid isPermaLink="false">freelancer:40858535</guid><pubDate>Wed, 09 Dec 2026 16:49:53 GMT</pubDate><description>30-250 CAD | I need the code and broken links on my website fixed as soon as possible. Google Ads is reporting that the website page will not load properly, and the affected page displays a “404 Page Not Found” error.
+
+Google Ads Conversion Bug: Your "Contact" conversion tracking code is currently placed in the site's main header, which means Google thinks every person who visits your homepage has already filled out your contact form. That throws off Google's ad algorithm. There is also an old, discontinued Google Analytics script still running in the background slowing things down.
+
+Broken Page Structure &amp; Duplicate Scripts: The website's header file accidentally closes the page code before your main content (the image slider and page body) even loads, and it's loading two different versions of the same JavaScript library (one from 2015) plus a broken stylesheet link that triggers a "404 Not Found" error on every single page load.
+
+Redirect Delays: A lot of your internal links and slider images are pointing to non-www or http versions of your URL, forcing the server to redirect visitors multiple times before the page finishes loading.
+
+Please repair the relevant links or code, and ensure the landing page loads correctly so my Google Ads campaigns can direct visitors to it without errors. The work will be accepted once the affected page is accessible and no longer returns a 404 error.</description></item>
 <item><title>Awesome/Creative Graphical Web Design, Social Platform Branding</title><link>https://www.freelancer.com/projects/adobe-xd/Awesome-Creative-Graphical-Web-Design</link><guid isPermaLink="false">freelancer:40858497</guid><pubDate>Wed, 09 Dec 2026 16:25:00 GMT</pubDate><description>18-36 GBP/hr | I’m spearheading a new social-media-meets-service hub that will seamlessly unite Business, Education &amp; Community, Health, Lifestyle &amp; Technology, and Travel, Shopping &amp; Local Services, while also offering users a secure digital vault. The primary goal is to help people connect with one another and with their communities, so every design decision must reinforce that purpose. Visually, I need a modern, professional look that still feels welcoming the moment someone lands on the site.  
 
 This first phase is 100 % graphical. Once the creative direction is locked, we may commission the front-end build, so layered source files and clear component naming are essential.  
@@ -487,37 +496,6 @@ Ideal Skills and Experience:
 
 Looking for a freelancer who can deliver a more intuitive and accessible online shopping experience.</description></item>
 <item><title>Improve My BigCommere Online Store</title><link>https://www.freelancer.com/projects/data-entry/Improve-BigCommere-Online-Store</link><guid isPermaLink="false">freelancer:40857016</guid><pubDate>Tue, 08 Dec 2026 20:27:31 GMT</pubDate><description>8-15 USD/hr | I need someone to modifiy and to upload data from spreadsheets to a Bigcommerce store.</description></item>
-<item><title>Ongoing Elementor developer: build 8 pages for a client site from supplied designs</title><link>https://www.freelancer.com/projects/elementor/Ongoing-Elementor-developer-build-pages</link><guid isPermaLink="false">freelancer:40857013</guid><pubDate>Tue, 08 Dec 2026 20:25:14 GMT</pubDate><description>20-250 GBP | We're a small digital agency looking for a reliable WordPress/Elementor developer to work with on an ongoing basis. This first project is a site for one of our clients, a London man-and-van, removals and home services business.
-
-Every page's design, wording, prices, photos and logos are supplied: this is building to our design, not designing from scratch. Full brief attached.
-
-One job, paid in milestones:
-
-Milestone 1 (live within 48 hours of award):
-- Build the client's same-day landing page in Elementor to match our preview exactly
-- Terms and Privacy pages from supplied text
-- Google Analytics 4 with click events on WhatsApp and Call buttons
-- UK cookie consent banner with Google Consent Mode v2 (free plugin)
-- A few Rank Math settings
-
-Milestone 2:
-- Homepage (hero with owner photo and intro, service cards, reviews, Meet the owner section), Man and Van, Removals (5-field quote form), Home Services, Blocked Drains, About, Areas and Contact pages, built in Elementor to match our designs
-- FAQs and Google reviews on each service page
-- Site-wide header, menu, footer and mobile contact bar
-
-Rules: normal Elementor widgets (no pasted HTML), free plugins only, images in the media library, mobile-first, fast.
-
-Each milestone is paid when it's complete and checked.
-
-Future work: we have more coming, including a booking system with Stripe for this client, local area pages, and other client projects. The developer who delivers this one well, on time and to the design gets first refusal.
-
-In your bid, include:
-1. One fixed price for both milestones, split per milestone
-2. Confirmation Milestone 1 can be live within 48 hours
-3. Your timescale for Milestone 2
-4. Links to 2–3 Elementor sites you've built
-
-You'll get your own WordPress login, removed when the job ends.</description></item>
 <item><title>Referral partner wanted: Shopify retention app, 25% for 6 months</title><link>https://www.freelancer.com/projects/affiliate-marketing/Referral-partner-wanted-Shopify</link><guid isPermaLink="false">freelancer:40856952</guid><pubDate>Tue, 08 Dec 2026 19:33:38 GMT</pubDate><description>30-250 USD | Referral partner wanted: Shopify retention app, 25% for 6 months
 
 Deepread (https://apps.shopify.com/deepread) is a Shopify retention and recommendation app. It costs $199/mo with a 30-day free trial.
