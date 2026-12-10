@@ -3,6 +3,42 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>migration from kajabi to wordpress</title><link>https://www.freelancer.com/projects/web-development/migration-from-kajabi-wordpress</link><guid isPermaLink="false">freelancer:40860058</guid><pubDate>Thu, 10 Dec 2026 15:04:24 GMT</pubDate><description>250-750 GBP | WordPress build: recreate an existing Kajabi site (fixed price, £500)
+
+I'm moving my site from Kajabi to WordPress. I love the design, so this is a rebuild, not a redesign. I'll move most of the content and add the redirects myself.
+
+Setup
+
+WordPress on a staging site, hidden from search engines (I'll buy the hosting)
+Kadence theme with a child theme, using the standard block editor. No Elementor or other page builders.
+Plugins for SEO, redirects, forms and cookie consent. 10 or fewer in total, and no paid ones without my agreement.
+Same URLs as now: /page-name and /blog/post-name
+
+Design, matching the live site on desktop and mobile
+
+Colours, buttons and spacing, with Poppins throughout
+Header and footer
+Homepage, fully built
+Reusable layouts for service, standard and legal pages
+Blog index and blog post layout, with date and author bio
+404 page
+One interactive page, using HTML I'll supply
+
+Forms, tracking and SEO
+
+One enquiry form on every page, recording which page it came from and emailing me
+Existing Google Analytics 4 property connected, with cookie consent working
+Sitemap, robots.txt, canonical tags and social sharing images
+Organisation, author, article and FAQ schema
+
+Launch
+
+Fix speed, mobile and accessibility problems
+Full backup, then the domain switch at GoDaddy without touching email records
+SSL check, and search engine visibility turned on
+Short screen recordings showing how to add a page, a post and a redirect
+
+Not included: copywriting, moving the other 12 pages and 48 posts, adding redirects, courses or checkout.</description></item>
 <item><title>Fix WoodMart Shop Page Features - 10/12/2026 09:45 EST</title><link>https://www.freelancer.com/projects/graphic-design/Fix-WoodMart-Shop-Page-Features-40860044</link><guid isPermaLink="false">freelancer:40860044</guid><pubDate>Thu, 10 Dec 2026 14:45:47 GMT</pubDate><description>8-15 AUD/hr | I need help resolving an issue in my WoodMart theme on the shop or product pages. Buttons, filters, or product options are not working correctly, and I need the functionality restored without disrupting the existing store design.
 
 Please diagnose the cause, apply the necessary fix, and verify that the affected features work properly across the relevant shop and product pages.</description></item>
@@ -880,18 +916,6 @@ Ideal Skills and Experience:
 - Strong portfolio in similar projects
 
 Please provide examples of previous work. Looking forward to your bids!</description></item>
-<item><title>Pest Control Website Design</title><link>https://www.freelancer.com/projects/web-design/Pest-Control-Website-Design</link><guid isPermaLink="false">freelancer:40856706</guid><pubDate>Tue, 08 Dec 2026 16:09:54 GMT</pubDate><description>30-250 AUD | I'm looking for a skilled web developer to create a comprehensive pest control website. The site should facilitate visitors to request a free quote, book our pest control services, or directly call our business.
-
-Key Features:
-- Display our home pest control services
-- Allow customers to request custom quotes
-
-Ideal Skills and Experience:
-- Proficiency in web development and design
-- Experience in creating service-based websites
-- Knowledge of user experience (UX) principles to ensure easy navigation and accessibility
-
-Please include examples of your previous work in your bids.</description></item>
 <item><title>WordPress Image and Link Cleanup</title><link>https://www.freelancer.com/projects/web-design/WordPress-Image-Link-Cleanup</link><guid isPermaLink="false">freelancer:40856653</guid><pubDate>Tue, 08 Dec 2026 15:23:57 GMT</pubDate><description>15-25 USD/hr | I need 130 images used across our WordPress blog posts resized to dimensions I will share with the selected freelancer. The images must remain sharp, visually clean, and optimized for fast web loading.
 
 I also need the links on banners, images, and one text link reviewed and corrected using a list or spreadsheet I will provide. Please ensure each link points to the correct destination and flag anything broken or unclear rather than making assumptions.
