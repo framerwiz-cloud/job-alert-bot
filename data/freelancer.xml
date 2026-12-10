@@ -3,6 +3,15 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Odoo 18 Payment and Workflow Support</title><link>https://www.freelancer.com/projects/odoo/Odoo-Payment-Workflow-Support</link><guid isPermaLink="false">freelancer:40858775</guid><pubDate>Thu, 10 Dec 2026 19:07:24 GMT</pubDate><description>15-25 CAD/hr | Update: Priority will be given to the Company/ person who would be willing to work with us, (teach us in English) during Pacific Standard Time. Vancouver Canada. 
+
+I need ongoing support for our Odoo +18e Odoo.sh, beginning with connecting the payment button in our Odoo customer portal to our Helcim payment processor.
+
+After that, I need the invoice template updated so that when an invoice has no Reference Number, the word “(Ref)” is removed from both the subject line and the invoice body.
+
+I also need help moving and setting up recurring jobs for our existing contracts in Odoo, along with a calendar view for subcontractors who are followers so they can see their schedules at a glance.
+
+The work should be implemented cleanly within Odoo and tested to ensure the Helcum payment connection, conditional invoice template logic, recurring contract jobs, and subcontractor calendar access work as intended.</description></item>
 <item><title>Launch Health Performance Website Fast</title><link>https://www.freelancer.com/projects/web-development/Launch-Health-Performance-Website-Fast</link><guid isPermaLink="false">freelancer:40860309</guid><pubDate>Thu, 10 Dec 2026 18:06:32 GMT</pubDate><description>30-250 USD | We are looking for a reliable web developer to launch Seeing the Elephant (STE), a health, rehabilitation and human performance website.
 
 The website design, branding, written content, graphics and functional React/TypeScript assessment application are already prepared. This project is primarily about implementation and integration, not development from scratch.
