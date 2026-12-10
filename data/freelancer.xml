@@ -3,6 +3,78 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>AI Job Search Automation Platform</title><link>https://www.freelancer.com/projects/ai-automation/Job-Search-Automation-Platform</link><guid isPermaLink="false">freelancer:40859644</guid><pubDate>Thu, 10 Dec 2026 09:11:12 GMT</pubDate><description>30-250 AUD | AI-Powered Job Search &amp; Application Automation System
+
+I am looking for an experienced AI automation developer to build a simple, reliable and user-friendly automated job search and application system.
+
+Project Objective
+
+I want a system that automatically searches job vacancies on SEEK and Indeed based on my employment preferences, identifies suitable opportunities and assists with submitting job applications using my CV, resume and tailored cover letters.
+
+Required Features
+
+1. Automated Job Searching
+
+* Automatically scan SEEK and Indeed for new job advertisements.
+* Search using specified job titles, keywords and industries.
+* Filter by location, salary, employment type and experience level.
+* Support remote, hybrid and office-based positions.
+* Run searches automatically at scheduled intervals.
+
+2. AI-Powered Job Matching
+
+* Analyse job descriptions against my CV and experience.
+* Rank vacancies according to suitability.
+* Identify jobs that closely match my qualifications and skills.
+* Avoid duplicate job listings and previously submitted applications.
+
+3. Application Automation
+
+* Automatically prepare tailored applications using my CV.
+* Generate customised cover letters for relevant positions.
+* Populate application forms where permitted.
+* Upload my CV, resume and supporting documents.
+* Ideally, allow automatic submission for approved applications, with a manual approval option.
+
+4. Dashboard and Notifications
+* Display matching jobs and application status.
+* Record employer details, job descriptions and application dates.
+* Send email notifications about suitable vacancies.
+* Maintain a history of applications and responses.
+
+Technical Requirements
+
+* AI integration using OpenAI or Claude.
+* Automation using n8n, Python or an appropriate technology.
+* Secure storage of CVs and personal information.
+* Simple web-based dashboard.
+* Ability to update search preferences without developer assistance.
+
+Important Considerations
+
+The solution must comply with SEEK and Indeed’s applicable terms, access restrictions and application rules. Where automated access or submission is not permitted, the system should use approved integrations or provide assisted application workflows.
+
+Deliverables
+
+* Fully working automation.
+* Source code and documentation.
+* Setup and deployment.
+* Testing and demonstration.
+* Ongoing maintenance options.
+
+When Applying
+
+Please explain:
+
+1. Your experience with n8n, AI agents and browser automation.
+2. How you propose accessing SEEK and Indeed.
+3. Whether you can implement automated CV uploads and applications.
+4. Your recommended technology stack.
+5. Estimated development time and total project cost.
+
+I am looking for someone who can deliver a practical, reliable solution rather than just a basic demonstration. I have a strict budget of $75aud for this. 
+
+I look forward to reviewing your proposals.</description></item>
 <item><title>Publish Events Across Online Platforms</title><link>https://www.freelancer.com/projects/social-media-management/Publish-Events-Across-Online-Platforms</link><guid isPermaLink="false">freelancer:40859606</guid><pubDate>Thu, 10 Dec 2026 08:34:42 GMT</pubDate><description>30-250 USD | I need events posted on my social media pages and relevant event listing websites. Please create and publish clear, accurate event listings using the information I provide, ensuring dates, times, locations, links, and event details are presented consistently across each platform.
 
 The completed work should include live event posts and listings on the agreed social media pages and event listing websites, with links or screenshots provided for verification.</description></item>
@@ -803,7 +875,6 @@ I am also planning to launch several stores, so there is potential for ongoing w
 Visitors should be able to view the machinery available and submit a hire quote request for specific equipment and dates. The design should be clear, easy to navigate, and work smoothly on desktop and mobile devices.
 
 The finished website should include informative service and machinery pages, clear contact details, and a straightforward quote request form that captures the machinery required, hire dates, and customer contact information.</description></item>
-<item><title>Shopify E-commerce Store Setup for Ladies Fashion Boutique</title><link>https://www.freelancer.com/projects/ecommerce/Shopify-commerce-Store-Setup-for</link><guid isPermaLink="false">freelancer:40855516</guid><pubDate>Tue, 08 Dec 2026 01:29:40 GMT</pubDate><description>500-1000 AUD | We are a ladies fashion boutique with a physical store in Melbourne, Australia, and we need a fully functional e-commerce website built on Shopify. The scope includes theme setup, product listings, and payment integration, with the store launched within 7 to 10 days. We would prefer a freelancer based in Melbourne so we can meet in person if required. The ideal freelancer has hands-on experience building Shopify stores, including theme customisation, product catalogue setup, and payment gateway integration, and a portfolio of fashion or retail stores.</description></item>
 <item><title>Child Support Calculator Assistance</title><link>https://www.freelancer.com/projects/financial-analysis/Child-Support-Calculator-Assistance</link><guid isPermaLink="false">freelancer:40855096</guid><pubDate>Mon, 07 Dec 2026 18:52:18 GMT</pubDate><description>15-25 USD/hr | I need help completing my state's official child support calculator for my divorce case. 
 
 I already have the following information ready to enter:
