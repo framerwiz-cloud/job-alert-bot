@@ -3,6 +3,35 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Small custom web app (MVP): user login, one core feature + admin dashboard</title><link>https://www.freelancer.com/projects/php/Small-custom-web-app-MVP</link><guid isPermaLink="false">freelancer:40862206</guid><pubDate>Fri, 11 Dec 2026 21:26:07 GMT</pubDate><description>250-750 CAD | I'm looking for a developer to build a small, focused first version (MVP) of a custom web app. The scope is deliberately kept tight to fit the budget; more features will follow later as separate paid milestones for the right person.
+
+SCOPE (version 1)
+1. User accounts: sign up, log in, log out, and password reset by email.
+2. One core feature: logged-in users can create, view, edit and delete their own records through a simple form (e.g. requests/bookings/entries; I will confirm the exact fields with the hired developer, roughly 5 to 10 fields).
+3. Admin dashboard: an admin login that lists all users and all records, with search/filter and the ability to edit or delete them.
+4. Clean, simple, mobile-responsive design (a light template or framework is fine).
+5. Deployment to my hosting/domain (or a recommended low-cost host), with setup notes.
+
+Any stack is fine (e.g. Laravel/PHP, Node, or a well-justified low-code option) as long as I own the code and can host it myself.
+
+DONE MEANS (acceptance criteria)
+- The app is live on my domain over HTTPS.
+- A new user can sign up, log in, reset their password via email and log out.
+- A user can create, edit and delete their own records and cannot see other users' records.
+- The admin can see, search, edit and delete all users and records.
+- All pages work on current Chrome, Safari and Firefox, and on a phone screen.
+- Full source code is delivered (Git repository or zip), plus a short README covering setup, deployment and how to create an admin user.
+- 14 days of bug fixes after delivery.
+
+TIMELINE
+About 4 weeks from award. Please split payment into milestones (e.g. accounts + core feature, then admin + deployment).
+
+IN YOUR BID, PLEASE INCLUDE
+- 1 or 2 links to similar web apps you have built (with logins/dashboards).
+- The stack you would use and why.
+- Your fixed price and a milestone breakdown for the scope above.
+
+Sent from Freelancer Connector for Claude</description></item>
 <item><title>Web Design (UX/UI) for a German Software Company: Distinctive, Modern, with Scroll Animations</title><link>https://www.freelancer.com/projects/web-design/Web-Design-for-German-Software</link><guid isPermaLink="false">freelancer:40862144</guid><pubDate>Fri, 11 Dec 2026 20:20:58 GMT</pubDate><description>1500-3000 EUR | We are a software development company based in Germany with around 25 people. We build custom software, AI solutions, process optimization and automation/robotics projects. Many of our clients are mid-sized industrial and manufacturing companies, but we also work for clients in other sectors.
 
 We are looking for a web designer to create a new website design and a light brand refresh. This project is design only (UX/UI in Figma). Our own team will develop the website. If you would also like to handle the implementation, you are welcome to offer it as a separate option.
@@ -856,17 +885,6 @@ The website is a private product acquisition and approval system, not an ecommer
 The system automatically needs to notify manufacturers when their approved products are approaching their 12-month renewal date. 
 
 Please include the essential setup, navigation, and contact functionality needed for a polished live website. I will share the branding, content, page requirements, and any preferred platform or design references once we begin.</description></item>
-<item><title>Digital Work Planner Creation</title><link>https://www.freelancer.com/projects/adobe-acrobat/Digital-Work-Planner-Creation</link><guid isPermaLink="false">freelancer:40856972</guid><pubDate>Wed, 09 Dec 2026 01:30:48 GMT</pubDate><description>250-750 AUD | I need a printable digital planner in PDF format. The planner should primarily help users organize work projects, deadlines, and client details. 
-
-Essential features to include:  
-- Project overview pages detailing goals, tasks, and deadlines  
-- Client pages with contact information, notes, and meeting records  
-- Weekly and monthly calendar pages  
-
-Ideal skills and experience:  
-- Proficiency in PDF design tools  
-- Experience in creating organized, user-friendly planner layouts  
-- Attention to detail and strong design skills</description></item>
 <item><title>A dating website that will take over 2027.</title><link>https://www.freelancer.com/projects/web-development/dating-website-that-will-take</link><guid isPermaLink="false">freelancer:40857208</guid><pubDate>Tue, 08 Dec 2026 23:57:34 GMT</pubDate><description>15-25 USD/hr | HIRING: WEBSITE DESIGNER &amp; DEVELOPER
 
 Custom Luxury Dating Platform — The Gifted Date
