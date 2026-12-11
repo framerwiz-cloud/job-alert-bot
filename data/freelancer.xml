@@ -3,6 +3,51 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build UAE Peppol E-Invoicing Platform</title><link>https://www.freelancer.com/projects/dot-net/Build-UAE-Peppol-Invoicing-Platform</link><guid isPermaLink="false">freelancer:40861649</guid><pubDate>Fri, 11 Dec 2026 13:15:53 GMT</pubDate><description>5000-10000 USD | Title:
+UAE E-Invoicing Platform (Peppol / PINT AE) – Seeking Experienced E-Invoicing Partner or Development Team (India/UAE)
+
+Overview:
+We are a Dubai-based company building a UAE e-invoicing platform for the national e-invoicing mandate (mandatory go-live from 1 January 2027 for large businesses and 1 July 2027 for all others).
+
+The platform will issue, validate, exchange and report e-invoices under the UAE Peppol-based model. We are looking for an individual, agency or company with proven e-invoicing experience in India (GST IRP / e-invoice) and/or the UAE, to work with us as a development partner or long-term technology partner.
+
+Scope of Work:
+1. Invoice data model and mapping to the UAE PINT AE (UBL 2.1 XML) schema, as set out in the MoF mandatory fields document
+2. Validation engine for mandatory fields, VAT logic, credit notes and self-billing scenarios
+3. Peppol Access Point integration (sending, receiving, status tracking, error handling)
+4. Tax data reporting to the FTA
+5. Customer onboarding flow (TRN, Peppol participant ID registration)
+6. Admin dashboard: invoice log, rejections, re-submission and reporting
+7. Connectors for common accounting systems (Tally, Zoho Books, QuickBooks, Excel/CSV upload)
+8. UAE data hosting, information security and audit logging
+9. Documentation and handover
+
+Required Experience:
+- At least 2 years of live, production e-invoicing work (India GST e-invoice, Peppol, ZATCA or similar CTC systems)
+- Hands-on UBL / XML schema mapping and validation
+- Integration with e-invoicing networks, GSPs or Peppol Access Points
+- Familiarity with the UAE PINT AE specification is a strong advantage
+- Peppol Access Point operation or OpenPeppol membership is a strong advantage
+- Experience with cloud deployment (AWS / Azure, preferably UAE region)
+
+Engagement Options (open to discussion):
+- Fixed-price project build
+- Dedicated team on monthly retainer
+- Strategic partnership / revenue share for a long-term UAE product
+
+What to Include in Your Proposal:
+1. E-invoicing projects you have delivered (country, client type, volume handled)
+2. Whether you are a GSP, ASP, Peppol Access Point or software vendor, and since when
+3. Your understanding of the UAE 5-corner model and PINT AE
+4. Proposed tech stack and team size
+5. Estimated timeline and cost for an MVP (Phase 1: items 1–5 above)
+6. Which engagement option you prefer
+
+Budget: [to be discussed / USD ____]
+Timeline: MVP within [__] weeks, live before Q2 2027
+Location: Remote (India / UAE preferred); UAE time-zone overlap required
+
+Skills: E-Invoicing, Peppol, UBL XML, GST E-Invoice, ZATCA, API Integration, Node.js / Python / .NET, AWS, Tax Technology</description></item>
 <item><title>Boost Whole-Site PageSpeed Scores</title><link>https://www.freelancer.com/projects/google-pagespeed-insights/Boost-Whole-Site-PageSpeed-Scores</link><guid isPermaLink="false">freelancer:40861447</guid><pubDate>Fri, 11 Dec 2026 10:19:44 GMT</pubDate><description>15-25 USD/hr | I need to improve Google PageSpeed Insights scores across my whole website, with equal attention to both mobile and desktop performance.
 
 Please review the site, identify the key performance bottlenecks, and implement practical optimizations that improve loading speed and Core Web Vitals where applicable. The work should be completed without breaking the site’s design, functionality, or user experience.
@@ -773,9 +818,6 @@ The store should present the brand professionally and make it easy to browse, se
 - Sports and fitness clothing
 
 I need a responsive, user-friendly shopping experience with clear product categories, product pages, sizing and variant options, shopping cart, and secure checkout. The finished site should work smoothly on desktop and mobile while reflecting a strong, high-performance outdoor brand identity.</description></item>
-<item><title>Warm Casual Restaurant Menu Design</title><link>https://www.freelancer.com/projects/menu-design/Warm-Casual-Restaurant-Menu-Design</link><guid isPermaLink="false">freelancer:40856830</guid><pubDate>Tue, 08 Dec 2026 17:41:24 GMT</pubDate><description>250-750 GBP | I need a multi-page dine-in restaurant menu designed with a warm and casual style. The layout should be easy for guests to read and navigate, with clear sections for menu items, descriptions, and pricing.
-
-Please provide the final design in print-ready format, along with editable source files for future updates.</description></item>
 <item><title>WordPress Image and Link Cleanup</title><link>https://www.freelancer.com/projects/web-design/WordPress-Image-Link-Cleanup</link><guid isPermaLink="false">freelancer:40856653</guid><pubDate>Tue, 08 Dec 2026 15:23:57 GMT</pubDate><description>15-25 USD/hr | I need 130 images used across our WordPress blog posts resized to dimensions I will share with the selected freelancer. The images must remain sharp, visually clean, and optimized for fast web loading.
 
 I also need the links on banners, images, and one text link reviewed and corrected using a list or spreadsheet I will provide. Please ensure each link points to the correct destination and flag anything broken or unclear rather than making assumptions.
