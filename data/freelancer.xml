@@ -3,8 +3,7 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Fix WordPress Site Functionality Issues</title><link>https://www.freelancer.com/projects/website-development/Fix-WordPress-Site-Functionality-Issues</link><guid isPermaLink="false">freelancer:40861653</guid><pubDate>Fri, 11 Dec 2026 13:24:11 GMT</pubDate><description>25-50 USD/hr | I have lots of issues on my Wordpress site that I need help fixing.</description></item>
-<item><title>Build UAE Peppol E-Invoicing Platform</title><link>https://www.freelancer.com/projects/dot-net/Build-UAE-Peppol-Invoicing-Platform</link><guid isPermaLink="false">freelancer:40861649</guid><pubDate>Fri, 11 Dec 2026 13:23:06 GMT</pubDate><description>5000-10000 USD | Title:
+<item><title>Build UAE Peppol E-Invoicing Platform</title><link>https://www.freelancer.com/projects/dot-net/Build-UAE-Peppol-Invoicing-Platform</link><guid isPermaLink="false">freelancer:40861649</guid><pubDate>Fri, 11 Dec 2026 13:26:38 GMT</pubDate><description>5000-10000 USD | Title:
 UAE E-Invoicing Platform (Peppol / PINT AE) – Seeking Experienced E-Invoicing Partner or Development Team (India/UAE)
 
 Overview:
@@ -32,10 +31,12 @@ Required Experience:
 - Peppol Access Point operation or OpenPeppol membership is a strong advantage
 - Experience with cloud deployment (AWS / Azure, preferably UAE region)
 
+Additional Requirements:
+Preference for partners with an existing, live e-invoicing product (India GST / Peppol / ZATCA) that can be white-labelled and adapted for UAE PINT AE, rather than a build from scratch. Shortlisted bidders must give a live demo of their production system and at least one client reference. Bidders must state whether they are a GSP, Peppol Access Point or software vendor, with registration or certificate details. Payment will be milestone-based, with source code and documentation delivered at each milestone, and full IP and source code transfer on completion. Bidders should quote separately for (a) Phase 1 MVP at a fixed price and (b) a monthly maintenance retainer after go-live. Production hosting must be in a UAE data centre. Budget is flexible for the right proven partner.
+
 Engagement Options (open to discussion):
 - Fixed-price project build
 - Dedicated team on monthly retainer
-- Strategic partnership / revenue share for a long-term UAE product
 
 What to Include in Your Proposal:
 1. E-invoicing projects you have delivered (country, client type, volume handled)
@@ -45,11 +46,12 @@ What to Include in Your Proposal:
 5. Estimated timeline and cost for an MVP (Phase 1: items 1–5 above)
 6. Which engagement option you prefer
 
-Budget: [to be discussed / USD ____]
+Budget: $5,000 - $10,000 USD (flexible for the right proven partner)
 Timeline: MVP within [__] weeks, live before Q2 2027
 Location: Remote (India / UAE preferred); UAE time-zone overlap required
 
 Skills: E-Invoicing, Peppol, UBL XML, GST E-Invoice, ZATCA, API Integration, Node.js / Python / .NET, AWS, Tax Technology</description></item>
+<item><title>Fix WordPress Site Functionality Issues</title><link>https://www.freelancer.com/projects/website-development/Fix-WordPress-Site-Functionality-Issues</link><guid isPermaLink="false">freelancer:40861653</guid><pubDate>Fri, 11 Dec 2026 13:24:11 GMT</pubDate><description>25-50 USD/hr | I have lots of issues on my Wordpress site that I need help fixing.</description></item>
 <item><title>Boost Whole-Site PageSpeed Scores</title><link>https://www.freelancer.com/projects/google-pagespeed-insights/Boost-Whole-Site-PageSpeed-Scores</link><guid isPermaLink="false">freelancer:40861447</guid><pubDate>Fri, 11 Dec 2026 10:19:44 GMT</pubDate><description>15-25 USD/hr | I need to improve Google PageSpeed Insights scores across my whole website, with equal attention to both mobile and desktop performance.
 
 Please review the site, identify the key performance bottlenecks, and implement practical optimizations that improve loading speed and Core Web Vitals where applicable. The work should be completed without breaking the site’s design, functionality, or user experience.
