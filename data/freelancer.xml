@@ -20,9 +20,6 @@ Ideal Skills &amp; Experience:
 - Familiarity with user-friendly UI/UX design
 
 Please provide examples of previous work related to this project.</description></item>
-<item><title>Beginner Website Copywriting Task</title><link>https://www.freelancer.com/projects/website-design/Beginner-Website-Copywriting-Task</link><guid isPermaLink="false">freelancer:40863109</guid><pubDate>Sat, 12 Dec 2026 13:47:48 GMT</pubDate><description>250-750 USD | I need English content written for product or service pages on my website. The copy should be clear, engaging, and focused on encouraging visitors to buy products or make an enquiry.
-
-Please create well-structured website content that explains the value of each product or service and includes persuasive calls to action where appropriate.</description></item>
 <item><title>Build AI-Powered SaaS Platform</title><link>https://www.freelancer.com/projects/web-development/Build-Powered-SaaS-Platform</link><guid isPermaLink="false">freelancer:40863024</guid><pubDate>Sat, 12 Dec 2026 12:12:24 GMT</pubDate><description>250-750 AUD | I need a web-based SaaS platform built first, designed for both customers and businesses. The platform should support job matching between customers and contractors, including contractor profiles, a searchable user directory, and information verification.
 
 The core experience should make it easy to match jobs with suitable contractors based on relevant profiles and preferences, while giving businesses practical tools to manage their presence and customer interactions. AI integration should support smarter matching and help streamline the overall workflow.
@@ -732,6 +729,78 @@ Important Project Conditions
 - The website must be fully functional after Thrive Architect has been removed.
 
 The main objective is to completely eliminate Thrive Architect from the existing website without changing its appearance or functionality.</description></item>
+<item><title>AI Job Search Automation Platform</title><link>https://www.freelancer.com/projects/ai-automation/Job-Search-Automation-Platform</link><guid isPermaLink="false">freelancer:40859644</guid><pubDate>Thu, 10 Dec 2026 09:11:12 GMT</pubDate><description>30-250 AUD | AI-Powered Job Search &amp; Application Automation System
+
+I am looking for an experienced AI automation developer to build a simple, reliable and user-friendly automated job search and application system.
+
+Project Objective
+
+I want a system that automatically searches job vacancies on SEEK and Indeed based on my employment preferences, identifies suitable opportunities and assists with submitting job applications using my CV, resume and tailored cover letters.
+
+Required Features
+
+1. Automated Job Searching
+
+* Automatically scan SEEK and Indeed for new job advertisements.
+* Search using specified job titles, keywords and industries.
+* Filter by location, salary, employment type and experience level.
+* Support remote, hybrid and office-based positions.
+* Run searches automatically at scheduled intervals.
+
+2. AI-Powered Job Matching
+
+* Analyse job descriptions against my CV and experience.
+* Rank vacancies according to suitability.
+* Identify jobs that closely match my qualifications and skills.
+* Avoid duplicate job listings and previously submitted applications.
+
+3. Application Automation
+
+* Automatically prepare tailored applications using my CV.
+* Generate customised cover letters for relevant positions.
+* Populate application forms where permitted.
+* Upload my CV, resume and supporting documents.
+* Ideally, allow automatic submission for approved applications, with a manual approval option.
+
+4. Dashboard and Notifications
+* Display matching jobs and application status.
+* Record employer details, job descriptions and application dates.
+* Send email notifications about suitable vacancies.
+* Maintain a history of applications and responses.
+
+Technical Requirements
+
+* AI integration using OpenAI or Claude.
+* Automation using n8n, Python or an appropriate technology.
+* Secure storage of CVs and personal information.
+* Simple web-based dashboard.
+* Ability to update search preferences without developer assistance.
+
+Important Considerations
+
+The solution must comply with SEEK and Indeed’s applicable terms, access restrictions and application rules. Where automated access or submission is not permitted, the system should use approved integrations or provide assisted application workflows.
+
+Deliverables
+
+* Fully working automation.
+* Source code and documentation.
+* Setup and deployment.
+* Testing and demonstration.
+* Ongoing maintenance options.
+
+When Applying
+
+Please explain:
+
+1. Your experience with n8n, AI agents and browser automation.
+2. How you propose accessing SEEK and Indeed.
+3. Whether you can implement automated CV uploads and applications.
+4. Your recommended technology stack.
+5. Estimated development time and total project cost.
+
+I am looking for someone who can deliver a practical, reliable solution rather than just a basic demonstration. I have a strict budget of $75aud for this. 
+
+I look forward to reviewing your proposals.</description></item>
 <item><title>Medical Consultation Platform Development</title><link>https://www.freelancer.com/projects/web-development/Medical-Consultation-Platform</link><guid isPermaLink="false">freelancer:40858931</guid><pubDate>Wed, 09 Dec 2026 23:17:12 GMT</pubDate><description>25-50 USD/hr | I need a complete medical consultant website built by frontend, backend, and blockchain developers. The main focus is enabling patients to book consultations with doctors through a clear, user-friendly experience.
 
 The platform should also include a medical articles and advice section where approved doctors and medical experts can publish content. Visitors must be able to read and search articles, as well as leave comments.
