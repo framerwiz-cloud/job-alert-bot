@@ -6,22 +6,6 @@
 <item><title>WordPress Ethereum NFT Marketplace</title><link>https://www.freelancer.com/projects/ethereum/WordPress-Ethereum-NFT-Marketplace</link><guid isPermaLink="false">freelancer:40862487</guid><pubDate>Sat, 12 Dec 2026 04:45:12 GMT</pubDate><description>1500-3000 USD | I need a WordPress-based NFT marketplace where artists can create, mint, and sell their NFTs using the Ethereum blockchain.
 
 The site should provide a clear artist workflow for uploading NFT assets, creating listings, and managing their items, along with a buyer-friendly marketplace for browsing and purchasing available NFTs. Please build a polished, functional solution with the necessary WordPress integration, Ethereum wallet connectivity, and NFT marketplace features.</description></item>
-<item><title>Fix Sliced Invoice Payment Fees</title><link>https://www.freelancer.com/projects/payment-gateway-integration/Fix-Sliced-Invoice-Payment-Fees</link><guid isPermaLink="false">freelancer:40862450</guid><pubDate>Sat, 12 Dec 2026 03:58:53 GMT</pubDate><description>30-250 CAD | Hello,
-
-I would like to request assistance with a development task: ensuring that all payment gateway fees and Payment ID (Stripe, PayPal, Woo Payments) are transferred to the Sliced Invoices invoice when an invoice is generated from a WooCommerce order via the Woo Sliced plugin.
-
-Currently, the fee information retained by the payment gateways and the payment type and transaction ID is not being transferred to the invoice.
-
-For example, from the WooCommerce order:
-##IMAGE1.JPG
- 
-And here is the invoice created by the Woo Sliced plugin:
-##IMAGE2.JPG
-
-This makes the invoice inaccurate, as it does not account for the retained fees and therefore generates the invoice with an incorrect total.
-
-
-Best regards,</description></item>
 <item><title>Multi-Business Payment Platform -- 3</title><link>https://www.freelancer.com/projects/php/Multi-Business-Payment-Platform</link><guid isPermaLink="false">freelancer:40862402</guid><pubDate>Sat, 12 Dec 2026 02:44:16 GMT</pubDate><description>1500-3000 AUD | # Project: Valmont – Enterprise Banking &amp; Payment Management Platform
 
 ## Project Introduction
@@ -682,6 +666,16 @@ Excellent communication and reliable project delivery.
 Please include relevant examples of previous Shopify projects, your proposed development approach, estimated timeline, and availability when applying.
 
 I'm looking forward to working with a reliable developer who can bring my vision to life.</description></item>
+<item><title>Permanently Close and Delete Website</title><link>https://www.freelancer.com/projects/database-management/Permanently-Close-Delete-Website</link><guid isPermaLink="false">freelancer:40858300</guid><pubDate>Wed, 09 Dec 2026 13:53:03 GMT</pubDate><description>30-250 USD | I need an experienced developer to permanently close my website and delete all associated data.
+
+Requirements:
+- Permanently delete all website files, databases, and emails.
+- Domain name to be closed down.
+
+Ideal Skills &amp; Experience:
+- Web development and hosting knowledge
+- Experience with domain and data management
+- Attention to detail and reliability</description></item>
 <item><title>QR Café Ordering Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Caf-Ordering-Website-Redesign</link><guid isPermaLink="false">freelancer:40857492</guid><pubDate>Wed, 09 Dec 2026 04:38:07 GMT</pubDate><description>8-15 AUD/hr | I need my café ordering website redesigned from the ground up while keeping the existing Square connection.
 
 Customers should be able to scan a different QR code for each table, view the menu, place their order, and pay online through a smooth mobile-friendly experience. The new design should feel modern, easy to navigate, and suitable for quick in-café ordering.
@@ -838,14 +832,6 @@ Deliverables on hand-off:
 • Source code in Git with setup instructions and brief technical documentation
 
 The project is complete when I can create a shop account, list services, place a booking as a customer, and see the transaction appear in the admin panel without errors.</description></item>
-<item><title>Consult on MDRAKIBHASAN Project</title><link>https://www.freelancer.com/projects/web-development/Consult-MDRAKIBHASAN-Project</link><guid isPermaLink="false">freelancer:40851206</guid><pubDate>Sat, 05 Dec 2026 04:45:16 GMT</pubDate><description>2-8 AUD/hr | I’m in the early stages of shaping the MDRAKIBHASAN initiative and need a seasoned professional to clarify the best next steps. At this point I’m open-minded: the work could involve building a full website, crafting a distinct logo and visual identity, or mapping out an online-promotion strategy—perhaps a mix of all three.  
-
-What I’m looking for right now is a clear, actionable roadmap. After an initial discussion about my goals, target audience, and budget constraints, I’d like you to outline:  
-• The approach you recommend (website, branding, marketing, or a combination)  
-• Key milestones, deliverables, and realistic timelines  
-• Any tools or platforms you suggest using and why (e.g., WordPress, Shopify, Adobe Illustrator, Google Ads)  
-
-If we’re a fit, we can move straight from planning into execution under a separate agreement. Please share a brief note on your relevant experience and how you would kick-off this discovery phase.</description></item>
 <item><title>Full-Service Amazon Store Management</title><link>https://www.freelancer.com/projects/ecommerce/Full-Service-Amazon-Store-Management</link><guid isPermaLink="false">freelancer:38906699</guid><pubDate>Wed, 18 Dec 2024 21:31:45 GMT</pubDate><description>8-15 USD/hr | We're launching an Amazon store and need a comprehensive, end-to-end management service. We need you to build out the store design per our concepts. And then expert marketing to drive visibility and sales. Mainly clothing, accessories, home &amp; living items. 
 
 Requirements:
