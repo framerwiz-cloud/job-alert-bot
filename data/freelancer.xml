@@ -3,6 +3,22 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Sliced Invoice Payment Fees</title><link>https://www.freelancer.com/projects/payment-gateway-integration/Fix-Sliced-Invoice-Payment-Fees</link><guid isPermaLink="false">freelancer:40862450</guid><pubDate>Sat, 12 Dec 2026 03:58:53 GMT</pubDate><description>30-250 CAD | Hello,
+
+I would like to request assistance with a development task: ensuring that all payment gateway fees and Payment ID (Stripe, PayPal, Woo Payments) are transferred to the Sliced Invoices invoice when an invoice is generated from a WooCommerce order via the Woo Sliced plugin.
+
+Currently, the fee information retained by the payment gateways and the payment type and transaction ID is not being transferred to the invoice.
+
+For example, from the WooCommerce order:
+##IMAGE1.JPG
+ 
+And here is the invoice created by the Woo Sliced plugin:
+##IMAGE2.JPG
+
+This makes the invoice inaccurate, as it does not account for the retained fees and therefore generates the invoice with an incorrect total.
+
+
+Best regards,</description></item>
 <item><title>Multi-Business Payment Platform -- 3</title><link>https://www.freelancer.com/projects/php/Multi-Business-Payment-Platform</link><guid isPermaLink="false">freelancer:40862402</guid><pubDate>Sat, 12 Dec 2026 02:44:16 GMT</pubDate><description>1500-3000 AUD | # Project: Valmont – Enterprise Banking &amp; Payment Management Platform
 
 ## Project Introduction
@@ -673,223 +689,6 @@ Ideal Skills &amp; Experience:
 - Web development and hosting knowledge
 - Experience with domain and data management
 - Attention to detail and reliability</description></item>
-<item><title>Seeking.com Meets Bumble 2.0 I need a website developer!!</title><link>https://www.freelancer.com/projects/web-development/Seeking-com-Meets-Bumble-need</link><guid isPermaLink="false">freelancer:40858290</guid><pubDate>Wed, 09 Dec 2026 13:43:12 GMT</pubDate><description>3000-5000 USD | The Hottest Dating Website, Where Chemistry Meets Generosity :)
-
-Project Name: The Gifted Date
-Project Type: Website Design &amp; Full Membership Platform Development
-Target Launch Date: February 14, 2027
-Hiring: Immediately
-
-PROJECT OVERVIEW
-
-I am seeking a highly skilled and creative website designer/developer to design and develop The Gifted Date, an upscale luxury dating membership platform.
-
-The Gifted Date is being created as a sophisticated alternative to traditional dating websites, centered around intentional connections, generosity, thoughtfulness, and meaningful relationships.
-
-This is a serious business project with plans for long-term growth and expansion.
-
-I am looking for someone who can deliver both an exceptional luxury website design and a fully functional membership platform.
-
-1. DESIGN &amp; BRAND DIRECTION
-
-The website must communicate luxury, exclusivity, romance, and sophistication.
-
-The desired aesthetic includes:
-
-* Black, champagne, ivory, and antique gold color palette.
-* Elegant editorial-style typography.
-* High-end romantic and lifestyle photography.
-* Sophisticated animations and transitions.
-* Clean, modern navigation.
-* Premium mobile and desktop experiences.
-
-I already have a visual concept and design inspiration that will be shared with the selected freelancer.
-
-The finished website should feel like an exclusive luxury membership brand rather than an ordinary dating website.
-
-2. REQUIRED WEBSITE PAGES
-
-The website should include:
-
-* Homepage
-* Our Philosophy
-* How It Works
-* Membership &amp; Pricing
-* For Her
-* For Him
-* The Wishlist
-* Frequently Asked Questions
-* Contact Us
-* Membership Application
-
-3. MEMBERSHIP PLATFORM DEVELOPMENT
-
-This project requires more than a standard informational website.
-
-I need a functional membership system with the following capabilities:
-
-Registration &amp; Applications
-
-* Separate registration pathways for men and women.
-* Membership application forms.
-* Member approval and rejection workflows.
-* Secure account registration and login.
-* Age and identity verification integration.
-
-Member Profiles
-
-* Personalized member profiles.
-* Profile photographs.
-* Personal descriptions and interests.
-* Location and relationship preferences.
-* Profile editing and privacy controls.
-
-Messaging &amp; Connections
-
-* Secure member-to-member messaging.
-* Connection requests.
-* Blocking and reporting functionality.
-* Member privacy and safety features.
-
-Wishlist Feature
-
-One of the signature features of The Gifted Date will be its personalized wishlist system.
-
-Members should be able to:
-
-* Create personalized wishlists.
-* Add items, experiences, and things they enjoy.
-* Manage and update their wishlists.
-* Control wishlist visibility and sharing.
-* Discover thoughtful gifting opportunities.
-
-Membership Payments
-
-The platform must support secure recurring subscriptions.
-
-Proposed pricing:
-
-* Founding Membership: $59.99/month for the first three months.
-* Standard Membership: $79.99/month thereafter.
-* Equal pricing for men and women.
-
-The system must support subscription renewals, cancellation management, payment history, and administrative membership controls.
-
-Founding members must receive the advertised introductory rate according to the published membership terms.
-
-4. ADMINISTRATIVE DASHBOARD
-
-I require a secure administrative dashboard that allows me to:
-
-* Review and approve membership applications.
-* Manage member accounts and profiles.
-* Monitor subscriptions and payments.
-* Review reported accounts and safety concerns.
-* Manage website content.
-* Send member announcements.
-* View membership analytics.
-* Monitor business performance and membership activity.
-
-5. TECHNICAL REQUIREMENTS
-
-The finished platform must include:
-
-* Fully responsive design.
-* Secure user authentication.
-* Secure payment integration.
-* Appropriate database architecture.
-* Privacy and data protection safeguards.
-* Search engine optimization for public pages.
-* Website analytics.
-* Backup and recovery provisions.
-* Scalable development architecture.
-* Administrator training and technical documentation.
-
-Please recommend the best technology stack and explain why it is appropriate for this project.
-
-I am open to WordPress, suitable membership platforms, or custom development, provided the final solution is secure, scalable, and maintainable.
-
-6. PROJECT TIMELINE
-
-The target public launch is February 14, 2027.
-
-I am looking to begin immediately.
-
-The project will be divided into the following stages:
-
-Phase 1: Discovery, planning, and technical specifications.
-
-Phase 2: Website design and branding implementation.
-
-Phase 3: Membership functionality, database, and payment integrations.
-
-Phase 4: Private testing, revisions, and quality assurance.
-
-Phase 5: Final deployment, administrator training, and launch preparation.
-
-Please provide a realistic timeline for each phase and identify any functionality that should be introduced in a later development phase.
-
-7. OWNERSHIP &amp; DELIVERABLES
-
-All custom designs, source code, website files, documentation, and development work must be transferred to The Gifted Date according to the agreed contract upon completion and payment.
-
-I must retain full ownership and administrative control of:
-
-* Domain and hosting accounts.
-* Website and source code.
-* Database and member information.
-* Payment processing accounts.
-* Design files and branding assets.
-* Third-party integrations and analytics accounts.
-
-Please identify any recurring hosting, licensing, software, or maintenance expenses.
-
-8. WHO I AM LOOKING FOR
-
-I am particularly interested in freelancers with experience in:
-
-* Luxury website design.
-* Dating websites or social networking platforms.
-* Membership and subscription-based websites.
-* User registration and account management.
-* Payment gateway integrations.
-* Custom dashboards.
-* Secure database development.
-* Mobile-responsive website development.
-
-Please provide examples of previous projects that demonstrate your experience.
-
-I am looking for a developer who can communicate professionally, meet deadlines, provide regular updates, and potentially become a long-term technology partner as the business grows.
-
-9. PLEASE INCLUDE THE FOLLOWING IN YOUR PROPOSAL
-
-Interested freelancers must provide:
-
-1. Portfolio and relevant project examples.
-2. Recommended technology stack.
-3. Itemized project quotation.
-4. Estimated completion timeline.
-5. Proposed development milestones.
-6. Hosting and recurring software costs.
-7. Post-launch support and maintenance options.
-8. Details of website security and scalability.
-9. Confirmation of source-code and intellectual property ownership arrangements.
-
-Please do not submit generic proposals. I am looking for someone who understands the requirements of building a premium dating membership platform.
-
-FINAL NOTE
-
-The Gifted Date is being developed as a luxury dating and lifestyle membership brand with significant long-term growth potential.
-
-I am ready to move forward with the right designer/developer immediately.
-
-I am looking for exceptional design, reliable functionality, strong technical execution, and a professional working relationship.
-
-Brand Name: THE GIFTED DATE
-
-Tagline: Where Chemistry Meets Generosity.
-
-Target Launch: February 14, 2027.</description></item>
 <item><title>QR Café Ordering Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Caf-Ordering-Website-Redesign</link><guid isPermaLink="false">freelancer:40857492</guid><pubDate>Wed, 09 Dec 2026 04:38:07 GMT</pubDate><description>8-15 AUD/hr | I need my café ordering website redesigned from the ground up while keeping the existing Square connection.
 
 Customers should be able to scan a different QR code for each table, view the menu, place their order, and pay online through a smooth mobile-friendly experience. The new design should feel modern, easy to navigate, and suitable for quick in-café ordering.
