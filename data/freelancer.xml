@@ -3,6 +3,97 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Multi-Business Payment Platform -- 3</title><link>https://www.freelancer.com/projects/php/Multi-Business-Payment-Platform</link><guid isPermaLink="false">freelancer:40862402</guid><pubDate>Sat, 12 Dec 2026 02:44:16 GMT</pubDate><description>1500-3000 AUD | # Project: Valmont – Enterprise Banking &amp; Payment Management Platform
+
+## Project Introduction
+
+Valmont Enterprises is developing a next-generation enterprise payment-management platform with the long-term ambition of becoming a technology partner to Australia's four major banks:
+
+- Commonwealth Bank of Australia
+- Westpac
+- National Australia Bank (NAB)
+- ANZ
+
+We are seeking an experienced software development company or senior development team capable of designing and building a sophisticated, secure and scalable enterprise payment platform.
+
+### Our Vision
+
+The vision behind Valmont is to create an independent payment-management technology platform that can integrate with banks, payment processors, acquiring institutions and existing retail POS systems.
+
+The platform will provide banks and their business customers with a centralised environment to monitor, manage, analyse and report on payment transactions across multiple businesses, brands, stores and locations.
+
+Rather than replacing existing banking or payment infrastructure, Valmont will operate as an additional technology layer that connects with existing systems through secure APIs and approved integrations.
+
+### Core Platform Capabilities
+
+The proposed platform should include:
+
+1. **Centralised transaction monitoring** – live visibility of payment transactions across participating banks and payment providers.
+
+2. **Multi-bank integration** – architecture capable of integrating with Commonwealth Bank, Westpac, NAB, ANZ and other approved payment providers.
+
+3. **Enterprise merchant management** – manage multiple corporations, businesses, brands, stores and payment terminals from one platform.
+
+4. **Real-time reporting** – transaction approvals, declines, refunds, turnover and transaction activity.
+
+5. **Corporate dashboards** – consolidated reporting for head offices, financial departments and management teams.
+
+6. **Transaction analytics** – detailed reporting by individual store, region, business, payment provider and reporting period.
+
+7. **Reconciliation and reporting** – tools to support transaction matching, financial reporting and operational oversight.
+
+8. **Commercial fee management** – configurable transaction-related fee calculations, reporting and invoicing.
+
+9. **Secure API infrastructure** – secure communication between Valmont, banks, payment providers and POS systems.
+
+10. **Enterprise security** – access permissions, encryption, audit trails, monitoring and appropriate financial-services security controls.
+
+### Technical Requirements
+
+We require a developer who can design a scalable architecture supporting:
+
+- Multiple banking and payment-provider integrations.
+- Large transaction volumes.
+- Multi-tenant enterprise infrastructure.
+- Cloud-based deployment.
+- Secure API connectivity.
+- Real-time transaction data processing.
+- Web-based administration and reporting dashboards.
+- Future mobile application capability.
+- High availability, performance and disaster recovery.
+
+The system must be designed to accommodate future integrations without requiring the entire platform to be rebuilt for each new bank or payment provider.
+
+### Important Business Model
+
+Valmont is not initially seeking to become a bank, hold merchant funds or replace existing acquiring infrastructure.
+
+Our objective is to develop the software and integration technology that banks and their merchant customers could potentially use through approved commercial partnerships.
+
+The platform should support existing banking and payment arrangements while providing a unified transaction-management and reporting experience.
+
+### What We Expect From Developers
+
+We are inviting experienced developers and software development companies to submit a proposal outlining:
+
+1. Their recommended technical architecture.
+2. Their proposed development technologies.
+3. Their experience building banking, fintech or enterprise payment platforms.
+4. Examples of comparable platforms they have developed.
+5. Their approach to integrating multiple banks and payment providers.
+6. Estimated development costs.
+7. Development stages and delivery timelines.
+8. Ongoing maintenance, hosting and support costs.
+
+We are particularly interested in developers with proven experience in fintech, payment gateways, banking APIs, enterprise software and large-scale transaction-management systems.
+
+### Long-Term Opportunity
+
+Valmont is being developed with a long-term enterprise vision.
+
+We are looking for a capable technical partner who can help establish the initial platform and potentially remain involved as the business expands its banking and payment-provider partnerships.
+
+**We are looking for more than a website or basic dashboard. We want to build a serious enterprise payment technology platform capable of supporting major Australian banking institutions and their merchant networks.**</description></item>
 <item><title>Modern Squarespace Website Refresh</title><link>https://www.freelancer.com/projects/squarespace/Modern-Squarespace-Website-Refresh</link><guid isPermaLink="false">freelancer:40862372</guid><pubDate>Sat, 12 Dec 2026 02:07:10 GMT</pubDate><description>30-250 AUD | I need my entire Squarespace website redesigned to look more modern and professional. The refreshed site should use a clean and minimalist style, with a cohesive layout, improved visual hierarchy, and polished presentation across all pages.
 
 Please work within Squarespace to update the design while keeping the website easy to navigate and consistent on desktop and mobile. The final result should feel refined, current, and aligned with a professional brand presence.</description></item>
@@ -860,9 +951,6 @@ Brand Name: THE GIFTED DATE
 Tagline: Where Chemistry Meets Generosity.
 
 Target Launch: February 14, 2027.</description></item>
-<item><title>Build a Public AI-Powered App</title><link>https://www.freelancer.com/projects/ai-app-development/Build-Public-Powered-App</link><guid isPermaLink="false">freelancer:40855416</guid><pubDate>Wed, 09 Dec 2026 13:16:29 GMT</pubDate><description>250-750 USD | I need an AI-powered website or app designed for customers or the general public. The product should provide a smooth, intuitive user experience while integrating AI functionality reliably and securely.
-
-Please handle the full development process, including the web application, AI integration, and a responsive interface suitable for public-facing use. I am open to discussing the most suitable architecture, AI tools, and deployment approach based on the product requirements.</description></item>
 <item><title>QR Café Ordering Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Caf-Ordering-Website-Redesign</link><guid isPermaLink="false">freelancer:40857492</guid><pubDate>Wed, 09 Dec 2026 04:38:07 GMT</pubDate><description>8-15 AUD/hr | I need my café ordering website redesigned from the ground up while keeping the existing Square connection.
 
 Customers should be able to scan a different QR code for each table, view the menu, place their order, and pay online through a smooth mobile-friendly experience. The new design should feel modern, easy to navigate, and suitable for quick in-café ordering.
