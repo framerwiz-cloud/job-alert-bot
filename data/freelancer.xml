@@ -3,6 +3,14 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Professional Services Website Design</title><link>https://www.freelancer.com/projects/web-design/Professional-Services-Website-Design-40863340</link><guid isPermaLink="false">freelancer:40863340</guid><pubDate>Sat, 12 Dec 2026 17:12:25 GMT</pubDate><description>250-750 USD | I need a polished, professional website that showcases my consulting or legal-style services and helps visitors understand what I offer.
+
+The site should clearly include:
+- About us, services, and contact details
+- Customer reviews
+- A straightforward way for visitors to request a quote
+
+The design should be clean, trustworthy, easy to navigate, and responsive across desktop and mobile devices. The final website should present my business professionally while making it simple for potential clients to get in touch.</description></item>
 <item><title>Shopify Ad Campaigns for Spring and Summer Launch</title><link>https://www.freelancer.com/projects/google-adwords/Shopify-Campaigns-for-Spring-Summer</link><guid isPermaLink="false">freelancer:40863330</guid><pubDate>Sat, 12 Dec 2026 17:04:12 GMT</pubDate><description>250-500 USD | I am looking for a freelancer to run paid ad campaigns on Meta and Instagram to drive online sales for my Shopify store. The work includes creating ad creatives, setting up and managing campaigns, targeting the right audiences, building my email list, and running SMS campaigns to announce new drops. I have the product pieces ready for a spring and summer launch next month. I need someone with experience in Meta Ads, Instagram Ads, Shopify, email marketing, and SMS marketing who can show past work and results.</description></item>
 <item><title>Virtual Assistant for Home Care Agency</title><link>https://www.freelancer.com/projects/recruitment/Virtual-Assistant-for-Home-Care</link><guid isPermaLink="false">freelancer:40863267</guid><pubDate>Sat, 12 Dec 2026 16:12:24 GMT</pubDate><description>5-10 USD/hr | Virtual Operations Assistant &amp; Recruitment Coordinator — Companion Services Agency
 
@@ -750,78 +758,6 @@ Important Project Conditions
 - The website must be fully functional after Thrive Architect has been removed.
 
 The main objective is to completely eliminate Thrive Architect from the existing website without changing its appearance or functionality.</description></item>
-<item><title>AI Job Search Automation Platform</title><link>https://www.freelancer.com/projects/ai-automation/Job-Search-Automation-Platform</link><guid isPermaLink="false">freelancer:40859644</guid><pubDate>Thu, 10 Dec 2026 09:11:12 GMT</pubDate><description>30-250 AUD | AI-Powered Job Search &amp; Application Automation System
-
-I am looking for an experienced AI automation developer to build a simple, reliable and user-friendly automated job search and application system.
-
-Project Objective
-
-I want a system that automatically searches job vacancies on SEEK and Indeed based on my employment preferences, identifies suitable opportunities and assists with submitting job applications using my CV, resume and tailored cover letters.
-
-Required Features
-
-1. Automated Job Searching
-
-* Automatically scan SEEK and Indeed for new job advertisements.
-* Search using specified job titles, keywords and industries.
-* Filter by location, salary, employment type and experience level.
-* Support remote, hybrid and office-based positions.
-* Run searches automatically at scheduled intervals.
-
-2. AI-Powered Job Matching
-
-* Analyse job descriptions against my CV and experience.
-* Rank vacancies according to suitability.
-* Identify jobs that closely match my qualifications and skills.
-* Avoid duplicate job listings and previously submitted applications.
-
-3. Application Automation
-
-* Automatically prepare tailored applications using my CV.
-* Generate customised cover letters for relevant positions.
-* Populate application forms where permitted.
-* Upload my CV, resume and supporting documents.
-* Ideally, allow automatic submission for approved applications, with a manual approval option.
-
-4. Dashboard and Notifications
-* Display matching jobs and application status.
-* Record employer details, job descriptions and application dates.
-* Send email notifications about suitable vacancies.
-* Maintain a history of applications and responses.
-
-Technical Requirements
-
-* AI integration using OpenAI or Claude.
-* Automation using n8n, Python or an appropriate technology.
-* Secure storage of CVs and personal information.
-* Simple web-based dashboard.
-* Ability to update search preferences without developer assistance.
-
-Important Considerations
-
-The solution must comply with SEEK and Indeed’s applicable terms, access restrictions and application rules. Where automated access or submission is not permitted, the system should use approved integrations or provide assisted application workflows.
-
-Deliverables
-
-* Fully working automation.
-* Source code and documentation.
-* Setup and deployment.
-* Testing and demonstration.
-* Ongoing maintenance options.
-
-When Applying
-
-Please explain:
-
-1. Your experience with n8n, AI agents and browser automation.
-2. How you propose accessing SEEK and Indeed.
-3. Whether you can implement automated CV uploads and applications.
-4. Your recommended technology stack.
-5. Estimated development time and total project cost.
-
-I am looking for someone who can deliver a practical, reliable solution rather than just a basic demonstration. I have a strict budget of $75aud for this. 
-
-I look forward to reviewing your proposals.</description></item>
 <item><title>Medical Consultation Platform Development</title><link>https://www.freelancer.com/projects/web-development/Medical-Consultation-Platform</link><guid isPermaLink="false">freelancer:40858931</guid><pubDate>Wed, 09 Dec 2026 23:17:12 GMT</pubDate><description>25-50 USD/hr | I need a complete medical consultant website built by frontend, backend, and blockchain developers. The main focus is enabling patients to book consultations with doctors through a clear, user-friendly experience.
 
 The platform should also include a medical articles and advice section where approved doctors and medical experts can publish content. Visitors must be able to read and search articles, as well as leave comments.
