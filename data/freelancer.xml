@@ -3,53 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Automotive Parts E-Commerce Platform Development</title><link>https://www.freelancer.com/projects/web-development/Automotive-Parts-Commerce-Platform</link><guid isPermaLink="false">freelancer:40864300</guid><pubDate>Sun, 13 Dec 2026 12:13:24 GMT</pubDate><description>5000-10000 USD | We are an automotive parts and accessories business looking to develop a modern e-commerce website where customers can easily find and purchase parts compatible with their vehicles.
-
-One of the biggest challenges our customers face is identifying the correct parts for their specific car models. We want to simplify this process by allowing users to select their vehicle's make, model, year, and engine type, and automatically display compatible products.
-
-The platform will serve both individual car owners and professional customers, including garages, mechanics, and automotive repair businesses.
-
-The main features we would like to include are:
-
-Customer registration and account management
-
-Vehicle selection and compatibility-based product search
-
-Product catalog with detailed specifications, images, and compatibility information
-
-Advanced search and filtering by brand, category, price, and vehicle model
-
-Personal vehicle garage where customers can save multiple vehicles
-
-Shopping cart and secure online payments
-
-Order management and shipment tracking
-
-Product reviews and ratings
-
-Wishlist and back-in-stock notifications
-
-Wholesale pricing and volume discounts for business customers
-
-Discount codes and promotional campaigns
-
-Supplier and inventory management
-
-Admin dashboard for managing products, customers, orders, and sales reports
-
-We currently have around 15,000 products from multiple suppliers. Some suppliers provide product and inventory information through APIs, while others provide CSV or Excel files. We need a solution that can import and regularly update this information.
-
-We would also like to explore VIN-based vehicle identification, allowing customers to enter their Vehicle Identification Number to automatically identify their vehicle and find compatible parts.
-
-The website should be responsive, fast, SEO-friendly, and easy to navigate on both desktop and mobile devices.
-
-We are open to using an existing e-commerce framework or building a custom solution, depending on the development cost, flexibility, and long-term scalability.
-
-We would like to launch an MVP first, focusing on product discovery, vehicle compatibility, and online purchasing, before introducing more advanced features.
-
-Please provide your recommended technical approach, estimated budget, development timeline, and examples of similar e-commerce projects you have completed.
-
-We are also interested in ongoing maintenance and long-term technical support.</description></item>
 <item><title>Fix Website Login Issues</title><link>https://www.freelancer.com/projects/website-development/Fix-Website-Login-Issues</link><guid isPermaLink="false">freelancer:40863903</guid><pubDate>Sun, 13 Dec 2026 05:35:33 GMT</pubDate><description>250-750 USD | I need help fixing and improving my current website, with the main focus on user sign-up and login functionality that is not working correctly.
 
 Please investigate the issue, identify the root cause, and implement a reliable fix without disrupting other parts of the site. The completed work should ensure users can sign up, log in, and access the relevant areas of the website smoothly.
