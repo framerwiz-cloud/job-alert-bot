@@ -3,9 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Build a Similar Portfolio Website</title><link>https://www.freelancer.com/projects/web-design/Build-Similar-Portfolio-Website</link><guid isPermaLink="false">freelancer:40863702</guid><pubDate>Sun, 13 Dec 2026 00:55:34 GMT</pubDate><description>1e+09-2e+09 USD | I want a new portfolio website inspired by the design and feel of this reference: https://portfolio-irson.vercel.app/
-
-The new site should include About Me, work experience, projects, and contact details. It should be visually polished, responsive across desktop and mobile devices, and easy for me to update with my own content.</description></item>
 <item><title>Modern Website Visual Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Website-Visual-Redesign-40863690</link><guid isPermaLink="false">freelancer:40863690</guid><pubDate>Sun, 13 Dec 2026 00:27:03 GMT</pubDate><description>30-250 AUD | I need https://www.internal-implications.com/ updated to look more polished and professional, with the initial focus on the overall look and layout.
 
 The redesign should have a Clean and modern style, prioritizing New images and stronger page sections to create a more engaging, credible presentation. Please improve the visual hierarchy, page structure, and overall consistency while keeping the site clear and easy to navigate.
@@ -684,6 +681,42 @@ The work should be implemented cleanly within Odoo and tested to ensure the Helc
 <item><title>Reliable Virtual Assistant Needed</title><link>https://www.freelancer.com/projects/administrative-support/Reliable-Virtual-Assistant-Needed-40860246</link><guid isPermaLink="false">freelancer:40860246</guid><pubDate>Thu, 10 Dec 2026 17:21:30 GMT</pubDate><description>2-35 USD/hr | I need a dependable virtual assistant to provide ongoing administrative support. The exact tasks and tools will be discussed based on your experience and availability.
 
 Please be organised, responsive, detail-oriented, and comfortable handling routine online tasks independently while keeping communication clear and timely.</description></item>
+<item><title>migration from kajabi to wordpress</title><link>https://www.freelancer.com/projects/web-development/migration-from-kajabi-wordpress</link><guid isPermaLink="false">freelancer:40860058</guid><pubDate>Thu, 10 Dec 2026 15:04:24 GMT</pubDate><description>250-750 GBP | WordPress build: recreate an existing Kajabi site (fixed price, £500)
+
+I'm moving my site from Kajabi to WordPress. I love the design, so this is a rebuild, not a redesign. I'll move most of the content and add the redirects myself.
+
+Setup
+
+WordPress on a staging site, hidden from search engines (I'll buy the hosting)
+Kadence theme with a child theme, using the standard block editor. No Elementor or other page builders.
+Plugins for SEO, redirects, forms and cookie consent. 10 or fewer in total, and no paid ones without my agreement.
+Same URLs as now: /page-name and /blog/post-name
+
+Design, matching the live site on desktop and mobile
+
+Colours, buttons and spacing, with Poppins throughout
+Header and footer
+Homepage, fully built
+Reusable layouts for service, standard and legal pages
+Blog index and blog post layout, with date and author bio
+404 page
+One interactive page, using HTML I'll supply
+
+Forms, tracking and SEO
+
+One enquiry form on every page, recording which page it came from and emailing me
+Existing Google Analytics 4 property connected, with cookie consent working
+Sitemap, robots.txt, canonical tags and social sharing images
+Organisation, author, article and FAQ schema
+
+Launch
+
+Fix speed, mobile and accessibility problems
+Full backup, then the domain switch at GoDaddy without touching email records
+SSL check, and search engine visibility turned on
+Short screen recordings showing how to add a page, a post and a redirect
+
+Not included: copywriting, moving the other 12 pages and 48 posts, adding redirects, courses or checkout.</description></item>
 <item><title>Fix WoodMart Shop Page Features</title><link>https://www.freelancer.com/projects/graphic-design/Fix-WoodMart-Shop-Page-Features</link><guid isPermaLink="false">freelancer:40860018</guid><pubDate>Thu, 10 Dec 2026 14:26:29 GMT</pubDate><description>8-15 AUD/hr | I need help resolving an issue in my WoodMart theme on the shop or product pages. Buttons, filters, or product options are not working correctly, and I need the functionality restored without disrupting the existing store design.
 
 Please diagnose the cause, apply the necessary fix, and verify that the affected features work properly across the relevant shop and product pages.</description></item>
