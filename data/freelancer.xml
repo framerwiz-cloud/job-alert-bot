@@ -3,6 +3,29 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Holiday Marketplace With Secure Escrow</title><link>https://www.freelancer.com/projects/web-development/Holiday-Marketplace-With-Secure-Escrow</link><guid isPermaLink="false">freelancer:40864338</guid><pubDate>Sun, 13 Dec 2026 12:53:41 GMT</pubDate><description>250-750 AUD | I need a website where users can create accounts and buy or sell both holiday memberships and one-off holiday bookings.
+
+Sellers should be able to create detailed listings that include:
+- Holiday dates, destination and asking price
+- Membership details, annual fees and transfer requirements
+- Photos, accommodation details and booking reference
+
+Buyers and sellers must be able to message each other within the platform, negotiate pricing, submit offers, decline offers, and send counter-offers. Buyers should then be able to purchase either an entire holiday membership or an individual holiday booking.
+
+Payments must be handled through a payment provider that holds funds until the buyer confirms that the holiday or membership transfer has been completed successfully. Once approved, the funds should be released to the seller. The platform must automatically deduct a 5% commission from each completed sale.
+
+The finished website should provide a clear, trustworthy marketplace experience with secure user accounts, listing management, in-platform messaging, offer negotiation, payment holding, transfer approval, and commission tracking.
+
+
+essentially need someone to build a website where visitors can do the following
+
+1) signup &amp; create their own account
+2) list their holiday  membership for sale or booked holidays for sale
+3) buyers/sellers can message each other within the platform
+4) buyers/sellers can negotiate price between each other within the platform &amp; buyer can submit offer and seller can decline and submit counter-offer
+4) buyers can purchase entire holiday membership from seller or one-off holiday
+5) once buyer agrees to purchase the payment will be withheld by us to prevent fraud until holiday transfer has been complete and buyer has approved sucessful transfer - at that time money will be released
+6) we take a 5% commission of sale</description></item>
 <item><title>Fix Website Login Issues</title><link>https://www.freelancer.com/projects/website-development/Fix-Website-Login-Issues</link><guid isPermaLink="false">freelancer:40863903</guid><pubDate>Sun, 13 Dec 2026 05:35:33 GMT</pubDate><description>250-750 USD | I need help fixing and improving my current website, with the main focus on user sign-up and login functionality that is not working correctly.
 
 Please investigate the issue, identify the root cause, and implement a reliable fix without disrupting other parts of the site. The completed work should ensure users can sign up, log in, and access the relevant areas of the website smoothly.
@@ -597,19 +620,6 @@ The platform should have intuitive navigation and a clear UI/UX that makes commu
 Please build this with a scalable structure and an easy-to-manage content setup for groups, posts, member profiles, and discussions. Fast loading performance, responsive design, and reliable core functionality are important.
 
 Please share relevant experience, your proposed approach and recommended technology stack, along with an estimated timeline.</description></item>
-<item><title>Modern Homepage Redesign</title><link>https://www.freelancer.com/projects/graphic-design/Modern-Homepage-Redesign-40860645</link><guid isPermaLink="false">freelancer:40860645</guid><pubDate>Thu, 10 Dec 2026 23:13:43 GMT</pubDate><description>200-450 AUD | I need my website homepage redesigned with a clean, modern, professional look that feels less cluttered and easier to navigate.
-
-The main purpose of the updated homepage is to help visitors learn about the business and services and also find out about business takeover. I will provide the content, and I need it presented in a clear visual hierarchy with an entirely new visual style rather than retaining the current branding approach.
-
-Please deliver a polished, responsive homepage design that is easy to scan and ready for implementation.
-
-Design likes by client:
-https://www.panels.kingspan.com/en-au
-https://www.adidas.com.au/
-https://www.velux.co.uk/
-https://www.marley.co.uk/
-
-Will provide a brief with content as well.</description></item>
 <item><title>Cemetery Plot Sales Management Software</title><link>https://www.freelancer.com/projects/software-development/Cemetery-Plot-Sales-Management-Software</link><guid isPermaLink="false">freelancer:40860643</guid><pubDate>Thu, 10 Dec 2026 23:12:39 GMT</pubDate><description>250-750 USD | I need a cemetery management system for a non-profit organization, with the initial focus on managing plot sales and payments.
 
 The software should allow me to record payments made in person or by check, create invoices and payment receipts, and track payment plans and overdue balances.
