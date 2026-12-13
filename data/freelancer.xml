@@ -3,6 +3,11 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>AI Sales Forecasting Chat Agent</title><link>https://www.freelancer.com/projects/nextjs/Sales-Forecasting-Chat-Agent</link><guid isPermaLink="false">freelancer:40864637</guid><pubDate>Sun, 13 Dec 2026 17:09:02 GMT</pubDate><description>750-1500 USD | I need an AI agent that analyzes my company’s historical sales totals by day, week, or month to identify sales trends and generate forecasts.
+
+The main deliverable should be a chat tool where I can ask questions about sales performance and receive clear, useful answers based on the available data. It should help me understand patterns over time and provide sales forecasts in a simple, reliable way.
+
+Please build the solution with an intuitive conversational interface and ensure it can process historical sales records accurately.</description></item>
 <item><title>Holiday Marketplace With Secure Escrow</title><link>https://www.freelancer.com/projects/web-development/Holiday-Marketplace-With-Secure-Escrow</link><guid isPermaLink="false">freelancer:40864338</guid><pubDate>Sun, 13 Dec 2026 12:53:41 GMT</pubDate><description>250-750 AUD | I need a website where users can create accounts and buy or sell both holiday memberships and one-off holiday bookings.
 
 Sellers should be able to create detailed listings that include:
