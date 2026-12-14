@@ -3,6 +3,59 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build Eranos Student Housing Platform</title><link>https://www.freelancer.com/projects/react-native/Build-Eranos-Student-Housing-Platform</link><guid isPermaLink="false">freelancer:40866841</guid><pubDate>Mon, 14 Dec 2026 23:40:05 GMT</pubDate><description>1500-3000 USD | About Eranos
+
+• I’m building Eranos, a platform for students, roommates, landlords, and property managers.
+
+• The goal is to make it easier for students to manage their housing and everyday responsibilities, while giving landlords better tools to communicate with renters and manage leasing.
+
+• Eranos will have a landlord website and a mobile app for students. Both will connect to the same secure system.
+
+• The product has an AI assistant named Ren. Ren can help renters get answers about a property, book tours, and follow up with landlords. For students, Ren can help organize rent, bills, class schedules, assignments, and reminders.
+
+What I want the product to do
+
+• The landlord website should let landlords add properties, share property information, answer renter questions, track leads, book tours, and keep up with renewals.
+
+• The student app should let students keep track of their lease details, rent, household bills, shared expenses, classes, assignments, and calendar.
+
+• Roommates should be able to see how shared bills and rent are divided, what each person owes, and whether a payment has been recorded.
+
+• Students should be able to chat with Ren and get help based on information they have added, such as their lease, class schedule, or bills.
+
+• The system should keep each landlord’s and household’s information private. Users should only see information they are allowed to access.
+
+Payments and later features
+
+• Rent payments are part of the long term plan. The landlord would connect their own payment account, and payments would go to the landlord.
+
+• Eranos should not hold rent money itself.
+
+• Payment collection, lease signing, Gmail connection, credit reporting, and partner offers may need to stay turned off until the required approvals are in place.
+
+• I want these features planned so they can be added in stages, rather than delaying the first usable version.
+
+Design and technology
+
+• I want the design to feel clean and simple, with white as the main color and black for buttons, text, and accents.
+
+• The app should be easy to use on both a phone and a computer.
+
+• The current planned technology includes Next.js for the website, React Native with Expo for the mobile app, and Supabase for the backend. I’m open to discussing the best way to build it.
+
+What I’m looking for
+
+• I’m looking for a freelancer who can review the full product idea, explain how they would build it, and give me a clear price and timeline.
+
+• Please explain which parts you would build first and which parts you would leave for a later phase.
+
+• Please include links or examples of apps or websites you have built, your experience with mobile apps and payment integrations, and what support you provide after delivery.
+
+• All code, designs, accounts, and project files should belong to Eranos.
+
+• I want regular progress updates and a working demo so I can review the product as it is being built.
+
+I also have a more detailed build specification with the planned features and workflows, which I can share with the freelancer.</description></item>
 <item><title>Creative Blazor Portfolio Website Design for a Software Developer</title><link>https://www.freelancer.com/projects/blazor/Creative-Blazor-Portfolio-Website-Design</link><guid isPermaLink="false">freelancer:40866813</guid><pubDate>Mon, 14 Dec 2026 23:09:13 GMT</pubDate><description>250-750 USD | I need a distinctive, creative portfolio or personal showcase website, highlighting software projects I have developed. It should be designed to attract new clients or job opportunities. And I have a couple of specific design quirks I would like to incorporate into it, that we can go over.
 
 (ETA: The "design quirks" includes some specific, unusual font and color choices that play an homage to a previous version of the site. Nothing super complicated, though.)
@@ -589,23 +642,6 @@ essentially need someone to build a website where visitors can do the following
 The redesign should have a Clean and modern style, prioritizing New images and stronger page sections to create a more engaging, credible presentation. Please improve the visual hierarchy, page structure, and overall consistency while keeping the site clear and easy to navigate.
 
 The completed page should feel professionally designed, with cohesive imagery and well-defined sections that support the existing website purpose.</description></item>
-<item><title>E-commerce Site for Taxidermy Displays</title><link>https://www.freelancer.com/projects/web-development/commerce-Site-for-Taxidermy-Displays</link><guid isPermaLink="false">freelancer:40863581</guid><pubDate>Sat, 12 Dec 2026 21:41:38 GMT</pubDate><description>250-750 USD | I'm looking for a skilled web developer to create an e-commerce website to sell taxidermy-related products, such as wooden plaques and displays. 
-
-The site should allow customers to directly purchase items online. 
-
-Key Requirements:
-- Secure online payment system
-- User-friendly interface for easy navigation
-- High-quality images and detailed descriptions of products
-- Mobile-responsive design
-
-Ideal Skills and Experience:
-- Proven experience in e-commerce website development
-- Strong knowledge of secure payment gateways
-- Expertise in UI/UX design
-- Familiarity with SEO best practices
-
-Please share your portfolio and relevant experience.</description></item>
 <item><title>Virtual Assistant for Home Care Agency</title><link>https://www.freelancer.com/projects/recruitment/Virtual-Assistant-for-Home-Care</link><guid isPermaLink="false">freelancer:40863267</guid><pubDate>Sat, 12 Dec 2026 16:12:24 GMT</pubDate><description>5-10 USD/hr | Virtual Operations Assistant &amp; Recruitment Coordinator — Companion Services Agency
 
 Virtuallee Companion Services is a Florida-based non-medical companion and homemaker services business seeking a reliable, organized virtual assistant to help establish and manage daily administrative operations.
