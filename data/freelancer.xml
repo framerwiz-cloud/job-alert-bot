@@ -466,11 +466,6 @@ essentially need someone to build a website where visitors can do the following
 4) buyers can purchase entire holiday membership from seller or one-off holiday
 5) once buyer agrees to purchase the payment will be withheld by us to prevent fraud until holiday transfer has been complete and buyer has approved sucessful transfer - at that time money will be released
 6) we take a 5% commission of sale</description></item>
-<item><title>Fix Website Login Issues</title><link>https://www.freelancer.com/projects/website-development/Fix-Website-Login-Issues</link><guid isPermaLink="false">freelancer:40863903</guid><pubDate>Sun, 13 Dec 2026 05:35:33 GMT</pubDate><description>250-750 USD | I need help fixing and improving my current website, with the main focus on user sign-up and login functionality that is not working correctly.
-
-Please investigate the issue, identify the root cause, and implement a reliable fix without disrupting other parts of the site. The completed work should ensure users can sign up, log in, and access the relevant areas of the website smoothly.
-
-I also need clear communication in English, timely updates, and availability to begin soon. Please include any relevant testing and confirm the fix works across the affected user flow.</description></item>
 <item><title>Modern Website Visual Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Website-Visual-Redesign-40863690</link><guid isPermaLink="false">freelancer:40863690</guid><pubDate>Sun, 13 Dec 2026 00:27:03 GMT</pubDate><description>30-250 AUD | I need https://www.internal-implications.com/ updated to look more polished and professional, with the initial focus on the overall look and layout.
 
 The redesign should have a Clean and modern style, prioritizing New images and stronger page sections to create a more engaging, credible presentation. Please improve the visual hierarchy, page structure, and overall consistency while keeping the site clear and easy to navigate.
@@ -700,6 +695,97 @@ Please deliver a complete, responsive website that works smoothly across desktop
 <item><title>WordPress Ethereum NFT Marketplace</title><link>https://www.freelancer.com/projects/ethereum/WordPress-Ethereum-NFT-Marketplace</link><guid isPermaLink="false">freelancer:40862487</guid><pubDate>Sat, 12 Dec 2026 04:45:12 GMT</pubDate><description>1500-3000 USD | I need a WordPress-based NFT marketplace where artists can create, mint, and sell their NFTs using the Ethereum blockchain.
 
 The site should provide a clear artist workflow for uploading NFT assets, creating listings, and managing their items, along with a buyer-friendly marketplace for browsing and purchasing available NFTs. Please build a polished, functional solution with the necessary WordPress integration, Ethereum wallet connectivity, and NFT marketplace features.</description></item>
+<item><title>Multi-Business Payment Platform -- 3</title><link>https://www.freelancer.com/projects/php/Multi-Business-Payment-Platform</link><guid isPermaLink="false">freelancer:40862402</guid><pubDate>Sat, 12 Dec 2026 02:44:16 GMT</pubDate><description>1500-3000 AUD | # Project: Valmont – Enterprise Banking &amp; Payment Management Platform
+
+## Project Introduction
+
+Valmont Enterprises is developing a next-generation enterprise payment-management platform with the long-term ambition of becoming a technology partner to Australia's four major banks:
+
+- Commonwealth Bank of Australia
+- Westpac
+- National Australia Bank (NAB)
+- ANZ
+
+We are seeking an experienced software development company or senior development team capable of designing and building a sophisticated, secure and scalable enterprise payment platform.
+
+### Our Vision
+
+The vision behind Valmont is to create an independent payment-management technology platform that can integrate with banks, payment processors, acquiring institutions and existing retail POS systems.
+
+The platform will provide banks and their business customers with a centralised environment to monitor, manage, analyse and report on payment transactions across multiple businesses, brands, stores and locations.
+
+Rather than replacing existing banking or payment infrastructure, Valmont will operate as an additional technology layer that connects with existing systems through secure APIs and approved integrations.
+
+### Core Platform Capabilities
+
+The proposed platform should include:
+
+1. **Centralised transaction monitoring** – live visibility of payment transactions across participating banks and payment providers.
+
+2. **Multi-bank integration** – architecture capable of integrating with Commonwealth Bank, Westpac, NAB, ANZ and other approved payment providers.
+
+3. **Enterprise merchant management** – manage multiple corporations, businesses, brands, stores and payment terminals from one platform.
+
+4. **Real-time reporting** – transaction approvals, declines, refunds, turnover and transaction activity.
+
+5. **Corporate dashboards** – consolidated reporting for head offices, financial departments and management teams.
+
+6. **Transaction analytics** – detailed reporting by individual store, region, business, payment provider and reporting period.
+
+7. **Reconciliation and reporting** – tools to support transaction matching, financial reporting and operational oversight.
+
+8. **Commercial fee management** – configurable transaction-related fee calculations, reporting and invoicing.
+
+9. **Secure API infrastructure** – secure communication between Valmont, banks, payment providers and POS systems.
+
+10. **Enterprise security** – access permissions, encryption, audit trails, monitoring and appropriate financial-services security controls.
+
+### Technical Requirements
+
+We require a developer who can design a scalable architecture supporting:
+
+- Multiple banking and payment-provider integrations.
+- Large transaction volumes.
+- Multi-tenant enterprise infrastructure.
+- Cloud-based deployment.
+- Secure API connectivity.
+- Real-time transaction data processing.
+- Web-based administration and reporting dashboards.
+- Future mobile application capability.
+- High availability, performance and disaster recovery.
+
+The system must be designed to accommodate future integrations without requiring the entire platform to be rebuilt for each new bank or payment provider.
+
+### Important Business Model
+
+Valmont is not initially seeking to become a bank, hold merchant funds or replace existing acquiring infrastructure.
+
+Our objective is to develop the software and integration technology that banks and their merchant customers could potentially use through approved commercial partnerships.
+
+The platform should support existing banking and payment arrangements while providing a unified transaction-management and reporting experience.
+
+### What We Expect From Developers
+
+We are inviting experienced developers and software development companies to submit a proposal outlining:
+
+1. Their recommended technical architecture.
+2. Their proposed development technologies.
+3. Their experience building banking, fintech or enterprise payment platforms.
+4. Examples of comparable platforms they have developed.
+5. Their approach to integrating multiple banks and payment providers.
+6. Estimated development costs.
+7. Development stages and delivery timelines.
+8. Ongoing maintenance, hosting and support costs.
+
+We are particularly interested in developers with proven experience in fintech, payment gateways, banking APIs, enterprise software and large-scale transaction-management systems.
+
+### Long-Term Opportunity
+
+Valmont is being developed with a long-term enterprise vision.
+
+We are looking for a capable technical partner who can help establish the initial platform and potentially remain involved as the business expands its banking and payment-provider partnerships.
+
+**We are looking for more than a website or basic dashboard. We want to build a serious enterprise payment technology platform capable of supporting major Australian banking institutions and their merchant networks.**</description></item>
 <item><title>Webinar Automation and Content Management</title><link>https://www.freelancer.com/projects/web-design/Webinar-Automation-Content-Management</link><guid isPermaLink="false">freelancer:40862049</guid><pubDate>Fri, 11 Dec 2026 18:50:55 GMT</pubDate><description>15-25 USD/hr | I need an end-to-end webinar experience set up and managed for a future client using Go To Webinar. The experience will include a live webinar with an on-demand recording, with all required content and event details provided.
 
 The initial priority is setting up registration, email/text reminders, the webinar page, and the live event setup. I also need the automated registration, reminder, and follow-up email journeys configured within the platform.
