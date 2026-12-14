@@ -3,6 +3,16 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build XLElectricsigns.com Fast</title><link>https://www.freelancer.com/projects/web-design/Build-XLElectricsigns-com-Fast</link><guid isPermaLink="false">freelancer:40865241</guid><pubDate>Mon, 14 Dec 2026 02:59:08 GMT</pubDate><description>30-250 USD | I need a professional website for XLElectricsigns.com within 36 hours. The business provides LED window display sign installation for storefronts across the New York/New Jersey area.
+
+The website should clearly explain our services and build trust in the company, with messaging aimed at retail stores, shopping centers, restaurants, bars, and nightlife venues. It should present the value of LED display signage for storefront visibility while making it easy for potential commercial customers to understand what we do and get in touch.
+
+Please create a clean, modern, mobile-friendly site with a polished design suitable for an electrical contractor serving commercial businesses. The completed website should be ready to launch on XLElectricsigns.com.
+
+I need a few picures of LED displays in store front windows</description></item>
+<item><title>Build AI Customer Support Chatbot</title><link>https://www.freelancer.com/projects/ai-chatbot-development/Build-Customer-Support-Chatbot</link><guid isPermaLink="false">freelancer:40865239</guid><pubDate>Mon, 14 Dec 2026 02:58:46 GMT</pubDate><description>250-750 USD | I need an AI-powered chatbot designed and deployed to automate customer support while providing responsive, user-friendly conversations. The chatbot should use natural language processing and machine learning to understand customer queries and deliver accurate, helpful responses.
+
+It will need to integrate smoothly with my existing customer service platforms and support seamless handoffs or interactions within the current support workflow. I expect a reliable, scalable implementation with a clear deployment process and documentation for managing and maintaining the chatbot.</description></item>
 <item><title>Wix website build out. SEO and GEO focused pages</title><link>https://www.freelancer.com/projects/wix/Wix-website-build-out-SEO</link><guid isPermaLink="false">freelancer:40865171</guid><pubDate>Mon, 14 Dec 2026 02:11:40 GMT</pubDate><description>50+ USD/hr | Summary
 We are a licensed general contractor and custom homebuilding company serving Northwest Georgia. We are looking for an experienced Wix developer and SEO specialist to improve, expand and optimize our existing website, Paez Land Management.
 
@@ -785,64 +795,6 @@ The initial priority is setting up registration, email/text reminders, the webin
 The work will extend to landing page creation, content management, and ongoing maintenance of a content hub on the client’s website. You should also be able to pull and organize webinar platform reports to support personalization strategy and follow-up activity.
 
 I need someone who can independently own both the technical execution and creative experience, with strong marketing automation expertise alongside content development and/or web design skills.</description></item>
-<item><title>Build and Manage Solar Shopify Store</title><link>https://www.freelancer.com/projects/ecommerce/Build-Manage-Solar-Shopify-Store</link><guid isPermaLink="false">freelancer:40861964</guid><pubDate>Fri, 11 Dec 2026 17:34:21 GMT</pubDate><description>250-750 USD | I need a Shopify account set up for a new solar company, along with a clean, basic e-commerce website built to sell solar products online.
-
-The store will include:
-- Solar panels and complete kits
-- Batteries and power storage
-- Inverters, chargers, and accessories
-
-I already have product details and photos ready for all products. Please configure the Shopify store, add and organize the products, create essential pages, and ensure the website is easy to navigate and ready for customers to purchase online.
-
-After launch, I also need ongoing Shopify and website management to keep the store updated and running smoothly.</description></item>
-<item><title>Build UAE Peppol E-Invoicing Platform</title><link>https://www.freelancer.com/projects/dot-net/Build-UAE-Peppol-Invoicing-Platform</link><guid isPermaLink="false">freelancer:40861649</guid><pubDate>Fri, 11 Dec 2026 13:26:38 GMT</pubDate><description>5000-10000 USD | Title:
-UAE E-Invoicing Platform (Peppol / PINT AE) – Seeking Experienced E-Invoicing Partner or Development Team (India/UAE)
-
-Overview:
-We are a Dubai-based company building a UAE e-invoicing platform for the national e-invoicing mandate (mandatory go-live from 1 January 2027 for large businesses and 1 July 2027 for all others).
-
-The platform will issue, validate, exchange and report e-invoices under the UAE Peppol-based model. We are looking for an individual, agency or company with proven e-invoicing experience in India (GST IRP / e-invoice) and/or the UAE, to work with us as a development partner or long-term technology partner.
-
-Scope of Work:
-1. Invoice data model and mapping to the UAE PINT AE (UBL 2.1 XML) schema, as set out in the MoF mandatory fields document
-2. Validation engine for mandatory fields, VAT logic, credit notes and self-billing scenarios
-3. Peppol Access Point integration (sending, receiving, status tracking, error handling)
-4. Tax data reporting to the FTA
-5. Customer onboarding flow (TRN, Peppol participant ID registration)
-6. Admin dashboard: invoice log, rejections, re-submission and reporting
-7. Connectors for common accounting systems (Tally, Zoho Books, QuickBooks, Excel/CSV upload)
-8. UAE data hosting, information security and audit logging
-9. Documentation and handover
-
-Required Experience:
-- At least 2 years of live, production e-invoicing work (India GST e-invoice, Peppol, ZATCA or similar CTC systems)
-- Bidders must provide proof of at least two live, production e-invoicing projects they have delivered, including the country, client type, and volume handled.
-- Hands-on UBL / XML schema mapping and validation
-- Integration with e-invoicing networks, GSPs or Peppol Access Points
-- Familiarity with the UAE PINT AE specification is a strong advantage
-- Peppol Access Point operation or OpenPeppol membership is a strong advantage
-- Experience with cloud deployment (AWS / Azure, preferably UAE region)
-
-Additional Requirements:
-Preference for partners with an existing, live e-invoicing product (India GST / Peppol / ZATCA) that can be white-labelled and adapted for UAE PINT AE, rather than a build from scratch. Shortlisted bidders must give a live demo of their production system and at least one client reference. Bidders must state whether they are a GSP, Peppol Access Point or software vendor, with registration or certificate details. Payment will be milestone-based, with source code and documentation delivered at each milestone, and full IP and source code transfer on completion. Bidders should quote separately for (a) Phase 1 MVP at a fixed price and (b) a monthly maintenance retainer after go-live. Production hosting must be in a UAE data centre. Budget is flexible for the right proven partner.
-
-Engagement Options (open to discussion):
-- Fixed-price project build
-- Dedicated team on monthly retainer
-
-What to Include in Your Proposal:
-1. E-invoicing projects you have delivered (country, client type, volume handled)
-2. Whether you are a GSP, ASP, Peppol Access Point or software vendor, and since when
-3. Your understanding of the UAE 5-corner model and PINT AE
-4. Proposed tech stack and team size
-5. Estimated timeline and cost for an MVP (Phase 1: items 1–5 above)
-6. Which engagement option you prefer
-
-Budget: $5,000 - $10,000 USD (flexible for the right proven partner)
-Timeline: MVP within [__] weeks, live before Q2 2027
-Location: Remote (India / UAE preferred); UAE time-zone overlap required
-
-Skills: E-Invoicing, Peppol, UBL XML, GST E-Invoice, ZATCA, API Integration, Node.js / Python / .NET, AWS, Tax Technology</description></item>
 <item><title>Fix WordPress Site Functionality Issues</title><link>https://www.freelancer.com/projects/website-development/Fix-WordPress-Site-Functionality-Issues</link><guid isPermaLink="false">freelancer:40861653</guid><pubDate>Fri, 11 Dec 2026 13:24:11 GMT</pubDate><description>25-50 USD/hr | I have lots of issues on my Wordpress site that I need help fixing.</description></item>
 <item><title>Boost Whole-Site PageSpeed Scores</title><link>https://www.freelancer.com/projects/google-pagespeed-insights/Boost-Whole-Site-PageSpeed-Scores</link><guid isPermaLink="false">freelancer:40861447</guid><pubDate>Fri, 11 Dec 2026 10:19:44 GMT</pubDate><description>15-25 USD/hr | I need to improve Google PageSpeed Insights scores across my whole website, with equal attention to both mobile and desktop performance.
 
