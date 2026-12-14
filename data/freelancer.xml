@@ -3,6 +3,54 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds</title><link>https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build</link><guid isPermaLink="false">freelancer:40865025</guid><pubDate>Sun, 13 Dec 2026 23:59:53 GMT</pubDate><description>25-50 USD/hr | Summary
+We're looking for someone who knows Lovable, Claude, and WordPress well and as well theme editor limitations. You'll set up a clean, repeatable workflow so that:
+
+- New builds in Lovable get exported or synced (via GitHub or another method)
+- Claude (Claude Code or the Claude app) is used to review, clean up, and convert the build into WordPress-ready code: a theme template, custom blocks, a plugin, or [Elementor / Gutenberg / our page builder]
+- The result is deployed to our WordPress site without breaking the design, speed, SEO, or existing pages
+
+- You'll also deploy our first few builds, document the process, and train our team so we can do it ourselves going forward.
+
+Responsibilities
+
+- Review our current Lovable projects and WordPress setup (theme, page builder, hosting, plugins)
+- Recommend the best approach for each type of build: converting React/Tailwind components to native - WordPress, embedding as a standalone app, or building a custom plugin
+- Set up the Lovable → GitHub → Claude workflow, including prompts, project instructions, or Claude skills that make conversions consistent
+- Convert and deploy [X] existing Lovable builds to the live site
+- Make sure pages are mobile-responsive, fast, and SEO-friendly (meta tags, schema, clean URLs), and that forms and tracking still work (GA4, call tracking, Google Ads conversions)
+- Set up a staging site so changes can be tested before going live
+- Write a simple step-by-step guide (or record a Loom video) our team can follow
+- Optional: ongoing support for future builds
+
+Requirements
+
+- Hands-on experience with Lovable, including GitHub sync and exporting projects
+- Strong experience using Claude for coding and development (Claude Code preferred)
+- Solid WordPress development skills: custom themes, blocks, plugins, PHP, and deployment
+- Comfortable with React, Tailwind, and moving modern front-end code into WordPress
+- Experience with Git, staging environments, and safe deployments
+- Clear communication and good documentation habits
+
+Nice to have
+
+- Experience with Supabase or other back ends that Lovable connects to
+- Experience with [Elementor / Divi / Gutenberg / our page builder]
+- Background working on websites for local service or multi-location businesses
+- Knowledge of Core Web Vitals and technical SEO
+
+Engagement
+
+- Phase 1 (hourly): set up the workflow, deploy [X] builds, and deliver documentation and training
+- Phase 2 (optional, hourly or retainer): ongoing deployments as we build new features
+
+To apply, please include:
+
+- An example of something you built in Lovable (or a similar AI builder) and moved to WordPress or another production site
+- How you use Claude in your development work
+- How you'd decide whether a Lovable build should be converted to native WordPress or embedded
+- Your estimated timeline and price for Phase 1
+- Start your proposal with the word "PISTON" so we know you read this post</description></item>
 <item><title>Senior MCP and Agentic Commerce Developer (Claude, ChatGPT, Gemini)</title><link>https://www.freelancer.com/projects/ai-chatbot-development/Senior-MCP-Agentic-Commerce-Developer</link><guid isPermaLink="false">freelancer:40864963</guid><pubDate>Sun, 13 Dec 2026 23:04:30 GMT</pubDate><description>15-80 USD/hr | Summary
 We're an early-stage startup building a commerce product that lives inside AI assistants. People will search, compare and buy through a connector in Claude and ChatGPT, then Gemini, with interactive cards in the chat and a fast checkout on our own site. Product details are shared after an NDA.
 
