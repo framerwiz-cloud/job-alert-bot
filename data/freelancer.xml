@@ -3,6 +3,16 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Customer Database Website Development</title><link>https://www.freelancer.com/projects/web-development/Customer-Database-Website-Development</link><guid isPermaLink="false">freelancer:40865524</guid><pubDate>Mon, 14 Dec 2026 06:54:32 GMT</pubDate><description>250-750 USD | I need a website with a secure database that helps me store and manage customer information, present products or services with searchable details, and allow users to submit and track requests or bookings.
+
+The site should include separate access levels for:
+- Administrator who manages all data and users
+- Staff members who update selected information
+- Customers who create accounts and view their own details
+
+Customers should be able to manage their profile and contact details, bookings or service requests, and orders and payment history through their account dashboard.
+
+Please build a clear, responsive, user-friendly system with secure authentication and an admin area for managing records, users, products or services, requests, bookings, and customer activity.</description></item>
 <item><title>Long-Term Full Stack PHP Development -- 2</title><link>https://www.freelancer.com/projects/php/Long-Term-Full-Stack-PHP-40865493</link><guid isPermaLink="false">freelancer:40865493</guid><pubDate>Mon, 14 Dec 2026 06:33:43 GMT</pubDate><description>2-8 USD/hr | I need ongoing support with full stack PHP development for long-term work. The scope will include building and maintaining website functionality, handling both front-end and back-end development, and delivering clean, reliable code as requirements arise.
 
 Please be comfortable working independently, communicating progress clearly, troubleshooting issues, and supporting ongoing updates and improvements across the project.</description></item>
@@ -797,35 +807,6 @@ I'm looking for someone who can work efficiently with the existing codebase and 
 Please provide your estimated cost, timeline and relevant experience.
 
 There is also potential for ongoing work as the platform grows.</description></item>
-<item><title>Small custom web app (MVP): user login, one core feature + admin dashboard</title><link>https://www.freelancer.com/projects/php/Small-custom-web-app-MVP</link><guid isPermaLink="false">freelancer:40862206</guid><pubDate>Fri, 11 Dec 2026 21:26:07 GMT</pubDate><description>250-750 CAD | I'm looking for a developer to build a small, focused first version (MVP) of a custom web app. The scope is deliberately kept tight to fit the budget; more features will follow later as separate paid milestones for the right person.
-
-SCOPE (version 1)
-1. User accounts: sign up, log in, log out, and password reset by email.
-2. One core feature: logged-in users can create, view, edit and delete their own records through a simple form (e.g. requests/bookings/entries; I will confirm the exact fields with the hired developer, roughly 5 to 10 fields).
-3. Admin dashboard: an admin login that lists all users and all records, with search/filter and the ability to edit or delete them.
-4. Clean, simple, mobile-responsive design (a light template or framework is fine).
-5. Deployment to my hosting/domain (or a recommended low-cost host), with setup notes.
-
-Any stack is fine (e.g. Laravel/PHP, Node, or a well-justified low-code option) as long as I own the code and can host it myself.
-
-DONE MEANS (acceptance criteria)
-- The app is live on my domain over HTTPS.
-- A new user can sign up, log in, reset their password via email and log out.
-- A user can create, edit and delete their own records and cannot see other users' records.
-- The admin can see, search, edit and delete all users and records.
-- All pages work on current Chrome, Safari and Firefox, and on a phone screen.
-- Full source code is delivered (Git repository or zip), plus a short README covering setup, deployment and how to create an admin user.
-- 14 days of bug fixes after delivery.
-
-TIMELINE
-About 4 weeks from award. Please split payment into milestones (e.g. accounts + core feature, then admin + deployment).
-
-IN YOUR BID, PLEASE INCLUDE
-- 1 or 2 links to similar web apps you have built (with logins/dashboards).
-- The stack you would use and why.
-- Your fixed price and a milestone breakdown for the scope above.
-
-Sent from Freelancer Connector for Claude</description></item>
 <item><title>Webinar Automation and Content Management</title><link>https://www.freelancer.com/projects/web-design/Webinar-Automation-Content-Management</link><guid isPermaLink="false">freelancer:40862049</guid><pubDate>Fri, 11 Dec 2026 18:50:55 GMT</pubDate><description>15-25 USD/hr | I need an end-to-end webinar experience set up and managed for a future client using Go To Webinar. The experience will include a live webinar with an on-demand recording, with all required content and event details provided.
 
 The initial priority is setting up registration, email/text reminders, the webinar page, and the live event setup. I also need the automated registration, reminder, and follow-up email journeys configured within the platform.
