@@ -3,18 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Install Website and Secure Registration</title><link>https://www.freelancer.com/projects/web-development/Install-Website-Secure-Registration</link><guid isPermaLink="false">freelancer:40872002</guid><pubDate>Thu, 17 Dec 2026 17:04:33 GMT</pubDate><description>30-250 USD | New Project Muslim-marriages.com and Muslim-marriages.co.uk
-
-1.	Install and customise Sweetdate them WP onto Muslim-marriages.co.uk but not database or registration. Just the static website. Registration and search page options to be directed to Muslim-marriages.com
-2.	For Muslim-marriages.com, a redesign of the form https://www.muslim-marriages.com/registration/ to include the following: 
-•	Removal of the Captcha and replacement with the free version of Cloudflare Turnstile with recommended plugin: Simple CAPTCHA with Cloudflare Turnstile for protection against Script and Spam attacks.  Changing of the form into 2 parts: First part to require email verification and then second part to include the rest of the website. More tips on this available from: https://chatgpt.com/share/6b241493-2cc0-83eb-8726-4b56bcd5d531 
-•	All fields and sections of the form to remain the same but the Birth Year  option in the Date of Birth option to automatically change and allow people born after 1998 to also add their date
-3.	Removal of email address from website and Tel: 0161 505 0607
-4.	Update of Copyright 2020 to Copyright 2027 at bottom of page
-5.	Add logo to Website Tab
-
-Looking for a competent Web Developer with experience in Word Press
-Budget $85</description></item>
 <item><title>Elementor Image Updates on 60 Pages + Finish 5 Pages to Wireframe</title><link>https://www.freelancer.com/projects/web-design/Themed-Landing-Pages-Development</link><guid isPermaLink="false">freelancer:40860421</guid><pubDate>Thu, 17 Dec 2026 14:34:28 GMT</pubDate><description>750-1500 CAD | SCOPE UPDATE (December 17): the project is now image, logo and section updates on 60 existing pages, plus finishing 5 partly built pages to match their wireframes. Please confirm or revise your bid using the format below.
 
 ABOUT THE PROJECT
@@ -594,6 +582,20 @@ We’d love to find someone we can keep working with as the product grows.</desc
 <item><title>Create Shopify Beauty Product Listing</title><link>https://www.freelancer.com/projects/product-photography/Create-Shopify-Beauty-Product-Listing</link><guid isPermaLink="false">freelancer:40866423</guid><pubDate>Mon, 14 Dec 2026 17:52:55 GMT</pubDate><description>250-750 USD | I need a complete Shopify product listing created for a beauty, health, or personal care item. I need help preparing both the product photos and product details, including the product title, description, and key features.
 
 Please create clear, appealing listing content suited to the product and prepare the images so they are ready to upload to Shopify. The final deliverable should be a polished, publish-ready product listing with optimized photos and complete product information.</description></item>
+<item><title>E-commerce Storefront UX Redesign</title><link>https://www.freelancer.com/projects/figma/commerce-Storefront-Redesign</link><guid isPermaLink="false">freelancer:40866378</guid><pubDate>Mon, 14 Dec 2026 17:26:38 GMT</pubDate><description>250-750 USD | I need a full Figma redesign for my existing home and lifestyle e-commerce storefront, with the primary goal of increasing sales and checkout completion. The experience should feel modern, minimalist, mobile-first, and optimized to help shoppers move confidently from product discovery through purchase.
+
+Please redesign the following core screens for both desktop and mobile:
+- Homepage
+- Collection/Category page with filters
+- Product Detail Page (PDP)
+- Slide-out cart drawer
+- Checkout flow
+
+The redesign should address key friction points across the shopping journey, especially finding and filtering products, understanding product details and options, and completing the cart and checkout process.
+
+I also need a clean, reusable Figma component library/UI Kit built with Auto Layout, along with an interactive clickable prototype that demonstrates the main shopping flow from browsing through checkout.
+
+Please share links to relevant e-commerce Figma projects with your application.</description></item>
 <item><title>Entry-Level Remote Marketing Assistant (Freelance)</title><link>https://www.freelancer.com/projects/digital-marketing/Entry-Level-Remote-Marketing-Assistant</link><guid isPermaLink="false">freelancer:40864909</guid><pubDate>Mon, 14 Dec 2026 12:29:13 GMT</pubDate><description>15-25 USD/hr | LuckY You (luckyouclub.com) is looking for an entry-level Remote Marketing Assistant on a freelance/contract basis to support our website and online business growth.
 
 Responsibilities:
