@@ -3,6 +3,73 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build NCLEX Exam Prep Platform</title><link>https://www.freelancer.com/projects/web-development/Build-NCLEX-Exam-Prep-Platform</link><guid isPermaLink="false">freelancer:40871327</guid><pubDate>Thu, 17 Dec 2026 10:07:44 GMT</pubDate><description>250-750 AUD | Request for Quotation
+NCLEX-RN/PN Online Practice Platform
+From: Bibek Date: 17 December 2026 Quotes due: ____________
+1. About the project
+I am building a low-cost online NCLEX-RN/PN exam-prep platform. A working HTML prototype and all the content
+(question bank, case studies, flashcards, study notes) already exist. I need a developer to turn it into a secure, live
+web app. Page 2 describes what the prototype already does.
+2. Scope of work
+• Convert the existing prototype into a responsive web app that works well on iPhone and desktop
+• Student accounts: sign-up, login, password reset
+• Practice question bank (5,000+ items) with filters, timed and tutor modes
+• Computer Adaptive Test (CAT) simulation with a score report
+• Progress dashboard, mistake review and flashcards
+• Subscription payments (Stripe or similar, AUD)
+• Admin panel to add or edit questions
+• Real database, hosting setup, basic security and backups
+• Faster loading: the question bank should load on demand, not in full on every visit
+3. What I need in your quote
+1. Total fixed price, or hourly rate with estimated hours
+2. Cost breakdown by feature or milestone
+3. Timeline and milestones
+4. Proposed tech stack and hosting, with monthly running costs
+5. Post-launch support and maintenance price
+6. 2 to 3 similar projects you have built (links)
+7. Payment terms
+4. Terms
+• All code, designs and content remain my property, with full source code handed over
+• You agree to keep the content and project details confidential
+• Payment by milestones, each paid after it is approved
+5. Contact
+Email / phone: ______________________________ Please send any questions before: ____________
+
+Appendix: What already exists
+Existing prototype: MyScore Academy · NCLEX-RN Clinical Studio
+A working single-page web app (HTML/JavaScript, about 1.2 MB, with JSON data files). It has no user accounts or
+payments yet.
+Home and planning
+• Nurses’ Station dashboard with a “Start My Shift” daily session, exam countdown, study plan, streak calendar and
+Clinical Passport badges
+• Global search across medicines, lab values, diseases, questions and tools
+• Light and dark themes, phone and desktop layouts
+Question practice
+• 5,000+ questions, including NGN item types (SATA, matrix, bow-tie, hotspot, drag-and-drop), each with a full
+rationale
+• 50 NGN unfolding case studies and 200 ward simulation cases
+• Tutor and timed modes, strike-out, built-in calculator, lab values pop-up
+• Question of the Day, a 60-Second Challenge and a Code Blue challenge
+Exam centre
+• Full CAT exam simulation (85 to 150 items, 5 hours, pass/fail estimate)
+• 6 readiness assessments, a 60-question diagnostic and an exam-day mode with an NCLEX-style screen
+Clinical tools (about 4,500 graded exercises)
+• Dosage calculator plus 1,000 dosage drills, ABG trainer (400), ECG strip trainer (200)
+• Lab values (150), pharmacology (300) and disease comparison (100) explorers, each with graded questions
+• CTG, clinical scales (GCS, Apgar, Braden, Morse, FLACC), infection control, IV fluids, insulin, oxygen, triage and
+paediatric growth
+• An “Australian practice” tag marking items where Australian practice differs from what the NCLEX tests
+Learning and review
+• 1,000 flashcards with spaced review, notebook, 12 review chapters, 11 cheat sheets, 23 visual notes and a
+passing-tips guide
+• Mistake journal with reasons for each error, a performance report by client need, and clinical judgement scores for
+each NCJMM step
+• AI tutor (sample only) and a “Report a problem” button under every rationale
+Still needed (the developer’s job)
+• User accounts, subscriptions and payments, an admin panel for editing questions, a real database and hosting
+• Faster loading: the 5.7 MB question bank currently loads in full on every visit
+Content note: all content is AI-drafted and is going through registered nurse review before launch. The developer is
+not responsible for clinical content.</description></item>
 <item><title>Fix Homepage Mobile Layout</title><link>https://www.freelancer.com/projects/web-design/Fix-Homepage-Mobile-Layout</link><guid isPermaLink="false">freelancer:40871194</guid><pubDate>Thu, 17 Dec 2026 08:42:23 GMT</pubDate><description>30-250 AUD | I have built a website on squarespace but the mobile layout doesn’t properly sync with the images and text. I’ve tried to fix it myself but figured it’d be better letting someone more qualified fix it. It's just the homepage. www.wallux.com.au. Looking to pay around $50-70 because it's only shifting/adjusting some images/text around - probably less than 30 minutes of work for someone who knows what they're doing.
 
 Please keep the existing desktop design and make everything responsive so it fits the screen cleanly on mobile without breaking the visual layout. The final result should display text, sections, images, and spacing properly across common phone screen sizes.</description></item>
@@ -524,11 +591,6 @@ Bids that don't start with WASSER or look copy-pasted will be skipped.</descript
 You will maintain and troubleshoot WordPress core, themes and plugins, while keeping websites secure, backed up and performing well. You should also be comfortable resolving issues with forms, payments and other website functions.
 
 The work may include diagnosing technical problems, applying safe updates, fixing compatibility issues, improving website speed, and ensuring each site remains stable and functional after changes.</description></item>
-<item><title>Build AI E-Commerce Platform</title><link>https://www.freelancer.com/projects/ai-app-development/Build-Commerce-Platform</link><guid isPermaLink="false">freelancer:40865897</guid><pubDate>Mon, 14 Dec 2026 11:48:28 GMT</pubDate><description>250-750 USD | I need a complete AI-powered e-commerce platform developed with a modern, scalable user experience for both customers and administrators. The platform should support core online store functionality, including product management, browsing, secure ordering, payments, and order handling.
-
-Please build a responsive solution that is reliable across desktop and mobile devices, with a clean interface and an admin area for managing products, inventory, customers, and orders. AI functionality should be integrated in a practical way that enhances the shopping experience and can be expanded as the platform grows.
-
-I expect a production-ready platform with clean code, appropriate security measures, testing, and clear setup or deployment documentation.</description></item>
 <item><title>Long-Term Full Stack PHP Development</title><link>https://www.freelancer.com/projects/full-stack-development/Long-Term-Full-Stack-PHP</link><guid isPermaLink="false">freelancer:40865449</guid><pubDate>Mon, 14 Dec 2026 06:02:38 GMT</pubDate><description>15-25 USD/hr | I need ongoing support with full stack PHP development for long-term work. The scope will include building and maintaining website functionality, handling both front-end and back-end development, and delivering clean, reliable code as requirements arise.
 
 Please be comfortable working independently, communicating progress clearly, troubleshooting issues, and supporting ongoing updates and improvements across the project.</description></item>
