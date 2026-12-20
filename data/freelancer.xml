@@ -799,36 +799,6 @@ To apply, please include:
 - How you'd decide whether a Lovable build should be converted to native WordPress or embedded
 - Your estimated timeline and price for Phase 1
 - Start your proposal with the word "PISTON" so we know you read this post</description></item>
-<item><title>Senior MCP and Agentic Commerce Developer (Claude, ChatGPT, Gemini)</title><link>https://www.freelancer.com/projects/ai-chatbot-development/Senior-MCP-Agentic-Commerce-Developer</link><guid isPermaLink="false">freelancer:40864963</guid><pubDate>Sun, 13 Dec 2026 23:04:30 GMT</pubDate><description>15-80 USD/hr | Summary
-We're an early-stage startup building a commerce product that lives inside AI assistants. People will search, compare and buy through a connector in Claude and ChatGPT, then Gemini, with interactive cards in the chat and a fast checkout on our own site. Product details are shared after an NDA.
-
-A developer is building a v1 proof of concept. We're hiring the permanent leader who will be senior developer who has already shipped in this new world of AI connectors and agentic commerce, and who can teach our team as we go. You'll get a full knowledge handoff from our current developer and work alongside them.
-
-What you'll work on
-- A remote MCP server (search, compare, start checkout) that runs in Claude and ChatGPT, then Gemini
-- Interactive cards inside the chat (MCP Apps / OpenAI Apps SDK), with a plain-text fallback
-- Checkout on our own site: Stripe Payment Element with Apple Pay, Google Pay and Link, authorize then capture, order emails
-- Third-party supplier APIs behind a clean adapter layer
-- Order status, a magic-link account and an orders page
-- Getting listed: Anthropic's connector directory, ChatGPT's app directory and Google's connected apps preview, including their commerce and payment rules
-
-What we need from you
-- You've shipped at least one remote MCP server that real people use (Claude, ChatGPT or another client), ideally with OAuth
-- Hands-on with MCP Apps or OpenAI's Apps SDK for in-chat UI
-- Strong TypeScript and Node, serverless hosting (Cloudflare Workers, Vercel or similar)
-- Real Stripe payments work: manual capture, webhooks, refunds, wallets
-- You follow agentic checkout standards (OpenAI and Stripe's Agentic Commerce Protocol, Google's Universal Commerce Protocol, AP2) and can tell us which ones matter for us
-- You explain your choices in plain English and like teaching. We want to understand what we're building.
-
-Nice to have: marketplace or booking products; a directory submission you've been through; security review of payment code.
-
-How we'll hire (this week)
-1. Answer the screening questions. Short, specific answers beat long ones.
-2. 30-minute video call with the shortlist.
-3. A small paid test, about 3 to 4 hours, paid in full whatever we decide.
-4. Offer, NDA, IP agreement, and start.
-
-To apply, start your proposal with the word "connector" so we know you read this, and link to an MCP server or AI app you built.</description></item>
 <item><title>Full-Service Amazon Store Management</title><link>https://www.freelancer.com/projects/ecommerce/Full-Service-Amazon-Store-Management</link><guid isPermaLink="false">freelancer:38906699</guid><pubDate>Wed, 18 Dec 2024 21:31:45 GMT</pubDate><description>8-15 USD/hr | We're launching an Amazon store and need a comprehensive, end-to-end management service. We need you to build out the store design per our concepts. And then expert marketing to drive visibility and sales. Mainly clothing, accessories, home &amp; living items. 
 
 Requirements:
