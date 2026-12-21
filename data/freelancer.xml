@@ -743,61 +743,6 @@ I have started the setup but need someone who can complete it efficiently and ma
 The solution should use our existing internal knowledge sources to provide accurate, relevant answers during customer conversations. It should be designed to improve customer support and staff questions first, with a clear focus on making internal information easy to retrieve when handling website chat enquiries.
 
 Please outline how you would connect the AI to our knowledge base, manage access to internal information, and ensure responses are reliable and easy for staff to verify.</description></item>
-<item><title>Integrating a payment gateway into existing ERP using agentic AI technology</title><link>https://www.freelancer.com/projects/ai-integration/Integrating-payment-gateway-into</link><guid isPermaLink="false">freelancer:40865029</guid><pubDate>Mon, 14 Dec 2026 00:03:12 GMT</pubDate><description>25-50 USD/hr | I need a technology development partner to design and build a proprietary, scalable integration platform connecting our payment gateway with ERP environments such as SAP, Oracle NetSuite, Microsoft Dynamics, Sage, Acumatica, and other business operating systems.
-
-The platform should use agentic AI to simplify merchant onboarding, automate data mapping, streamline payment integrations, improve reconciliation, and help reduce the cost of credit card acceptance.
-
-The work will involve defining the agentic AI platform architecture, creating universal ERP and payment gateway connectivity, and building secure multi-tenant cloud infrastructure with strong payment security and PCI compliance considerations. I also want to develop a proof of concept and MVP that can validate the approach and provide a foundation for future expansion.
-
-This may develop into a strategic, long-term technology partnership, so I value a practical architecture, clear development roadmap, and scalable approach to integrations, automation, security, and merchant experience.</description></item>
-<item><title>Lovable + Claude + WordPress Expert: Build a Repeatable Workflow to Deploy Lovable Builds</title><link>https://www.freelancer.com/projects/git/Lovable-Claude-WordPress-Expert-Build</link><guid isPermaLink="false">freelancer:40865025</guid><pubDate>Sun, 13 Dec 2026 23:59:53 GMT</pubDate><description>25-50 USD/hr | Summary
-We're looking for someone who knows Lovable, Claude, and WordPress well and as well theme editor limitations. You'll set up a clean, repeatable workflow so that:
-
-- New builds in Lovable get exported or synced (via GitHub or another method)
-- Claude (Claude Code or the Claude app) is used to review, clean up, and convert the build into WordPress-ready code: a theme template, custom blocks, a plugin, or [Elementor / Gutenberg / our page builder]
-- The result is deployed to our WordPress site without breaking the design, speed, SEO, or existing pages
-
-- You'll also deploy our first few builds, document the process, and train our team so we can do it ourselves going forward.
-
-Responsibilities
-
-- Review our current Lovable projects and WordPress setup (theme, page builder, hosting, plugins)
-- Recommend the best approach for each type of build: converting React/Tailwind components to native - WordPress, embedding as a standalone app, or building a custom plugin
-- Set up the Lovable → GitHub → Claude workflow, including prompts, project instructions, or Claude skills that make conversions consistent
-- Convert and deploy [X] existing Lovable builds to the live site
-- Make sure pages are mobile-responsive, fast, and SEO-friendly (meta tags, schema, clean URLs), and that forms and tracking still work (GA4, call tracking, Google Ads conversions)
-- Set up a staging site so changes can be tested before going live
-- Write a simple step-by-step guide (or record a Loom video) our team can follow
-- Optional: ongoing support for future builds
-
-Requirements
-
-- Hands-on experience with Lovable, including GitHub sync and exporting projects
-- Strong experience using Claude for coding and development (Claude Code preferred)
-- Solid WordPress development skills: custom themes, blocks, plugins, PHP, and deployment
-- Comfortable with React, Tailwind, and moving modern front-end code into WordPress
-- Experience with Git, staging environments, and safe deployments
-- Clear communication and good documentation habits
-
-Nice to have
-
-- Experience with Supabase or other back ends that Lovable connects to
-- Experience with [Elementor / Divi / Gutenberg / our page builder]
-- Background working on websites for local service or multi-location businesses
-- Knowledge of Core Web Vitals and technical SEO
-
-Engagement
-
-- Phase 1 (hourly): set up the workflow, deploy [X] builds, and deliver documentation and training
-- Phase 2 (optional, hourly or retainer): ongoing deployments as we build new features
-
-To apply, please include:
-
-- An example of something you built in Lovable (or a similar AI builder) and moved to WordPress or another production site
-- How you use Claude in your development work
-- How you'd decide whether a Lovable build should be converted to native WordPress or embedded
-- Your estimated timeline and price for Phase 1
-- Start your proposal with the word "PISTON" so we know you read this post</description></item>
 <item><title>Full-Service Amazon Store Management</title><link>https://www.freelancer.com/projects/ecommerce/Full-Service-Amazon-Store-Management</link><guid isPermaLink="false">freelancer:38906699</guid><pubDate>Wed, 18 Dec 2024 21:31:45 GMT</pubDate><description>8-15 USD/hr | We're launching an Amazon store and need a comprehensive, end-to-end management service. We need you to build out the store design per our concepts. And then expert marketing to drive visibility and sales. Mainly clothing, accessories, home &amp; living items. 
 
 Requirements:
