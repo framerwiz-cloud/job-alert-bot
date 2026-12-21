@@ -3,6 +3,43 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build Custom Field Service Operating System</title><link>https://www.freelancer.com/projects/web-development/Build-Custom-Field-Service-Operating</link><guid isPermaLink="false">freelancer:40878258</guid><pubDate>Mon, 21 Dec 2026 21:52:28 GMT</pubDate><description>750-1500 USD | Custom business operating system for a lawn care, landscaping and snow removal company.
+
+We are a single company with residential and commercial customers, internal crews and independent subcontractors. We need a developer or firm to design, build and launch a custom, company-owned system. The first release must be live for the April 2027 lawn season. A detailed scope of work and functional specification (78 acceptance scenarios) are available to shortlisted bidders.
+
+WHAT WE NEED BUILT
+- Public website with instant, property-specific quotes: address entry, Deep Lawn API measurements, our own pricing engine, a service package builder and online checkout.
+- Customer portal: agreements, schedules, service photos, invoices and payments.
+- Admin CRM: customers, properties, pricing, agreements, scheduling, dispatch, billing and reporting.
+- Offline-capable mobile field app (PWA) for crews: daily jobs, checklists, before/after photos, time tracking, pesticide application records.
+- Subcontractor onboarding, compliance tracking and a private marketplace with sealed bidding, awards and agreed compensation.
+- Subcontractor invoicing and accounts payable.
+- Route-day scheduling with rain delay rules, and snow event operations.
+- Monthly customer billing and profitability reporting.
+
+REQUIRED INTEGRATIONS
+- Deep Lawn API for property measurements.
+- Stripe for all customer payments (saved cards and ACH, invoicing, webhooks).
+- Xero for accounting, subcontractor bills and bill pay, W-9 requests, TIN matching and 1099s.
+- Also: address autocomplete, maps and routing, weather data, email, SMS (Twilio or similar), bot protection and analytics.
+
+TECHNICAL EXPECTATIONS
+- You propose the stack; no platform is mandated. A relational database (PostgreSQL preferred) and TypeScript are preferred.
+- Access control enforced on the server or in the database for 15+ roles. Subcontractors never see customer prices; customers never see subcontractor pay.
+- Idempotent financial workflows: no duplicate charges, invoices or payments on retries.
+- Automated tests and CI on every push; separate dev, staging and production; versioned migrations.
+- All code in our GitHub repository and all accounts in our name. We own all work product.
+
+PLEASE INCLUDE IN YOUR PROPOSAL
+1. Proposed stack and hosting, with estimated monthly running costs.
+2. How you will handle access control, webhooks, background jobs, offline use and duplicate-free payments.
+3. Team members, roles and relevant experience (Stripe billing, role-based access, field service or marketplace systems).
+4. Fixed price or capped estimate per phase, and your hourly rate for changes.
+5. Timeline, and whether the spring launch scope can go live by April 2027.
+6. Your testing approach and how you will demonstrate acceptance scenarios.
+7. Warranty terms and an ongoing support rate.
+8. Two references and examples of similar work.
+9. Whether you use AI coding tools, and how you review and test their output.</description></item>
 <item><title>Virtual Assistant for Customer Engagement</title><link>https://www.freelancer.com/projects/customer-service/Virtual-Assistant-for-Customer-40878202</link><guid isPermaLink="false">freelancer:40878202</guid><pubDate>Mon, 21 Dec 2026 20:32:57 GMT</pubDate><description>2-8 USD/hr | Responsibilities:
 
 Create and schedule daily social media content using Canva, CapCut and AI tools.
@@ -579,9 +616,6 @@ Key improvements needed:
 I may also need occasional support with website graphics and marketing materials. Please share examples of presentation redesigns, especially work involving data-heavy or corporate slides.
 
 Ideal experience: PowerPoint, Google Slides, Keynote, visual storytelling, information design, branding, and infographic creation.</description></item>
-<item><title>Build Revenue-Share Booking Platform</title><link>https://www.freelancer.com/projects/web-development/Build-Revenue-Share-Booking-Platform</link><guid isPermaLink="false">freelancer:40873410</guid><pubDate>Fri, 18 Dec 2026 10:45:42 GMT</pubDate><description>1500-3000 GBP | I need a website or online platform that helps users manage bookings or appointments for services. The product should provide a clear, user-friendly booking experience and support the information management needed to run the platform effectively.
-
-I want to work under a revenue-sharing model rather than paying the full software development cost upfront. Please explain how you would approach the platform build, the technology you would recommend, and how you would structure a practical revenue-sharing partnership.</description></item>
 <item><title>Modern WordPress Business Website Design</title><link>https://www.freelancer.com/projects/web-design/Modern-WordPress-Business-Website-Design-40872447</link><guid isPermaLink="false">freelancer:40872447</guid><pubDate>Thu, 17 Dec 2026 21:48:34 GMT</pubDate><description>15-25 USD/hr | I need a professional WordPress website designed to showcase my business and services. The site should have a modern and clean look that presents my brand clearly and makes it easy for visitors to understand what I offer.
 
 Please include a well-organized Services and Prices section. The completed website should be responsive, visually polished, and easy for me to manage through WordPress.</description></item>
