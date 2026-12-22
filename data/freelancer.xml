@@ -3,6 +3,50 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build AI-Powered Cross-Platform App</title><link>https://www.freelancer.com/projects/react-native/Build-Powered-Cross-Platform-App</link><guid isPermaLink="false">freelancer:40879406</guid><pubDate>Tue, 22 Dec 2026 15:33:53 GMT</pubDate><description>3000-5000 USD | Senior React Native &amp; AI Team | Build and Launch a New iOS, Android and Web App
+
+Remote | Fixed price | Full development from scratch | 30 days of live support
+
+We are a UK-led business commissioning a new app. We provide the specification, design references, content, test scenarios and product decisions. Your team will create all application code, backend services, infrastructure and AI integrations. Price the entire build from design to live release and support. Shortlisted teams can review the full confidential scope under NDA before award.
+
+Every team member must have at least 5 years of relevant professional experience in their proposed role. We give greatest weight to proven delivery of comparable live products by the people who will do the work.
+
+WHAT YOU WILL DESIGN AND BUILD
+
+• Product architecture, user journeys, prototypes, a reusable design system, accessible UX/UI and clear UK English copy. Conduct two usability rounds with at least five representative users each.
+• iOS and Android apps using React Native, Expo/EAS and TypeScript, plus responsive React web. Own native debugging, state synchronisation, real-device performance and store publication.
+• Backend APIs, authentication, permissions, SQL databases, object storage, queues, webhooks and integrations. Propose a cloud architecture using Cloudflare, AWS or equivalent and justify running costs.
+• Production AI services. Select models and build retrieval (RAG), source checks, structured outputs, tool permissions, evaluation, privacy safeguards, monitoring and cost controls.
+• Secure networking, DNS, TLS, firewalls, automated deployment, separate environments, backups, tested recovery and rollback.
+
+AI coding tools are welcome. Named engineers must design, review, test and explain the code. AI-only builds will be rejected.
+
+QUALITY AND ACCOUNTABILITY
+
+Your team owns QA. Find, fix and independently retest defects without relying on management to identify problems or chase progress. Include automated, manual, security, accessibility, load and regression testing across all platforms.
+
+Set up client-controlled repositories and a shared tracker. Update tasks and bugs daily with owners, planned and actual dates, blockers, fix versions and retest evidence. Demonstrate working software weekly. Escalate risks immediately with a recovery plan. Obtain written approval before changing agreed requirements.
+
+PRICE AND DATE ALL SIX MILESTONES
+
+M1 Architecture, UX prototype, working starter builds and test plan.
+M2 Secure infrastructure and a working end-to-end journey on all platforms.
+M3 All agreed functionality integrated and tested by your team.
+M4 Client-appointed independent inspection, corrections and passed retest.
+M5 Both apps live in stores, web live and technical handover verified.
+M6 30 days of app, web and backend support from launch with defect closure.
+
+Most payment falls due at M4–M6 against accepted results. Fix and retest in-scope bugs reported through day 30 at no extra cost until resolved. Proposed delay charge of 1% of the fixed project fee per full seven calendar days of supplier-caused delay beyond the agreed M5 date. Extensions require written agreement.
+
+APPLY WITH ONE PDF ATTACHMENT
+
+1. Named team, dated technical CVs, roles, weekly hours, other commitments and cover.
+2. Two live products your team shipped, including a mobile app. Provide App Store, Google Play or equivalent links, personal contributions and a demonstration route.
+3. Proposed technologies by component, a build from scratch you delivered, measured AI results and a sample defect record. Answer the attached technical questions.
+4. Task plan with owners, dependencies, start date, dated milestones, firm launch date and support end date.
+5. One fixed total matching your platform bid, milestone prices, specialist costs, assumptions, exclusions and running costs. Confirm inspection and delay terms.
+
+Placeholder, discovery-only and “price later” bids will be rejected.</description></item>
 <item><title>Professional Fitness Membership Presentatio</title><link>https://www.freelancer.com/projects/website-design/Professional-Fitness-Membership</link><guid isPermaLink="false">freelancer:40879358</guid><pubDate>Tue, 22 Dec 2026 14:54:02 GMT</pubDate><description>250-750 USD | We are looking for a creative graphic designer to create a modern, attractive presentation introducing the memberships, training options and personal training services offered by NOVA PEAK FITNESS, a fitness studio focused on strength, functional fitness and sustainable progress.
 
 We already have the content prepared, including membership prices, training descriptions, personal training packages and studio benefits. I will provide this information in a document, so you can focus on creating a professional visual presentation rather than writing the content from scratch.
@@ -769,11 +813,6 @@ Ideal candidates should have experience in:
 - User-friendly navigation and responsive design
 
 Please provide samples of previous work related to political or organizational websites.</description></item>
-<item><title>Bilingual Chat Customer Support Assistant</title><link>https://www.freelancer.com/projects/virtual-assistant/Bilingual-Chat-Customer-Support</link><guid isPermaLink="false">freelancer:40874700</guid><pubDate>Sat, 19 Dec 2026 09:13:00 GMT</pubDate><description>250-750 GBP | I need reliable virtual assistance focused primarily on responding to customers through chat on our website or app.
-
-You will handle customer inquiries clearly, professionally, and promptly in both Japanese and English. Strong written communication, attention to detail, and the ability to provide helpful, accurate responses are essential.
-
-Experience with customer support chat tools, bilingual communication, and basic administrative support is welcome.</description></item>
 <item><title>On-Demand Presentation Design Support</title><link>https://www.freelancer.com/projects/marketing/Demand-Presentation-Design-Support</link><guid isPermaLink="false">freelancer:40873521</guid><pubDate>Fri, 18 Dec 2026 12:12:31 GMT</pubDate><description>36+ GBP/hr | I need a skilled marketing designer for ad hoc support improving existing slides and documents and creating digital and printed marketing materials.
 
 Key improvements needed:
