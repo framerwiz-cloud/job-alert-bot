@@ -17,6 +17,43 @@ Ideal Skills and Experience:
 - Prior experience in delivering similar projects on time and within budget.
 
 I look forward to your proposals.</description></item>
+<item><title>Build Custom Field Service Operating System</title><link>https://www.freelancer.com/projects/web-development/Build-Custom-Field-Service-Operating</link><guid isPermaLink="false">freelancer:40878258</guid><pubDate>Mon, 21 Dec 2026 21:52:28 GMT</pubDate><description>750-1500 USD | Custom business operating system for a lawn care, landscaping and snow removal company.
+
+We are a single company with residential and commercial customers, internal crews and independent subcontractors. We need a developer or firm to design, build and launch a custom, company-owned system. The first release must be live for the April 2027 lawn season. A detailed scope of work and functional specification (78 acceptance scenarios) are available to shortlisted bidders.
+
+WHAT WE NEED BUILT
+- Public website with instant, property-specific quotes: address entry, Deep Lawn API measurements, our own pricing engine, a service package builder and online checkout.
+- Customer portal: agreements, schedules, service photos, invoices and payments.
+- Admin CRM: customers, properties, pricing, agreements, scheduling, dispatch, billing and reporting.
+- Offline-capable mobile field app (PWA) for crews: daily jobs, checklists, before/after photos, time tracking, pesticide application records.
+- Subcontractor onboarding, compliance tracking and a private marketplace with sealed bidding, awards and agreed compensation.
+- Subcontractor invoicing and accounts payable.
+- Route-day scheduling with rain delay rules, and snow event operations.
+- Monthly customer billing and profitability reporting.
+
+REQUIRED INTEGRATIONS
+- Deep Lawn API for property measurements.
+- Stripe for all customer payments (saved cards and ACH, invoicing, webhooks).
+- Xero for accounting, subcontractor bills and bill pay, W-9 requests, TIN matching and 1099s.
+- Also: address autocomplete, maps and routing, weather data, email, SMS (Twilio or similar), bot protection and analytics.
+
+TECHNICAL EXPECTATIONS
+- You propose the stack; no platform is mandated. A relational database (PostgreSQL preferred) and TypeScript are preferred.
+- Access control enforced on the server or in the database for 15+ roles. Subcontractors never see customer prices; customers never see subcontractor pay.
+- Idempotent financial workflows: no duplicate charges, invoices or payments on retries.
+- Automated tests and CI on every push; separate dev, staging and production; versioned migrations.
+- All code in our GitHub repository and all accounts in our name. We own all work product.
+
+PLEASE INCLUDE IN YOUR PROPOSAL
+1. Proposed stack and hosting, with estimated monthly running costs.
+2. How you will handle access control, webhooks, background jobs, offline use and duplicate-free payments.
+3. Team members, roles and relevant experience (Stripe billing, role-based access, field service or marketplace systems).
+4. Fixed price or capped estimate per phase, and your hourly rate for changes.
+5. Timeline, and whether the spring launch scope can go live by April 2027.
+6. Your testing approach and how you will demonstrate acceptance scenarios.
+7. Warranty terms and an ongoing support rate.
+8. Two references and examples of similar work.
+9. Whether you use AI coding tools, and how you review and test their output.</description></item>
 <item><title>Virtual Assistant for Customer Engagement</title><link>https://www.freelancer.com/projects/customer-service/Virtual-Assistant-for-Customer-40878202</link><guid isPermaLink="false">freelancer:40878202</guid><pubDate>Mon, 21 Dec 2026 20:32:57 GMT</pubDate><description>2-8 USD/hr | Responsibilities:
 
 Create and schedule daily social media content using Canva, CapCut and AI tools.
@@ -32,12 +69,554 @@ Update our website, training calendar and student enrollment records.
 Research instructor certifications and vendor partnerships.
 
 Maintain compliance trackers and submit daily activity reports.</description></item>
+<item><title>Community Marketplace Platform Development</title><link>https://www.freelancer.com/projects/graphic-design/Community-Marketplace-Platform</link><guid isPermaLink="false">freelancer:40878158</guid><pubDate>Mon, 21 Dec 2026 19:18:00 GMT</pubDate><description>10000-20000 USD | I need a subscription-based community platform with marketplace features. The platform will allow members to join discussions, access exclusive content, buy and sell products/services, and connect with one another. BID ONLY IF YOU CAN DO THIS WITHOUT THE USE OF AI.
+
+Key Requirements:
+- Multi-tiered subscription plans with varying benefits
+- Marketplace where select members can sell; others can only view
+- Robust discussion forums and member-only content access
+
+Ideal Skills:
+- Experience in developing subscription-based platforms
+- Strong knowledge of marketplace functionalities
+- UI/UX design skills for an engaging user experience
+- Familiarity with community-building features
+
+Looking for a freelancer who can bring this vision to life within budget.</description></item>
+<item><title>Professional Fitness Membership Presentation</title><link>https://www.freelancer.com/projects/typography/Professional-Fitness-Membership</link><guid isPermaLink="false">freelancer:40878052</guid><pubDate>Mon, 21 Dec 2026 17:53:28 GMT</pubDate><description>30-250 USD | We are looking for a creative graphic designer to create a modern, attractive presentation introducing the memberships, training options and personal training services offered by NOVA PEAK FITNESS, a fitness studio focused on strength, functional fitness and sustainable progress.
+
+We already have the content prepared, including membership prices, training descriptions, personal training packages and studio benefits. I will provide this information in a document, so you can focus on creating a professional visual presentation rather than writing the content from scratch.
+
+What the presentation should include:
+
+Cover slide introducing NOVA PEAK FITNESS.
+
+Short studio introduction and brand message.
+
+Overview of available training options.
+
+Membership plans: Starter, Active and Unlimited, with prices and included features.
+
+Personal training packages and pricing.
+
+Overview of personalised training programmes.
+
+Main benefits of training at NOVA PEAK FITNESS.
+
+Final contact or call-to-action slide.
+
+Design direction
+
+We want a bold, clean and modern fitness aesthetic. The presentation should feel energetic and professional without looking overcrowded.
+
+Please follow the existing brand direction:
+
+Dark charcoal: #17191F
+
+Electric blue: #246BFD
+
+White: #FFFFFF
+
+Cool grey: #A7ADB7
+
+Use strong typography, clear pricing layouts, well-organised information and suitable fitness photography or visual elements. The membership prices and package details must be easy to read.
+
+Deliverables:
+
+Presentation of approximately 8–10 slides.
+
+High-quality PDF ready for digital sharing.
+
+Editable source file (PowerPoint, Canva or another agreed format).
+
+All images and graphic assets used in the presentation.
+
+I will provide the content document and logo. Please do not invent additional services, prices, discounts or contact details.
+
+Requirements:
+
+Previous experience designing business presentations, brochures or promotional materials.
+
+Good typography and layout skills.
+
+Ability to create a consistent visual style across all slides.
+
+Portfolio examples of relevant work.
+
+Budget: $180-250
+Timeline: 3–5 days
+Revisions: Up to 2 reasonable revision rounds.
+
+Please share a few examples of presentation or brochure designs you have created and let me know which software you prefer to work with.
+
+All communication, project files and payments must remain on Freelancer.com. Payments will be made through Freelancer Milestone Payments.</description></item>
+<item><title>WooCommerce Copy That Drives Orders</title><link>https://www.freelancer.com/projects/ecommerce/WooCommerce-Copy-That-Drives-Orders</link><guid isPermaLink="false">freelancer:40877997</guid><pubDate>Mon, 21 Dec 2026 17:05:12 GMT</pubDate><description>250-750 USD | I need persuasive advertising copy for a WooCommerce website selling physical products shipped to customers. The copy should encourage visitors and followers to buy now or place an order.
+
+Please create clear, engaging product descriptions along with email and social media ads that highlight product value, build confidence, and drive conversions. The writing should suit an ecommerce audience and be ready to use across my WooCommerce store, email campaigns, and social channels.</description></item>
+<item><title>High-End 3D Mortgage Website Redesign</title><link>https://www.freelancer.com/projects/3d-design/High-End-Mortgage-Website-Redesign</link><guid isPermaLink="false">freelancer:40877996</guid><pubDate>Mon, 21 Dec 2026 17:04:49 GMT</pubDate><description>250-750 USD | I need a fresh redesign for my website with a premium, high-end look and carefully integrated 3D elements. The experience should feel modern and polished while remaining simple and intuitive for consumers to use.
+
+The main goal is to guide visitors toward requesting a mortgage quote. I need a clear user journey, compelling calls to action, and a design that builds trust while making the quote-request process easy to understand and complete.
+
+Please deliver a responsive website design with a refined visual direction, user-friendly navigation, and 3D elements that enhance the experience without affecting usability or performance.
+
+This is the site:  
+https://onlyrates.minimumeffort.ai/
+
+Show me your redesign of this</description></item>
+<item><title>Improve WordPress Page Layouts</title><link>https://www.freelancer.com/projects/web-design/Improve-WordPress-Page-Layouts</link><guid isPermaLink="false">freelancer:40877825</guid><pubDate>Mon, 21 Dec 2026 14:29:20 GMT</pubDate><description>20-250 GBP | Job Title: WordPress Developer Needed: Polish Existing Construction Website, Fix Mobile Layout &amp; Add 2 New Service Pages
+
+Project Overview:
+I run a residential construction and property development business in Cornwall (https://www.google.com/url?q=http://markbolithoconstruction.co.uk&amp;source=gmail&amp;ust=1797949465561000&amp;sa=E), built on GoDaddy Managed WordPress using the WordPress Block Editor. The basic structure is already built, so I need an experienced WordPress developer to tidy up the existing pages, fix mobile responsiveness issues, organise my project portfolios, and build two new service pages.
+
+Scope of Work:
+
+1. Portfolio Page Overhaul:
+I will share a folder of organised project images and files.
+Clean up the existing Portfolio page layout so all project galleries display neatly, consistently, and load quickly across desktop and mobile.
+Add portfolio examples/sections covering our new-build homes, as well as the new service categories listed below.
+
+2. About Page Mobile Fix:
+The desktop layout looks fine, but on mobile devices the stacked columns have large vertical gaps between the text and images. Adjust the block spacing, margins, and padding for mobile view so it scrolls smoothly and looks compact.
+
+3. Address Update &amp; Contact Forms:
+Update the displayed business address across the site (footer/contact page) to show the general area only: North Country, Redruth, Cornwall (remove any placeholder street address).
+Check and test all contact forms across the site (and the "Discuss Your Build" buttons/links)
+
+4. New Page: Design &amp; Architectural Work:
+Design and build a new page dedicated to design and architectural services (e.g., plans, layouts, and Building Regulations work).
+Include a clean portfolio section/gallery showcasing relevant design work.
+
+5. New Page: General Construction (Renovations &amp; Groundworks):
+Design and build a new page dedicated to general construction services, specifically covering renovations, conversions, and groundworks/civils.
+Include a clean portfolio section/gallery showcasing relevant renovation and groundwork projects.
+
+6. Google Reviews &amp; Social Links Integration:
+Add links to our Google Business Profile and Facebook page in a clear spot on the site (e.g., header/footer and contact page).
+Create a prominent, clean section to display client reviews—ideally pulled in automatically or neatly embedded from Google Reviews—as I have recent clients ready to leave new reviews and want these featured prominently.
+
+What I Will Provide:
+WordPress admin login access
+Organised folders containing photos and files for the portfolio galleries
+Brief text/notes for the new Design &amp; Architectural and General Construction pages
+Links to our Google Business Profile and Facebook page
+
+Ideal Candidate Requirements:
+Proven experience with the WordPress Block Editor and GoDaddy Managed WordPress
+Strong eye for clean, modern layout and mobile responsiveness
+Please include 2-3 links to similar trade/construction or portfolio websites you have built or updated, along with an estimated turnaround time and fixed-price quote.</description></item>
+<item><title>RTL/LTR Corporate Website UI Design</title><link>https://www.freelancer.com/projects/ui-design/RTL-LTR-Corporate-Website-Design</link><guid isPermaLink="false">freelancer:40877618</guid><pubDate>Mon, 21 Dec 2026 11:02:28 GMT</pubDate><description>50-100 USD | Project Description:
+We have a corporate website project consisting of 7 to 20 pages (including the Homepage and Contact Us page), and we are looking for a highly creative and professional UI/Frontend Web Designer to bring it to life.
+
+What We Provide:
+- Complete text content and brand identity (logo, colors, fonts).
+- Clear layout vision/wireframe for the main homepage sections.
+
+What You Will Do:
+- Create an original, modern, and elegant UI design (Figma/Adobe XD source files preferred) and deliver clean, lightweight HTML5 &amp; CSS3 code.
+
+Strict Requirements:
+- Clean, semantic HTML5 &amp; CSS3 (no bloated builders or copied templates).
+- Full native support for both RTL (Arabic) and LTR (English) layouts.
+- Fully responsive across desktop, tablet, and mobile devices.
+- Cross-browser compatible (Chrome, Safari, Firefox, Edge).
+- SEO-ready code structure (proper H1–H3 tags, alt attributes, fast loading — no SEO services required).
+
+To Apply, Please Include:
+1. Links to your best custom HTML/CSS portfolio (RTL/LTR examples are a plus).
+2. Your total quote (or breakdown per Homepage and Inner/Subpage).
+3. Your estimated delivery time for the project.</description></item>
+<item><title>UX Portfolio on Readymag</title><link>https://www.freelancer.com/projects/web-design/Portfolio-Readymag</link><guid isPermaLink="false">freelancer:40877611</guid><pubDate>Mon, 21 Dec 2026 10:58:41 GMT</pubDate><description>30-250 USD | I'm seeking assistance to design and build a professional portfolio on Readymag to showcase my user experience projects. 
+
+Key Requirements:
+- Primary Focus: User Experience (UX) projects
+- Functionality: 
+  - Browse detailed UX case studies
+  - View a short overview of my best projects
+
+Ideal Skills and Experience:
+- Proficiency in Readymag
+- Strong design skills, particularly in UX
+- Experience in creating engaging, user-friendly portfolios
+- Ability to present information clearly and attractively
+
+Looking forward to your creative input!</description></item>
+<item><title>Create Five WordPress Location Pages</title><link>https://www.freelancer.com/projects/web-development/Create-Five-WordPress-Location-Pages</link><guid isPermaLink="false">freelancer:40877531</guid><pubDate>Mon, 21 Dec 2026 09:58:36 GMT</pubDate><description>20-250 GBP | I need five additional location pages added to my existing WordPress website. The pages should mostly follow the layout and content structure of the current location pages, with the relevant details updated for each new location.
+
+I will provide a separate written brief or document to use as the template and source for the required information. Each page should accurately include the city name, services offered, local customer reviews, photos, business hours, and contact details.
+
+Please build the pages cleanly in WordPress, keeping the styling and formatting consistent with the existing website.</description></item>
+<item><title>Personal Brand Website Build</title><link>https://www.freelancer.com/projects/web-development/Personal-Brand-Website-Build</link><guid isPermaLink="false">freelancer:40847354</guid><pubDate>Mon, 21 Dec 2026 08:29:26 GMT</pubDate><description>750-1500 AUD | Project Title
+
+Full-Stack Personal Brand, Executive Website, LinkedIn Automation &amp; Book-Building Hub. High quality &amp; executive look.
+
+Project Overview
+
+I am looking for an experienced full-stack web developer and personal branding specialist (or a cohesive agency team) to build a complete, end-to-end personal brand ecosystem. The scope mirrors the comprehensive personal branding frameworks used by agencies like Brand of a Leader and Ohh My Brand, combined with custom web functionality for content automation, lead generation, and long-term book development.
+
+I will provide my existing LinkedIn profile and resume/CV as the foundational source material to extract my career history, achievements, and voice.
+
+Scope of Work &amp; Deliverables
+
+
+1. Personal Brand Strategy &amp; Visual Identity
+
+• Brand Architecture &amp; Narrative: Extract data from my resume and LinkedIn to craft a clear positioning statement, core messaging pillars, brand voice guide, and a full bio suite (short, medium, and long-form).
+• Visual Identity System: Design a cohesive logo/wordmark, color palette, typography hierarchy, and brand guidelines.
+• Authority &amp; PR Assets: Create a downloadable Speaker/Media Kit (one-sheet) and framework for future keynote topics, media pitches, and thought leadership.
+
+2. LinkedIn Overhaul &amp; Content Archiving
+
+• Complete Profile Rebrand: Rewrite and redesign my LinkedIn headline, "About" summary, banner graphic, Featured section, and experience descriptions for maximum executive authority and inbound lead conversion.
+• Full LinkedIn Post Archive: Extract, organize, and import all of my historical LinkedIn posts into a searchable, categorized archive on my new website so my past thought leadership is owned by me and indexed by search engines.
+
+3. Custom Website Development &amp; Lead Generation
+
+• Design &amp; Build: Develop a fast, mobile-responsive, 5-to-7+ page custom personal brand website (e.g., Home, About/Story, Services/Consulting, Speaking/Media, Public Blog/Archive, Contact).
+• Lead Generation &amp; Network Building:
+	• Integrate high-converting lead magnets (e.g., downloadable PDFs/guides) with automated email capture.
+	• Embed a calendar booking system (e.g., Calendly/Cal.com) for discovery calls and networking.
+	• Set up CRM/email newsletter integration (e.g., ConvertKit, Substack, HubSpot, or ActiveCampaign) to nurture leads.
+• SEO &amp; AI Search Optimization: Implement technical SEO, schema markup (Person/Author schema), and foundational entity optimization to help my name rank in both traditional search engines (Google) and AI search tools (ChatGPT, Perplexity, Gemini).
+
+4. Automated Publishing Workflow (Website ↔ LinkedIn)
+
+• Write Once, Publish Everywhere: Build a seamless publishing system where I can write and publish a post on my website's CMS, and it automatically cross-posts or formats/schedules to my LinkedIn profile (via official API, Make/Zapier, or native CMS integration) without manual copy-pasting.
+
+5. Private Blog &amp; Book Development Workspace
+
+• Password-Protected / Private Section: Build a secure, private blogging area on the backend/frontend of the site (accessible only to me and invited editors/beta readers).
+• Book-Structuring Functionality: Configure this private blog with custom taxonomies (e.g., Chapters, Themes, Research Notes, Drafts) and export capabilities (e.g., clean export to Markdown, Word/DOCX, or PDF) so I can write iterative posts over time and easily compile them into a structured manuscript.
+
+Proposal &amp; Quote Requirements
+
+To be considered for this project, please include the following in your bid:
+1. Itemized Quote: Break down your pricing by phase (1. Brand &amp; LinkedIn Strategy, 2. Website Design &amp; Development, 3. LinkedIn Archiving &amp; Automation, 4. Private Book Workspace).
+2. Recommended Tech Stack: Specify which CMS (e.g., WordPress, Webflow, Ghost, Next.js) and automation tools you recommend to achieve the LinkedIn sync and private book-building features reliably.
+3. Timeline: Provide an estimated week-by-week delivery schedule.
+4. Portfolio: Share 2–3 links to executive personal brand websites or content-heavy platforms you have built.
+5. Post-Launch Support: Outline any training, documentation, or maintenance packages included after handover.
+
+Prefer: WordPress is the best platform for your specific goals because it offers unmatched flexibility for custom post types (separating your LinkedIn archive, public blog, and private book chapters) and full ownership of your data without restrictive platform caps.
+
+2. High-Value Business &amp; Lead-Gen Features to Add
+
+Scheduling &amp; Client Management
+
+• Microsoft Teams &amp; Calendar Sync: Integrate a tool like Calendly, Cal.com, or Amelia (WordPress plugin) that connects directly to your Outlook/Google Calendar, detects time zones automatically, and generates unique Microsoft Teams meeting links upon booking.
+• Paid Consulting / Advisory Tiers: Allow visitors to book and pay for 1-on-1 strategy sessions or speaking deposits directly through Stripe/PayPal during the scheduling flow.
+• Automated Reminders &amp; Intake Forms: Require prospects to answer 3–4 qualifying questions (e.g., company size, budget, goal) before confirming a call, followed by automated email/SMS reminders to reduce no-shows.
+
+Lead Capture &amp; Authority Building
+
+• Interactive Lead Magnets / Assessments: Instead of a static PDF, add a short "Readiness Quiz" or self-assessment tool that emails the user a customized scorecard and tags them in your CRM based on their answers.
+• Podcast &amp; Media Appearances Hub: A dedicated, filterable portfolio page with embedded audio/video players for your interviews, plus a one-click "Invite Me to Speak / Podcast" press kit download.
+• Dynamic Social Proof Wall: Automatically pull in and display LinkedIn recommendations, client testimonials, and "As Featured In" media logos across your landing pages.
+
+Network &amp; Community Growth
+
+• VIP / Inner Circle Portal: Expand your private blog setup to include a gated resource library or mastermind hub where select peers, clients, or investors can access exclusive frameworks and comment on early book chapters.
+• Newsletter Referral Engine: Add a "Share with a peer" referral program (via tools like SparkLoop or Beehiiv/ConvertKit) that rewards subscribers with bonus chapters or templates when they refer new executives to your list.
+• Smart AI Chatbot (Trained on Your Content): Embed an AI assistant trained strictly on your resume, archived LinkedIn posts, and articles so visitors can ask questions about your background, frameworks, or speaking availability 24/7.
+
+• Which scheduling and business features (e.g., Teams booking, paid consulting, AI chatbot) you want included
+• Your preferred email/CRM tool (e.g., HubSpot, ConvertKit, ActiveCampaign, Outlook/Microsoft 365)</description></item>
 <item><title>WordPress Theme Setup and Launch</title><link>https://www.freelancer.com/projects/wordpress-design/WordPress-Theme-Setup-Launch</link><guid isPermaLink="false">freelancer:40877210</guid><pubDate>Mon, 21 Dec 2026 05:40:19 GMT</pubDate><description>2-8 USD/hr | I recently bought a WordPress theme and need a developer to install it on my hosting, customize it with my logo, colors, and content, and get it live on my main domain. Once you handle the DNS setup and check that everything works smoothly on mobile and desktop, just send over the updated logins so I can make simple edits later.</description></item>
+<item><title>Luxury Squarespace Website Refresh</title><link>https://www.freelancer.com/projects/squarespace/Luxury-Squarespace-Website-Refresh</link><guid isPermaLink="false">freelancer:40877028</guid><pubDate>Mon, 21 Dec 2026 03:00:04 GMT</pubDate><description>750-1500 USD | I want to refresh my existing Squarespace website so it feels more professional, upscale, and visually polished. The main goal is to help visitors learn about my brand and view my work through a clear, engaging experience.
+
+The biggest improvements are needed in the overall look, including colors, fonts, layout, and visual consistency, as well as the brand story, wording, and page content. I want the refreshed site to have a Luxury and elegant style while still feeling easy to navigate and authentic to my brand.
+
+Please work within Squarespace and provide a cohesive redesign that elevates the presentation of my content and work.</description></item>
+<item><title>Shopify Website &amp; Digital Marketing – Australian Smart Toilet Brand</title><link>https://www.freelancer.com/projects/digital-marketing/Shopify-Website-Digital-Marketing</link><guid isPermaLink="false">freelancer:40877008</guid><pubDate>Mon, 21 Dec 2026 02:33:38 GMT</pubDate><description>250-750 AUD | I am launching a new smart toilet brand in Australia and need to build an e-commerce presence that can generate sales from day one. The work includes creating a polished, conversion-focused Shopify store and developing a practical launch marketing plan that introduces the product, builds desire, demonstrates value, and drives online orders.
+
+The store should present the brand as modern, premium and trustworthy while clearly communicating the product benefits, features and reasons to buy. I need support with Shopify design and development, e-commerce setup, conversion-focused product presentation, and the foundations needed for a smooth customer purchase journey.
+
+The launch campaign should prioritise Google Search and Shopping ads, along with Facebook and Instagram ads. I want an approach that balances immediate sales activity with brand awareness, using compelling creative, clear messaging and commercial thinking to help a new consumer brand compete in the Australian market.
+
+Please include relevant examples of Shopify websites you have developed and marketing campaigns you have managed, plus a brief, tailored outline of how you would approach the website build and launch campaign. Generic proposals will not be considered.</description></item>
+<item><title>Local Cleaning Website With Quotes</title><link>https://www.freelancer.com/projects/web-design/Local-Cleaning-Website-With-Quotes</link><guid isPermaLink="false">freelancer:40876879</guid><pubDate>Mon, 21 Dec 2026 00:01:05 GMT</pubDate><description>250-750 AUD | I need a professional website for my cleaning company that helps us show up in Google across several nearby cities or towns. The background must be yellow and a bit of red
+
+The site should clearly present our services, including:
+- Home cleaning
+- Office or commercial cleaning
+- Move-in, move-out, or deep cleaning
+- Street cleaning
+
+I also need a customer quotation feature where visitors can submit their service type and property size, preferred date and location, photos and special cleaning requests, and expected duration.
+
+The website should be polished, easy to use on mobile and desktop, and built with local SEO in mind so it is ready to launch in Google for our target service areas.</description></item>
+<item><title>Build Luxury Shopify Streetwear Store</title><link>https://www.freelancer.com/projects/web-design/Build-Luxury-Shopify-Streetwear-Store</link><guid isPermaLink="false">freelancer:40876797</guid><pubDate>Sun, 20 Dec 2026 22:08:32 GMT</pubDate><description>30-250 USD | I need an experienced Shopify developer to completely build and design my online store, Iconiqwearr.
+
+Product categories:
+
+* Jordans: Every available model and colorway, with separate collections for each model.
+* Sneakers: Balenciaga, ASICS, New Balance, Yeezy, Nike Dunks, Dior, Gucci, Louis Vuitton, Rick Owens and Alexander McQueen.
+* Hoodies and sets: Sp5der, Denim Tears, Essentials, Nike Tech Fleece, Hellstar, Chrome Hearts, Supreme, BAPE, Trapstar and Gallery Dept.
+* Designer clothing: T-shirts, Purple Brand jeans, Amiri jeans, sweatpants and shorts.
+* Jackets and vests: Moncler, Canada Goose, The North Face and Moose Knuckles.
+* Designer beanies: Louis Vuitton, Gucci, Moncler, Prada, Dior, Burberry and other designer brands.
+* Designer belts: Louis Vuitton, Gucci, Hermès, Dior, Versace and other designer brands.
+* Designer backpacks, bags and wallets: Louis Vuitton, MCM, Gucci, Goyard, Dior, Prada and Balenciaga.
+* Apple AirPods: All available models and generations.
+* Stanley cups: All available models, colors and designs.
+
+Website requirements:
+
+* Premium luxury and streetwear design.
+* Smooth website animations.
+* Interactive and 360-degree rotating product pictures where suitable images are available.
+* Professional product pictures sourced with permission.
+* Bulk product uploads and descriptions.
+* Shoe sizes 7–12.
+* Clothing sizes S–XL, where available.
+* Separate categories and subcategories.
+* Brand, size, color and price filters.
+* Professional homepage and banners.
+* New arrivals and best sellers sections.
+* Mobile-friendly and fast-loading website.
+* Shipping and return policies.
+* Estimated delivery of 18–25 days.
+
+All products must be authentic and available through my supplier.
+
+I would like 100–250 products uploaded initially, or more if possible within my budget.
+
+My maximum total budget is $300, including fees. Please provide examples of your previous websites, the number of products you can upload, your delivery timeframe and any additional app or theme costs.</description></item>
+<item><title>Plumbing Website With Online Booking</title><link>https://www.freelancer.com/projects/web-development/Plumbing-Website-With-Online-Booking</link><guid isPermaLink="false">freelancer:40876658</guid><pubDate>Sun, 20 Dec 2026 18:46:25 GMT</pubDate><description>30-250 CAD | I need a professional, mobile-friendly plumbing website that allows customers to book appointments online بسهولة.
+
+The booking system should let customers choose a service, select their preferred date and time slot, and describe the plumbing problem. Customers should be able to book appointments for:
+
+- Emergency repairs, leaks, and blocked drains
+- Drain cleaning, water heater work, and pipe repairs
+- Installation, maintenance, and bathroom or kitchen plumbing
+
+The finished website should be easy to navigate, build trust with local customers, and make the booking process simple on both desktop and mobile devices. Include access to social media (Facebook, email us, or phone us)  make a little about us page, where I can add images of previous work maybe have it sliding</description></item>
+<item><title>Fun Music Brand and Website</title><link>https://www.freelancer.com/projects/web-design/Fun-Music-Brand-Website</link><guid isPermaLink="false">freelancer:40876519</guid><pubDate>Sun, 20 Dec 2026 16:20:09 GMT</pubDate><description>250-750 USD | I need a cohesive logo and website for my music entertainment business, with a fun and energetic visual style that creates a memorable brand presence.
+
+The website should allow visitors to:
+- Listen to music or watch videos
+- Book performances or services
+- See upcoming events and buy tickets
+
+I need the final logo files and a fully designed, functional website that is easy to navigate and works well across desktop and mobile devices.</description></item>
+<item><title>Interactive Property Management Website</title><link>https://www.freelancer.com/projects/graphic-design/Interactive-Property-Management-Website</link><guid isPermaLink="false">freelancer:40876110</guid><pubDate>Sun, 20 Dec 2026 10:27:36 GMT</pubDate><description>20-250 GBP | I need an interactive website for a property management company that serves people looking to rent a property, property owners looking for management services, and current tenants needing support.
+
+Visitors should be able to browse available properties, send enquiries, and apply for rental properties online. Available listings should be presented through a searchable list with photos and property details, a map showing property locations, and categories organised by property type, such as houses and apartments.
+
+The website should be user-friendly, professional, responsive across devices, and make it easy for each audience to find the information and actions they need.
+
+Phase one is design mockups only, for review before anything goes live. Development to make the website live will follow once you've approved a design.</description></item>
+<item><title>Custom Sunglasses Store Website</title><link>https://www.freelancer.com/projects/css/Custom-Sunglasses-Store-Website</link><guid isPermaLink="false">freelancer:40875686</guid><pubDate>Sun, 20 Dec 2026 03:31:29 GMT</pubDate><description>250-750 AUD | I need a full custom-built e-commerce website for my sunglasses business, designed to support online sales from product browsing through secure checkout.
+
+Customers should be able to select different frame colors, lens colors, and sizes or fit styles before adding sunglasses to their cart. The checkout must support credit and debit card payments.
+
+Please include the essential customer-facing pages and functionality, including a return policy, privacy policy, and terms and conditions. The finished website should be professional, easy to navigate, mobile-friendly, and ready for customers to purchase sunglasses online.</description></item>
+<item><title>Non-Profit Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Non-Profit-Website-Redesign</link><guid isPermaLink="false">freelancer:40875680</guid><pubDate>Sun, 20 Dec 2026 03:27:05 GMT</pubDate><description>250-750 USD | I need help reimagining and updating my non-profit website. The goal is to create an easy-to-maintain site for a layperson.
+
+Key Requirements:
+- Simplified and user-friendly interface
+- Sections for mission, programs, news, events, and donations
+- Easy-to-update text, photos, news, and events
+
+Skills and Experience:
+- Strong web design and development
+- Experience with non-profit websites
+- User-friendly CMS integration
+- Familiarity with donation and event management tools
+
+Looking for someone to create a site that's visually appealing and easy to manage.</description></item>
 <item><title>Build Bitcoin Card Trading Platform</title><link>https://www.freelancer.com/projects/backend-development/Build-Bitcoin-Card-Trading-Platform</link><guid isPermaLink="false">freelancer:40875508</guid><pubDate>Sat, 19 Dec 2026 22:11:28 GMT</pubDate><description>15-25 USD/hr | I need a Bitcoin platform focused on enabling individual users to buy and sell Bitcoin with debit or credit cards.
 
 The platform should provide a clear, secure trading experience for individual customers, including account access, card payment integration, Bitcoin purchase and sale flows, transaction records, and appropriate security measures for handling user and payment data.
 
 Please build a functional, user-friendly platform with a responsive interface and reliable backend infrastructure. The final deliverable should be ready for testing, with the full source code and setup documentation included.</description></item>
+<item><title>Build a Playful Children’s Shopify Store including adding products to page.</title><link>https://www.freelancer.com/projects/shopify-development/Build-Playful-Children-Shopify-Store</link><guid isPermaLink="false">freelancer:40873943</guid><pubDate>Sat, 19 Dec 2026 18:11:12 GMT</pubDate><description>30-250 USD | I need a functional Shopify store for a children’s brand, designed with a bright, playful, and colorful style and ready for customers to browse and purchase. I have a page created with a theme as well as a store name selected. I use D’sers dropshipping &amp; I also have  products on the page. 
+
+The main focus is building and designing the store pages, including:
+- Home page
+- Product collection pages
+- Products are ready for customer purchase. 
+
+The final store should be visually engaging, easy to navigate, mobile-friendly, and structured to support a dropshipping business. Please ensure the pages are polished, customer-ready, and aligned with a fun children’s shopping experience.</description></item>
+<item><title>Shopify Surfboard Laminate E-commerce Site</title><link>https://www.freelancer.com/projects/shopify-development/Shopify-Surfboard-Laminate-commerce-Site</link><guid isPermaLink="false">freelancer:40874997</guid><pubDate>Sat, 19 Dec 2026 13:54:58 GMT</pubDate><description>100-7000 USD | I'm looking for an experienced Shopify developer to create an e-commerce website specifically for selling surfboard laminates. 
+
+Key Requirements:
+- Direct online sales of laminate products.
+- Customization options: customers will provide their logo or art for printing on fiberglass material.
+- File upload capability: customers should be able to upload their logos or artwork directly on the product page.
+Make a customer profile and be able to reorder prior projects or logos
+
+Ideal Skills and Experience:
+- Proficiency in Shopify development
+- Experience in setting up product customization and file upload features
+- Strong understanding of e-commerce best practices
+- Ability to create a user-friendly, visually appealing website
+
+Please provide samples of previous Shopify projects and ensure you can deliver within budget.</description></item>
+<item><title>Restore Full Website From Wayback -- 2</title><link>https://www.freelancer.com/projects/php/Restore-Full-Website-From-Wayback</link><guid isPermaLink="false">freelancer:40874802</guid><pubDate>Sat, 19 Dec 2026 10:49:49 GMT</pubDate><description>30-250 AUD | I need to restore a website from the Wayback Archive using only the Wayback Archive link. The restored version should include the full website, including pages, images, and files.
+
+Please rebuild it as a simple static website that works in a web browser. Preserve the original content, structure, navigation, and available media as closely as possible based on the archived version.
+
+The final deliverable should be a complete, functional static website with all recovered files organized and ready to upload to hosting.</description></item>
+<item><title>Political Organization Website Development</title><link>https://www.freelancer.com/projects/web-development/Political-Organization-Website</link><guid isPermaLink="false">freelancer:40874781</guid><pubDate>Sat, 19 Dec 2026 10:28:08 GMT</pubDate><description>250-750 USD | I'm seeking a skilled web developer to create an informative website for a political organization. The site must encapsulate our mission, values, and leadership team, as well as our policies, positions, and public statements. Additionally, it should feature news, events, and contact details.
+
+Key functionalities should include:
+- Member and volunteer sign-up
+- Donation portal
+
+Ideal candidates should have experience in:
+- Non-profit or political website design
+- Secure payment processing integration
+- User-friendly navigation and responsive design
+
+Please provide samples of previous work related to political or organizational websites.</description></item>
+<item><title>Bilingual Chat Customer Support Assistant</title><link>https://www.freelancer.com/projects/virtual-assistant/Bilingual-Chat-Customer-Support</link><guid isPermaLink="false">freelancer:40874700</guid><pubDate>Sat, 19 Dec 2026 09:13:00 GMT</pubDate><description>250-750 GBP | I need reliable virtual assistance focused primarily on responding to customers through chat on our website or app.
+
+You will handle customer inquiries clearly, professionally, and promptly in both Japanese and English. Strong written communication, attention to detail, and the ability to provide helpful, accurate responses are essential.
+
+Experience with customer support chat tools, bilingual communication, and basic administrative support is welcome.</description></item>
+<item><title>App Nativa iOS y Android</title><link>https://www.freelancer.com/projects/ios/App-Nativa-iOS-Android-40874577</link><guid isPermaLink="false">freelancer:40874577</guid><pubDate>Sat, 19 Dec 2026 07:23:36 GMT</pubDate><description>250-750 USD | Quiero transformar mi website de WordPress a una app nativa Android y ios</description></item>
+<item><title>AI Helpdesk Receptionist Agent</title><link>https://www.freelancer.com/projects/ai-chatbot/Helpdesk-Receptionist-Agent</link><guid isPermaLink="false">freelancer:40874534</guid><pubDate>Sat, 19 Dec 2026 06:43:21 GMT</pubDate><description>30-250 USD | I want to develop AI agent with certain capabilities to handle calls, emails, messages, WhatsApp, ticketing, like a help-desk/receptionist agent, input comes from end user, AI agent will get the information from different sources either excel sheets or databases and respod to user after making the proper analysis</description></item>
+<item><title>Dynamic Shopify Ecommerce Website</title><link>https://www.freelancer.com/projects/web-design/Dynamic-Shopify-Ecommerce-Website</link><guid isPermaLink="false">freelancer:40874293</guid><pubDate>Sat, 19 Dec 2026 02:32:24 GMT</pubDate><description>250-750 CAD | I need a modern and clean ecommerce website for my business that connects with Shopify and is designed to sell physical products online.
+
+The website should have a dynamic, polished look that presents our products clearly and builds customer confidence. It should include an About Us page, Contact page, product overview, and customer reviews.
+
+Please create a responsive, easy-to-navigate site with a strong visual design and smooth integration with Shopify so customers can browse products and complete purchases easily.</description></item>
+<item><title>Website Usability Testing and Review</title><link>https://www.freelancer.com/projects/user-experience-research/Website-Usability-Testing-Review</link><guid isPermaLink="false">freelancer:40874155</guid><pubDate>Fri, 18 Dec 2026 22:31:53 GMT</pubDate><description>30-250 USD | I need a thorough review of my website to identify anything broken, confusing, or difficult for visitors to use. Please test the full user journey from the perspective of First-time visitors, People using a phone, and Customers ready to buy or contact you.
+
+Please check:
+- Pages, links, and menus
+- Forms, sign-up, and contact options
+- Buying, payment, and checkout steps
+
+I need clear, practical feedback on what does not work well, what may confuse users, and what should be added or improved to make the website feel complete and easy to use. The final deliverable should be a structured report with each issue, where it occurs, its impact on the user experience, and recommended fixes.</description></item>
+<item><title>Premium Bilingual Agency WordPress Website</title><link>https://www.freelancer.com/projects/woocommerce/Premium-Bilingual-Agency-WordPress</link><guid isPermaLink="false">freelancer:40873861</guid><pubDate>Fri, 18 Dec 2026 16:40:27 GMT</pubDate><description>120-150 USD | We are a Miami-based creative and digital agency looking for a highly skilled and experienced WordPress developer to design and develop our official corporate website.
+
+This website will serve not only as our commercial platform but also as our primary showcase of creative, design, and technological capabilities. We require a premium, elegant, modern, and visually distinctive website.
+
+IMPORTANT: We are strictly looking for experienced professionals with a proven portfolio. This project is not suitable for beginners or amateur developers.
+
+1. WEBSITE STRUCTURE
+
+The website must include seven main pages:
+
+- Home
+- Services
+- Portfolio
+- Shop
+- About Us
+- Blog
+- Contact
+
+Additional functional pages must include the shopping cart, checkout, customer account, and designated legal policy pages.
+
+2. DESIGN AND CREATIVE DIRECTION
+
+- Premium creative agency aesthetic.
+- Modern, elegant, and minimalist visual identity.
+- Thoughtful use of the golden ratio in visual composition.
+- Professional typography and visual hierarchy.
+- Refined animations and smooth transitions.
+- Professional integration of photography, video, and animated logos.
+- Fully responsive design for desktop, tablet, and mobile.
+- No generic-looking templates or excessive visual effects.
+
+The website must reflect the quality of a premium international creative agency.
+
+3. BILINGUAL FUNCTIONALITY
+
+- Complete English and Spanish versions of all seven main pages.
+- Professional language selector.
+- English as the default language.
+- Proper multilingual navigation and SEO structure.
+
+4. E-COMMERCE FUNCTIONALITY
+
+- WooCommerce installation and configuration.
+- Professional service and product catalog.
+- Shopping cart and checkout pages.
+- Customer account and order management.
+- Discount coupon functionality.
+- Initial configuration of up to 10 products or service packages.
+- Checkout functionality tested in a safe test environment.
+- No live payment processing activation is required at this stage.
+
+5. SEO AND PERFORMANCE
+
+- Initial technical and on-page SEO configuration.
+- Optimized page titles and meta descriptions.
+- SEO-friendly URLs.
+- XML sitemap.
+- Proper heading structure and multilingual SEO tags.
+- Image and video optimization.
+- Fast loading times and good mobile performance.
+- Basic accessibility standards.
+- Integration readiness for Google Analytics and Google Search Console.
+
+6. ARTIFICIAL INTELLIGENCE AND FUTURE SCALABILITY
+
+The website must be prepared for future integration of:
+
+- An AI-powered bilingual virtual assistant.
+- Customer relationship management systems (CRM).
+- Business automation tools.
+- Additional services and e-commerce functionality.
+
+Advanced AI implementation is not required within this initial budget. However, the website architecture must allow future integrations without requiring a complete redesign.
+
+7. TECHNICAL REQUIREMENTS
+
+- WordPress and WooCommerce.
+- Compatibility with Hostinger Premium hosting.
+- Connection to our existing GoDaddy domain.
+- SSL configuration.
+- Security and backup configuration.
+- Clean, maintainable, and scalable website architecture.
+- Legitimate themes, plugins, and software licenses only.
+- Full administrative access and ownership upon completion.
+- No dependency on the developer's personal licenses or accounts.
+- Basic documentation explaining how to manage and update the website.
+
+8. MATERIALS PROVIDED
+
+We will provide:
+
+- Corporate logos and branding materials.
+- Animated logos.
+- Photography and video content.
+- Portfolio materials.
+- Website copy in English and Spanish.
+- Service descriptions.
+- Creative direction and visual references.
+- Domain and hosting.
+
+The selected professional will be responsible for implementing these materials with excellent artistic judgment and technical expertise.
+
+9. APPLICATION REQUIREMENTS
+
+To be considered, please provide:
+
+- At least three examples of professional websites you have personally developed.
+- Examples of WooCommerce and bilingual websites.
+- Your preferred development tools and software.
+- Your proposed development timeline.
+- Your fixed-price quotation.
+- Confirmation that you can complete the specified scope.
+- Disclosure of any additional or recurring licensing costs.
+- Details of the revisions and post-delivery support included in your offer.
+
+Generic proposals without relevant portfolio examples will not be considered.
+
+10. BUDGET AND COLLABORATION
+
+Our fixed budget is $120–150 USD for the initial website development.
+
+We are building a creative agency with long-term growth plans. The selected developer may be considered for future client projects, depending on the quality, professionalism, reliability, and communication demonstrated during this collaboration.
+
+We value quality over speed, transparency, attention to detail, and professional responsibility.
+
+We will review applications during the first 24 hours before making a selection.
+
+Thank you for your interest.</description></item>
 <item><title>On-Demand Presentation Design Support</title><link>https://www.freelancer.com/projects/marketing/Demand-Presentation-Design-Support</link><guid isPermaLink="false">freelancer:40873521</guid><pubDate>Fri, 18 Dec 2026 12:12:31 GMT</pubDate><description>36+ GBP/hr | I need a skilled marketing designer for ad hoc support improving existing slides and documents and creating digital and printed marketing materials.
 
 Key improvements needed:
