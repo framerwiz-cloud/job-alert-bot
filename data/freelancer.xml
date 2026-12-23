@@ -3,6 +3,20 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Voxoa Monthly Retainer</title><link>https://www.freelancer.com/projects/kotlin/Voxoa-Monthly-Retainer</link><guid isPermaLink="false">freelancer:40880202</guid><pubDate>Wed, 23 Dec 2026 05:46:49 GMT</pubDate><description>25-50 AUD/hr | VOXOA, an AI interview and communication training platform for healthcare students and professionals, integrating a real-time AI avatar interviewer, voice AI patient simulations, OpenAI scoring and feedback reports, and webcam-based nonverbal analysis.
+
+What the platform includes?
+
+
+AI avatar mock interviews (LiveAvatar/HeyGen via LiveKit) with Private Practice, Public Practice or combined modes, question categories and CV-based questions
+Patient communication practice with an ElevenLabs voice AI agent across scenarios and patient personas
+Per-answer scoring, detailed end-of-session reports and employer-perspective feedback, with PDF export
+Nonverbal analysis of eye contact, posture, attentiveness and professionalism from webcam snapshots
+Stats dashboard, interview history, progress tracking and Communication Academy achievements
+Organisation portal, super admin panel and Stripe subscriptions for individuals and organisations
+
+
+Tech stack: React, NestJS (Node.js), MongoDB, OpenAI API, LiveAvatar (HeyGen), LiveKit, ElevenLabs, Stripe, AWS S3 and AWS hosting with nginx.</description></item>
 <item><title>Comprehensive Printing Services Website Development</title><link>https://www.freelancer.com/projects/web-development/Comprehensive-Printing-Services-Website</link><guid isPermaLink="false">freelancer:40880111</guid><pubDate>Wed, 23 Dec 2026 04:19:31 GMT</pubDate><description>250-750 CAD | I'm looking for a skilled web developer to create a user-friendly website for my printing services. The site should enable visitors to request price quotes for a variety of custom printing jobs.
 
 Key Features:
