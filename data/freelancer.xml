@@ -3,6 +3,34 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WooCommerce Repair, Optimization &amp; AI Automation</title><link>https://www.freelancer.com/projects/ai-automation/WooCommerce-Repair-Optimization</link><guid isPermaLink="false">freelancer:40881634</guid><pubDate>Thu, 24 Dec 2026 06:53:20 GMT</pubDate><description>250-750 USD | WordPress &amp; WooCommerce Website Repair, Optimization and AI Automation Setup
+Project Description
+I own Grindonauts, an urban streetwear clothing boutique. My existing website is www.grindonauts.com, hosted through GoDaddy Managed WordPress Ultimate and powered by WooCommerce.
+I need an experienced WordPress and WooCommerce developer to repair, optimize and prepare my existing website for ongoing AI-assisted management and automation.
+Phase 1 – Technical repairs
+	●	Resolve WordPress staging site critical errors and login issues.
+	●	Update outdated PHP, WordPress, WooCommerce and theme components safely.
+	●	Audit all 40 active plugins and identify unnecessary or conflicting plugins.
+	●	Resolve outdated WooCommerce templates.
+	●	Investigate failed scheduled tasks.
+	●	Optimize database, storage and website speed.
+	●	Verify backups and website security.
+	●	Preserve all existing products, customers and orders.
+Phase 2 – Website management and AI integration
+	●	Establish secure, owner-controlled WordPress administrator access.
+	●	Configure a working staging environment.
+	●	Prepare secure WordPress and WooCommerce REST API access for approved integrations.
+	●	Establish an AI-assisted management workflow compatible with ChatGPT where supported.
+	●	Make it easy for me to manage and update my website independently.
+	●	Provide complete documentation and a walkthrough.
+Requirements
+	●	All development must be tested on staging first.
+	●	No live changes without my approval.
+	●	No paid subscriptions or plugins without approval.
+	●	I retain full ownership and administrative control.
+	●	All credentials and integrations must be securely.
+	●	Include estimated completion time and examples of previous WooCommerce projects.
+My ultimate goal is a professional, modern, automated online clothing store that generates sales 24/7 with minimal manual management.</description></item>
 <item><title>Profitable Beauty Dropshipping Store</title><link>https://www.freelancer.com/projects/dropshipping/Profitable-Beauty-Dropshipping-Store</link><guid isPermaLink="false">freelancer:40881439</guid><pubDate>Thu, 24 Dec 2026 03:33:15 GMT</pubDate><description>250-750 CAD | I want a fully set up Shopify dropshipping store focused on unique, top-rated beauty and personal care products for adults of all ages.
 
 The store should be ready to launch, including product research and selection, supplier setup, product listings, store design, essential pages, payment and shipping configuration, and the accounts needed to operate the business. I also need the store handed over with all access details so I can manage it directly.
@@ -711,11 +739,6 @@ Visitors should be able to browse available properties, send enquiries, and appl
 The website should be user-friendly, professional, responsive across devices, and make it easy for each audience to find the information and actions they need.
 
 Phase one is design mockups only, for review before anything goes live. Development to make the website live will follow once you've approved a design.</description></item>
-<item><title>Custom Sunglasses Store Website</title><link>https://www.freelancer.com/projects/css/Custom-Sunglasses-Store-Website</link><guid isPermaLink="false">freelancer:40875686</guid><pubDate>Sun, 20 Dec 2026 03:31:29 GMT</pubDate><description>250-750 AUD | I need a full custom-built e-commerce website for my sunglasses business, designed to support online sales from product browsing through secure checkout.
-
-Customers should be able to select different frame colors, lens colors, and sizes or fit styles before adding sunglasses to their cart. The checkout must support credit and debit card payments.
-
-Please include the essential customer-facing pages and functionality, including a return policy, privacy policy, and terms and conditions. The finished website should be professional, easy to navigate, mobile-friendly, and ready for customers to purchase sunglasses online.</description></item>
 <item><title>Build Bitcoin Card Trading Platform</title><link>https://www.freelancer.com/projects/backend-development/Build-Bitcoin-Card-Trading-Platform</link><guid isPermaLink="false">freelancer:40875508</guid><pubDate>Sat, 19 Dec 2026 22:11:28 GMT</pubDate><description>15-25 USD/hr | I need a Bitcoin platform focused on enabling individual users to buy and sell Bitcoin with debit or credit cards.
 
 The platform should provide a clear, secure trading experience for individual customers, including account access, card payment integration, Bitcoin purchase and sale flows, transaction records, and appropriate security measures for handling user and payment data.
