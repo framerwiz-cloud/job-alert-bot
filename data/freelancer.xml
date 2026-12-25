@@ -3,6 +3,64 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build a complete AI system that runs my web design sales process</title><link>https://www.freelancer.com/projects/ai-agents/Build-complete-system-that-runs</link><guid isPermaLink="false">freelancer:40883083</guid><pubDate>Fri, 25 Dec 2026 11:03:35 GMT</pubDate><description>20-250 GBP | I run Chalkline Websites. We build websites with built-in lead forms for service businesses. I want a freelancer to build a complete AI system with minimal human involvement. AI agents should find leads, contact them, answer replies, book appointments and build the websites. My only job should be closing the sale.
+
+It must be plug and play: I log in, connect my accounts and switch it on, with no coding. I would prefer you to also manage it for me after launch. 
+
+Please quote the build price and a monthly management fee separately. 
+
+You should have:
+• Built AI agent systems that run without daily supervision, with examples you can show
+• Strong API and automation skills (Python, n8n, Make or similar)
+• Experience generating websites from templates or with AI
+• A working knowledge of email deliverability and US email law (CAN-SPAM)
+
+PAYMENT: Fixed price plus % per close.
+
+To apply, send:
+1.  A link or short video of a similar system you built
+2.  The tools you would use and their monthly cost
+3.  How you would keep emails out of spam
+4.  Your price and timeline
+
+Task description
+Build a complete AI system that runs the business from finding a lead to delivering the website. The only routine human task is the sales call.
+Today: I call leads, book them, then build each site by hand with AI. It takes too long, and I often do the work and don’t get paid.
+
+Market: US service businesses. Leads come from Google Maps and a bought list.
+
+What the system must do
+1.  Find leads: an AI agent collects them from Google Maps data, within its terms. It removes duplicates, checks emails and picks the best prospects.
+2.  Reach out: AI writes a personal email to each business and follows up.
+3.  Handle replies: AI answers questions and objections, and records opt-outs.
+4.  Book appointments: AI offers times, books, reminds, reschedules and follows up no-shows.
+5.  Build the website: AI creates a demo for each booking, then checks text, links, form and mobile layout. It is labelled as a preview and hidden from search.
+6.  Brief me: before each call I get the demo, a summary of the lead and suggested talking points.
+7.  After I close: the system sends the invoice, takes payment, publishes the live site and connects the lead form.
+8.  Run itself: it retries failures, logs every action and alerts me only when it cannot solve a problem.
+9.  Show results: one dashboard for leads, bookings, sales and costs, with a pause button.
+
+Setup and management
+• Plug and play: one login and one dashboard. I connect my accounts, enter my business details and prices, and switch it on. No coding or server upkeep.
+• Format: you choose a web app, plugin or automation platform, and explain why in your application.
+• Managed service (preferred): you monitor the system, fix faults, keep emails out of spam, apply updates and send me a monthly report.
+• Quote: give the monthly management fee, what it covers and your response time. It is separate from tool running costs.
+• If we part ways: I keep all accounts, code and data, and you hand over written instructions.
+
+Rules
+• No approval steps in normal running. AI passes a case to me only for complaints, refunds, legal questions or requests it cannot answer.
+• AI never invents prices, reviews, awards or promises.
+• Follow CAN-SPAM: honest sender and subject, my postal address, and every opt-out honoured.
+• No AI or recorded voice calls to people who haven’t agreed to them.
+• Running costs of £50 a month or less. If that is not realistic, say so in your application and give the real figure.
+• All accounts, code and data are in my name and belong to me.
+
+Milestones and payment
+1.  Leads and outreach (30% of payment): AI finds test leads, emails them, answers replies and honours opt-outs.
+2.  Booking and websites (40% of payment): a test booking produces a checked demo, and a test sale publishes a live site.
+3.  Handover (30% of payment): the system runs for 7 days with no human input apart from test sales calls. It comes with a written guide and walkthrough video.
+
+The freelancer fixes bugs free for 30 days after handover.</description></item>
 <item><title>تطوير نماذج طلب لموقعي PHP</title><link>https://www.freelancer.com/projects/web-development/PHP</link><guid isPermaLink="false">freelancer:40883075</guid><pubDate>Fri, 25 Dec 2026 10:57:00 GMT</pubDate><description>30-250 USD | أحتاج إلى إضافة برمجة على موقعين يعملان بنظام PHP، تشمل إنشاء نماذج تواصل أو طلب خدمة جديدة.
 
 يجب أن تتيح النماذج للزوار إرسال طلباتهم بسهولة، مع إرسال كل طلب إلى البريد الإلكتروني وحفظه داخل لوحة تحكم الموقع للرجوع إليه وإدارته لاحقاً. أحتاج إلى تنفيذ منظم ومتوافق مع بنية الموقعين الحالية، مع التأكد من أن الإرسال والحفظ يعملان بشكل صحيح على كلا الموقعين.</description></item>
@@ -769,81 +827,6 @@ Looking forward to your creative input!</description></item>
 I will provide a separate written brief or document to use as the template and source for the required information. Each page should accurately include the city name, services offered, local customer reviews, photos, business hours, and contact details.
 
 Please build the pages cleanly in WordPress, keeping the styling and formatting consistent with the existing website.</description></item>
-<item><title>Personal Brand Website Build</title><link>https://www.freelancer.com/projects/web-development/Personal-Brand-Website-Build</link><guid isPermaLink="false">freelancer:40847354</guid><pubDate>Mon, 21 Dec 2026 08:29:26 GMT</pubDate><description>750-1500 AUD | Project Title
-
-Full-Stack Personal Brand, Executive Website, LinkedIn Automation &amp; Book-Building Hub. High quality &amp; executive look.
-
-Project Overview
-
-I am looking for an experienced full-stack web developer and personal branding specialist (or a cohesive agency team) to build a complete, end-to-end personal brand ecosystem. The scope mirrors the comprehensive personal branding frameworks used by agencies like Brand of a Leader and Ohh My Brand, combined with custom web functionality for content automation, lead generation, and long-term book development.
-
-I will provide my existing LinkedIn profile and resume/CV as the foundational source material to extract my career history, achievements, and voice.
-
-Scope of Work &amp; Deliverables
-
-
-1. Personal Brand Strategy &amp; Visual Identity
-
-• Brand Architecture &amp; Narrative: Extract data from my resume and LinkedIn to craft a clear positioning statement, core messaging pillars, brand voice guide, and a full bio suite (short, medium, and long-form).
-• Visual Identity System: Design a cohesive logo/wordmark, color palette, typography hierarchy, and brand guidelines.
-• Authority &amp; PR Assets: Create a downloadable Speaker/Media Kit (one-sheet) and framework for future keynote topics, media pitches, and thought leadership.
-
-2. LinkedIn Overhaul &amp; Content Archiving
-
-• Complete Profile Rebrand: Rewrite and redesign my LinkedIn headline, "About" summary, banner graphic, Featured section, and experience descriptions for maximum executive authority and inbound lead conversion.
-• Full LinkedIn Post Archive: Extract, organize, and import all of my historical LinkedIn posts into a searchable, categorized archive on my new website so my past thought leadership is owned by me and indexed by search engines.
-
-3. Custom Website Development &amp; Lead Generation
-
-• Design &amp; Build: Develop a fast, mobile-responsive, 5-to-7+ page custom personal brand website (e.g., Home, About/Story, Services/Consulting, Speaking/Media, Public Blog/Archive, Contact).
-• Lead Generation &amp; Network Building:
-	• Integrate high-converting lead magnets (e.g., downloadable PDFs/guides) with automated email capture.
-	• Embed a calendar booking system (e.g., Calendly/Cal.com) for discovery calls and networking.
-	• Set up CRM/email newsletter integration (e.g., ConvertKit, Substack, HubSpot, or ActiveCampaign) to nurture leads.
-• SEO &amp; AI Search Optimization: Implement technical SEO, schema markup (Person/Author schema), and foundational entity optimization to help my name rank in both traditional search engines (Google) and AI search tools (ChatGPT, Perplexity, Gemini).
-
-4. Automated Publishing Workflow (Website ↔ LinkedIn)
-
-• Write Once, Publish Everywhere: Build a seamless publishing system where I can write and publish a post on my website's CMS, and it automatically cross-posts or formats/schedules to my LinkedIn profile (via official API, Make/Zapier, or native CMS integration) without manual copy-pasting.
-
-5. Private Blog &amp; Book Development Workspace
-
-• Password-Protected / Private Section: Build a secure, private blogging area on the backend/frontend of the site (accessible only to me and invited editors/beta readers).
-• Book-Structuring Functionality: Configure this private blog with custom taxonomies (e.g., Chapters, Themes, Research Notes, Drafts) and export capabilities (e.g., clean export to Markdown, Word/DOCX, or PDF) so I can write iterative posts over time and easily compile them into a structured manuscript.
-
-Proposal &amp; Quote Requirements
-
-To be considered for this project, please include the following in your bid:
-1. Itemized Quote: Break down your pricing by phase (1. Brand &amp; LinkedIn Strategy, 2. Website Design &amp; Development, 3. LinkedIn Archiving &amp; Automation, 4. Private Book Workspace).
-2. Recommended Tech Stack: Specify which CMS (e.g., WordPress, Webflow, Ghost, Next.js) and automation tools you recommend to achieve the LinkedIn sync and private book-building features reliably.
-3. Timeline: Provide an estimated week-by-week delivery schedule.
-4. Portfolio: Share 2–3 links to executive personal brand websites or content-heavy platforms you have built.
-5. Post-Launch Support: Outline any training, documentation, or maintenance packages included after handover.
-
-Prefer: WordPress is the best platform for your specific goals because it offers unmatched flexibility for custom post types (separating your LinkedIn archive, public blog, and private book chapters) and full ownership of your data without restrictive platform caps.
-
-2. High-Value Business &amp; Lead-Gen Features to Add
-
-Scheduling &amp; Client Management
-
-• Microsoft Teams &amp; Calendar Sync: Integrate a tool like Calendly, Cal.com, or Amelia (WordPress plugin) that connects directly to your Outlook/Google Calendar, detects time zones automatically, and generates unique Microsoft Teams meeting links upon booking.
-• Paid Consulting / Advisory Tiers: Allow visitors to book and pay for 1-on-1 strategy sessions or speaking deposits directly through Stripe/PayPal during the scheduling flow.
-• Automated Reminders &amp; Intake Forms: Require prospects to answer 3–4 qualifying questions (e.g., company size, budget, goal) before confirming a call, followed by automated email/SMS reminders to reduce no-shows.
-
-Lead Capture &amp; Authority Building
-
-• Interactive Lead Magnets / Assessments: Instead of a static PDF, add a short "Readiness Quiz" or self-assessment tool that emails the user a customized scorecard and tags them in your CRM based on their answers.
-• Podcast &amp; Media Appearances Hub: A dedicated, filterable portfolio page with embedded audio/video players for your interviews, plus a one-click "Invite Me to Speak / Podcast" press kit download.
-• Dynamic Social Proof Wall: Automatically pull in and display LinkedIn recommendations, client testimonials, and "As Featured In" media logos across your landing pages.
-
-Network &amp; Community Growth
-
-• VIP / Inner Circle Portal: Expand your private blog setup to include a gated resource library or mastermind hub where select peers, clients, or investors can access exclusive frameworks and comment on early book chapters.
-• Newsletter Referral Engine: Add a "Share with a peer" referral program (via tools like SparkLoop or Beehiiv/ConvertKit) that rewards subscribers with bonus chapters or templates when they refer new executives to your list.
-• Smart AI Chatbot (Trained on Your Content): Embed an AI assistant trained strictly on your resume, archived LinkedIn posts, and articles so visitors can ask questions about your background, frameworks, or speaking availability 24/7.
-
-• Which scheduling and business features (e.g., Teams booking, paid consulting, AI chatbot) you want included
-• Your preferred email/CRM tool (e.g., HubSpot, ConvertKit, ActiveCampaign, Outlook/Microsoft 365)</description></item>
 <item><title>Build Bitcoin Card Trading Platform</title><link>https://www.freelancer.com/projects/backend-development/Build-Bitcoin-Card-Trading-Platform</link><guid isPermaLink="false">freelancer:40875508</guid><pubDate>Sat, 19 Dec 2026 22:11:28 GMT</pubDate><description>15-25 USD/hr | I need a Bitcoin platform focused on enabling individual users to buy and sell Bitcoin with debit or credit cards.
 
 The platform should provide a clear, secure trading experience for individual customers, including account access, card payment integration, Bitcoin purchase and sale flows, transaction records, and appropriate security measures for handling user and payment data.
