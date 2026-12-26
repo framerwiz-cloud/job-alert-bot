@@ -3,22 +3,14 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Create Personal Blog Websites</title><link>https://www.freelancer.com/projects/web-design/Create-Personal-Blog-Websites</link><guid isPermaLink="false">freelancer:40884071</guid><pubDate>Sat, 26 Dec 2026 09:01:40 GMT</pubDate><description>250-750 USD | I need several similar blog websites for sharing my personal articles and stories. I am new to website creation, so I need a straightforward setup that is easy for me to manage and update after delivery.
+
+Each site should support photo galleries and video posts, with a clean, reader-friendly layout suitable for publishing written content and personal media. Please build the websites so they have a consistent style while allowing me to add new articles, images, and videos easily.</description></item>
 <item><title>Paid Membership Ratings Platform</title><link>https://www.freelancer.com/projects/web-development/Paid-Membership-Ratings-Platform</link><guid isPermaLink="false">freelancer:40884069</guid><pubDate>Sat, 26 Dec 2026 08:56:59 GMT</pubDate><description>250-750 USD | I need a membership-based social platform with member profiles, private messaging, a community message board, blogs, and a ratings and reviews feature as the main member experience.
 
 The site should support a $12.99/month membership subscription. Ratings and reviews must be visible only to paid members, while the platform should provide a smooth, secure experience for managing member accounts, content, and community interactions.
 
 Please deliver a fully functional, responsive website with the membership payment flow, user-facing features, and an admin area for managing members, posts, blogs, messages, ratings, and reviews.</description></item>
-<item><title>WordPress Malware Cleanup &amp; Security Hardening</title><link>https://www.freelancer.com/projects/wordpress-security/WordPress-Malware-Cleanup-Security</link><guid isPermaLink="false">freelancer:40884010</guid><pubDate>Sat, 26 Dec 2026 07:55:09 GMT</pubDate><description>2-8 USD/hr | Please do not dump your generic AI proposal on me. Read the job carefully before submitting your proposal, and make sure you meet all requirements. Generic AI proposals will be rejected.
-
-WordPress Hacked Site Malware Removal &amp; Full Security Hardening
-
-Our WordPress site has been compromised. We are noticing suspicious redirects, unexpected files, and potential malware activity. We need an experienced WordPress security specialist to perform a complete cleanup of the infected files and database, remove any backdoors or unauthorized admin accounts, and restore the site to a clean, fully functional state without losing our content or breaking the layout.
-
-Once the infection is completely cleared, we want the site properly hardened against future attacks. This includes updating WordPress core, the theme, and all active plugins safely, resetting critical credentials and security keys, configuring a reliable firewall and malware scanner (such as Wordfence or Cloudflare), and locking down file permissions and login protection (2FA, login attempt limits, and disabling unnecessary remote endpoints).
-
-Before wrapping up, please check whether the domain has been blacklisted by Google or security vendors and verify that the site loads cleanly on both desktop and mobile. When applying, let me know your cleanup process, how soon you can start, and what hosting or WordPress access you need. Further details will be shared with the finalized candidates.
-
-Note: We are an agency handling multiple WordPress and Shopify projects, and we hire freelancers for this ongoing workload. We are targeting cost effective hourly rates, and the right candidates can expect steady, long term work. Freelancers from Pakistan and India are prioritized.</description></item>
 <item><title>WhatsApp AI Sales Agent Integration</title><link>https://www.freelancer.com/projects/ai-chatbot-development/WhatsApp-Sales-Agent-Integration</link><guid isPermaLink="false">freelancer:40883993</guid><pubDate>Sat, 26 Dec 2026 07:38:28 GMT</pubDate><description>2-8 USD/hr | We sell products through both our WordPress website and WhatsApp. Customers who already know what they want can check out directly on the site, while anyone who wants to ask questions or discuss options should be able to click a floating WhatsApp button on our website to start a chat instantly. We need someone to set up this website-to-WhatsApp flow using the official WhatsApp Business API (or a reliable platform like Twilio/360dialog/Meta Cloud API).
 
 Behind that WhatsApp chat, we want an AI sales and support agent that acts as our first point of contact. The agent should converse naturally with customers, ask clarifying questions to understand their needs, recommend relevant products from our catalog, and answer common questions about pricing, availability, or shipping—guiding ready buyers back to a checkout link or capturing their lead details.
@@ -629,9 +621,6 @@ The scope includes:
 - Payments, shipping, and checkout settings
 
 Please create a clean, easy-to-use Shopify store that is ready for customers to browse products, place orders, and complete checkout.</description></item>
-<item><title>Software Download Store Website</title><link>https://www.freelancer.com/projects/web-development/Software-Download-Store-Website-40879061</link><guid isPermaLink="false">freelancer:40879061</guid><pubDate>Tue, 22 Dec 2026 11:27:53 GMT</pubDate><description>250-750 EUR | I need a sales website for digital software, apps, or online tools. Customers should be able to browse the products, complete a secure purchase, and download the purchased file or app after payment.
-
-The website should have a clear, professional storefront, product pages with relevant details, and a smooth checkout and download delivery process. Please ensure the download access works reliably after a successful order.</description></item>
 <item><title>Custom Tire and Auto Service Website Development</title><link>https://www.freelancer.com/projects/web-development/Custom-Tire-Auto-Service-Website</link><guid isPermaLink="false">freelancer:40878279</guid><pubDate>Mon, 21 Dec 2026 22:13:53 GMT</pubDate><description>15-25 USD/hr | I'm looking for a developer to create a comprehensive tire and auto service website with an integrated tire database. The platform should be user-friendly and functional, allowing visitors to easily search for tires and book auto service appointments.
 
 Key Features:
