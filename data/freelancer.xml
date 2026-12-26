@@ -3,6 +3,11 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix WordPress Contact Form &amp; Connect Leads to Google Sheets + CRM</title><link>https://www.freelancer.com/projects/api/Fix-WordPress-Contact-Form-Connect</link><guid isPermaLink="false">freelancer:40883889</guid><pubDate>Sat, 26 Dec 2026 06:06:28 GMT</pubDate><description>2-8 USD/hr | We rely on our WordPress contact form to capture incoming business inquiries, but lately some submissions are failing to send or getting lost before reaching our inbox. We need someone to troubleshoot the form configuration, hook it up to a reliable mail delivery setup so notifications arrive instantly, and confirm that form validation works smoothly across both desktop and mobile devices.
+
+Along with fixing the delivery issue, we want every new submission automatically organized so we don't have to copy and paste leads by hand. Please connect the form to a shared Google Sheet and push the contact details—name, email, phone number, message, and submission date—directly into our CRM using a webhook, or a direct API integration.
+
+Once everything is configured, please run a few live test entries to verify that notifications arrive immediately, data maps cleanly to the right columns with no duplicates, and our site layout stays completely intact. When applying, let me know your preferred integration approach and how soon you can have this finished.</description></item>
 <item><title>Bracing Design for Block Grab Tool</title><link>https://www.freelancer.com/projects/mechanical-design/Bracing-Design-for-Block-Grab</link><guid isPermaLink="false">freelancer:40883659</guid><pubDate>Sat, 26 Dec 2026 00:14:05 GMT</pubDate><description>250-750 AUD | I need a design for a block grab tool to enhance efficiency in moving blocks. The tool will be operated by hand.
 
 Key Requirements:
