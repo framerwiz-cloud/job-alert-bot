@@ -3,6 +3,11 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Paid Membership Ratings Platform</title><link>https://www.freelancer.com/projects/web-development/Paid-Membership-Ratings-Platform</link><guid isPermaLink="false">freelancer:40884069</guid><pubDate>Sat, 26 Dec 2026 08:56:59 GMT</pubDate><description>250-750 USD | I need a membership-based social platform with member profiles, private messaging, a community message board, blogs, and a ratings and reviews feature as the main member experience.
+
+The site should support a $12.99/month membership subscription. Ratings and reviews must be visible only to paid members, while the platform should provide a smooth, secure experience for managing member accounts, content, and community interactions.
+
+Please deliver a fully functional, responsive website with the membership payment flow, user-facing features, and an admin area for managing members, posts, blogs, messages, ratings, and reviews.</description></item>
 <item><title>WordPress Malware Cleanup &amp; Security Hardening</title><link>https://www.freelancer.com/projects/wordpress-security/WordPress-Malware-Cleanup-Security</link><guid isPermaLink="false">freelancer:40884010</guid><pubDate>Sat, 26 Dec 2026 07:55:09 GMT</pubDate><description>2-8 USD/hr | Please do not dump your generic AI proposal on me. Read the job carefully before submitting your proposal, and make sure you meet all requirements. Generic AI proposals will be rejected.
 
 WordPress Hacked Site Malware Removal &amp; Full Security Hardening
@@ -22,11 +27,6 @@ For complex inquiries or whenever a customer explicitly asks for a person, the A
 <item><title>Web Page and Simple Mobile App</title><link>https://www.freelancer.com/projects/web-development/Web-Page-Simple-Mobile-App</link><guid isPermaLink="false">freelancer:40883953</guid><pubDate>Sat, 26 Dec 2026 06:56:47 GMT</pubDate><description>30-250 USD | I need a web page and a simple mobile app created. The work should include building both platforms with a clean, user-friendly experience and reliable functionality.
 
 Please share examples of similar website and mobile app projects you have completed, along with the technologies you recommend for this build.</description></item>
-<item><title>Fix WordPress Contact Form &amp; Connect Leads to Google Sheets + CRM</title><link>https://www.freelancer.com/projects/api/Fix-WordPress-Contact-Form-Connect</link><guid isPermaLink="false">freelancer:40883889</guid><pubDate>Sat, 26 Dec 2026 06:06:28 GMT</pubDate><description>2-8 USD/hr | We rely on our WordPress contact form to capture incoming business inquiries, but lately some submissions are failing to send or getting lost before reaching our inbox. We need someone to troubleshoot the form configuration, hook it up to a reliable mail delivery setup so notifications arrive instantly, and confirm that form validation works smoothly across both desktop and mobile devices.
-
-Along with fixing the delivery issue, we want every new submission automatically organized so we don't have to copy and paste leads by hand. Please connect the form to a shared Google Sheet and push the contact details—name, email, phone number, message, and submission date—directly into our CRM using a webhook, or a direct API integration.
-
-Once everything is configured, please run a few live test entries to verify that notifications arrive immediately, data maps cleanly to the right columns with no duplicates, and our site layout stays completely intact. When applying, let me know your preferred integration approach and how soon you can have this finished.</description></item>
 <item><title>Bracing Design for Block Grab Tool</title><link>https://www.freelancer.com/projects/mechanical-design/Bracing-Design-for-Block-Grab</link><guid isPermaLink="false">freelancer:40883659</guid><pubDate>Sat, 26 Dec 2026 00:14:05 GMT</pubDate><description>250-750 AUD | I need a design for a block grab tool to enhance efficiency in moving blocks. The tool will be operated by hand.
 
 Key Requirements:
@@ -632,102 +632,6 @@ Please create a clean, easy-to-use Shopify store that is ready for customers to 
 <item><title>Software Download Store Website</title><link>https://www.freelancer.com/projects/web-development/Software-Download-Store-Website-40879061</link><guid isPermaLink="false">freelancer:40879061</guid><pubDate>Tue, 22 Dec 2026 11:27:53 GMT</pubDate><description>250-750 EUR | I need a sales website for digital software, apps, or online tools. Customers should be able to browse the products, complete a secure purchase, and download the purchased file or app after payment.
 
 The website should have a clear, professional storefront, product pages with relevant details, and a smooth checkout and download delivery process. Please ensure the download access works reliably after a successful order.</description></item>
-<item><title>Meta-Approved Utility Messaging Apps Suppliers</title><link>https://www.freelancer.com/projects/api/Meta-Approved-Utility-Messaging-Apps</link><guid isPermaLink="false">freelancer:40878826</guid><pubDate>Tue, 22 Dec 2026 08:15:33 GMT</pubDate><description>30-250 USD | Meta Approved Apps – Ready for Immediate Delivery – Price Per App
-
-We are looking for existing, fully approved Meta Developer Apps available for immediate delivery.
-
-We are NOT looking for app development or services to obtain new permissions. The apps must already be approved and ready for immediate transfer and use.
-
-We will initially purchase 5 apps, with the possibility of larger orders and a long-term partnership.
-
-Your bid must be the price per app.
-
-Transfer and payment process:
-
-The transfer must take place between Meta Developer profiles. We will provide our Meta Developer profile ID.
-
-A separate milestone will be created for each app.
-
-Once the app is transferred, we will verify administrative control and approved permissions.
-
-The milestone will be released immediately after successful verification.
-
-After payment, we will remove the seller's access from the app.
-
-Required approved permissions:
-
-pages_messaging
-
-pages_utility_messaging
-
-pages_manage_metadata
-
-pages_show_list
-
-pages_read_engagement
-
-pages_read_user_content
-
-pages_manage_engagement
-
-pages_manage_posts
-
-pages_user_locale
-
-pages_user_gender
-
-pages_user_timezone
-
-business_management
-
-read_insights
-
-Business Asset User Profile Access
-
-Utility Messaging (Advanced Access) is mandatory. Human Agent is a plus. Instagram permissions are not required.
-
-Please provide:
-
-Price per app.
-
-List of approved permissions.
-
-Number of apps available for immediate delivery.
-
-Bulk discounts.
-
-All transfers must comply with Meta's policies.
-
-Only apply if you already have approved apps available for immediate transfer. We are not interested in waiting for new approvals.
-
-Facebook Pages / Messenger:
-- pages_messaging
-- human_agent (mandatory)
-- pages_utility_messaging
-- pages_show_list
-- pages_manage_metadata
-- pages_manage_posts
-- pages_read_user_content
-- pages_manage_engagement
-- pages_read_engagement
-- pages_manage_cta
-
-Instagram:
-- instagram_basic
-- instagram_manage_messages
-- instagram_manage_comments
-- instagram_content_publish
-- instagram_manage_insights
-
-Ads / Marketing API:
-- ads_read
-- ads_management
-- read_insights
-
-Basic:
-- business_management
-- public_profile
-- email</description></item>
 <item><title>Custom Tire and Auto Service Website Development</title><link>https://www.freelancer.com/projects/web-development/Custom-Tire-Auto-Service-Website</link><guid isPermaLink="false">freelancer:40878279</guid><pubDate>Mon, 21 Dec 2026 22:13:53 GMT</pubDate><description>15-25 USD/hr | I'm looking for a developer to create a comprehensive tire and auto service website with an integrated tire database. The platform should be user-friendly and functional, allowing visitors to easily search for tires and book auto service appointments.
 
 Key Features:
