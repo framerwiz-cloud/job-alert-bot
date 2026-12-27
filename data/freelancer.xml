@@ -3,6 +3,209 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>تطوير منصة عربية لخدمات الذكاء الاصطناعي</title><link>https://www.freelancer.com/projects/website-design/project-40885216</link><guid isPermaLink="false">freelancer:40885216</guid><pubDate>Sun, 27 Dec 2026 07:51:02 GMT</pubDate><description>5000-10000 USD | # طلب عرض فني ومالي (RFP)
+## تطوير منصة عربية متكاملة لخدمات الذكاء الاصطناعي
+
+### 1. نبذة عن المشروع
+
+نبحث عن شركة تطوير برمجيات محترفة لتنفيذ النسخة الأولى من منصة رقمية متخصصة في جمع وتقديم خدمات الذكاء الاصطناعي من خلال واجهة موحدة وسهلة الاستخدام.
+
+المنصة تستهدف المستخدم العربي، وتعمل بنموذج اشتراكات شهرية وأرصدة استخدام.
+
+نرغب في التعاقد مع شركة تتولى التصميم والتطوير والاختبارات والتسليم والتوثيق والدعم الفني الأولي.
+
+### 2. نطاق المشروع
+
+**المرحلة الأولى – MVP**
+
+المطلوب تنفيذ منصة ويب متجاوبة مع أجهزة الكمبيوتر والهواتف، تشمل:
+
+1. واجهة رئيسية احترافية باللغة العربية مع دعم RTL.
+2. إنشاء حسابات المستخدمين وتسجيل الدخول.
+3. الملف الشخصي وإدارة الحساب.
+4. واجهة محادثة مع نماذج ذكاء اصطناعي متعددة.
+5. إمكانية اختيار النموذج قبل بدء المحادثة.
+6. حفظ المحادثات والرجوع إليها.
+7. التكامل مع عدد محدود من مزودي النماذج عبر API رسمي.
+8. خدمة توليد الصور عبر مزود API واحد على الأقل.
+9. نظام اشتراكات شهرية.
+10. نظام أرصدة واستهلاك.
+11. تسجيل تكلفة كل عملية واستهلاك المستخدم.
+12. لوحة تحكم إدارية.
+13. إدارة المستخدمين والاشتراكات والأرصدة.
+14. تقارير الاستخدام والتكلفة والإيرادات.
+15. وسائل حماية من إساءة الاستخدام.
+16. نظام إشعارات أساسي.
+
+### 3. التكامل مع خدمات الذكاء الاصطناعي
+
+يجب أن تكون بنية النظام قابلة لإضافة مزودين جدد دون إعادة بناء المنصة بالكامل.
+
+نطلب من شركة التطوير:
+
+- إنشاء طبقة تكامل موحدة لمزودي الخدمات.
+- حفظ مفاتيح API على الخادم فقط.
+- عدم تخزين المفاتيح في تطبيقات المستخدم أو المتصفح.
+- تسجيل تكلفة كل طلب.
+- وضع حدود للاستهلاك لكل مستخدم.
+- إمكانية تعطيل أي مزود أو نموذج من لوحة الإدارة.
+- الالتزام بشروط الاستخدام والتراخيص الخاصة بكل مزود.
+
+يُرجى توضيح أسماء المزودين المقترحين وتكاليف تكاملهم بشكل منفصل.
+
+### 4. نظام الاشتراكات والأرصدة
+
+يجب أن يدعم النظام:
+
+- خطة مجانية محدودة.
+- خطط اشتراك مدفوعة.
+- شراء أرصدة إضافية.
+- خصم الرصيد وفق تكلفة العملية.
+- سجل تفصيلي للاستهلاك.
+- إمكانية تعديل الأسعار والحدود من لوحة الإدارة.
+- إيقاف الاستخدام عند نفاد الرصيد أو انتهاء الاشتراك.
+
+يجب عدم تقديم استخدام غير محدود لخدمات مرتفعة التكلفة مثل الفيديو والصوت دون حدود واضحة.
+
+### 5. الدفع الإلكتروني
+
+يرجى اقتراح بوابات دفع مناسبة لشركة مصرية تستهدف العملاء في مصر والسعودية ودول الخليج وبقية الدول العربية.
+
+يجب توضيح:
+
+- الدول والعملات المدعومة.
+- وسائل الدفع المتاحة.
+- رسوم المعاملات.
+- رسوم الاشتراكات المتكررة.
+- آلية الاسترداد والإلغاء.
+- متطلبات تفعيل حساب التاجر.
+
+لا يُشترط على شركة التطوير ضمان قبول بوابة الدفع، لكن يجب أن تصمم النظام بحيث يمكن تغيير مزود الدفع دون إعادة بناء المنصة.
+
+### 6. التصميم وتجربة المستخدم
+
+- تصميم حديث واحترافي.
+- اللغة العربية هي اللغة الأساسية.
+- دعم كامل لاتجاه RTL.
+- تصميم متجاوب مع جميع الشاشات.
+- تجربة استخدام بسيطة للمبتدئين.
+- تصنيف الأدوات حسب الاستخدام.
+- تصميم قابل لإضافة الإنجليزية مستقبلًا.
+
+### 7. البنية التقنية المقترحة
+
+نرحب باقتراح الشركة، مع تفضيل تقنيات قابلة للتوسع مثل:
+
+- Frontend: Next.js أو ما يعادله.
+- Backend: NestJS أو FastAPI أو ما يعادله.
+- Database: PostgreSQL.
+- Cache: Redis عند الحاجة.
+- Cloud Storage لتخزين الملفات.
+- بنية آمنة لإدارة API Keys.
+- نظام مراقبة للأخطاء والأداء والاستهلاك.
+
+يجب توضيح سبب اختيار التقنيات وتكلفة تشغيلها.
+
+### 8. الأمان والخصوصية
+
+- تشفير الاتصالات.
+- حماية الحسابات والجلسات.
+- صلاحيات منفصلة للمستخدمين والإدارة.
+- حماية مفاتيح API.
+- نسخ احتياطي دوري.
+- سجل للعمليات الحساسة.
+- سياسة للاحتفاظ بالبيانات وحذفها.
+- عدم استخدام بيانات العملاء لأغراض تدريب النماذج دون موافقة صريحة.
+- الالتزام بمتطلبات حماية البيانات المعمول بها.
+
+### 9. المخرجات المطلوب تسليمها
+
+1. دراسة المتطلبات الفنية.
+2. تصميم واجهات UI/UX.
+3. الكود المصدري الكامل.
+4. قاعدة البيانات ومخططها.
+5. ملفات إعداد وتشغيل المشروع.
+6. لوحة الإدارة.
+7. تكاملات API.
+8. الاختبارات وتقرير نتائجها.
+9. التوثيق التقني.
+10. دليل استخدام الإدارة.
+11. نشر المنصة على حسابات المالك.
+12. تسليم بيانات الوصول والحسابات.
+13. فترة ضمان ودعم فني بعد الإطلاق.
+
+### 10. الملكية الفكرية
+
+يشترط أن تكون جميع حقوق الملكية الفكرية للكود والتصميمات والواجهات وقاعدة البيانات والمواد التي يتم إنتاجها خصيصًا للمشروع مملوكة لصاحب المشروع بعد سداد المستحقات المتفق عليها.
+
+يجب أن تكون حسابات الاستضافة والدومين ومزودي API وبوابات الدفع باسم صاحب المشروع، مع منح شركة التطوير صلاحيات العمل اللازمة فقط.
+
+يجب الإفصاح عن أي مكتبات أو مكونات أو برمجيات مفتوحة المصدر أو تراخيص خارجية مستخدمة.
+
+### 11. الجدول الزمني
+
+يرجى تقديم جدول زمني واضح يشمل:
+
+- التحليل وتجهيز المتطلبات.
+- التصميم.
+- التطوير.
+- التكاملات.
+- الاختبارات.
+- الإطلاق.
+- التسليم النهائي.
+
+ويجب تحديد المخرجات التي سيتم تسليمها في كل مرحلة.
+
+### 12. العرض المالي المطلوب
+
+نرجو تقديم عرض سعر مفصل يتضمن:
+
+- تكلفة التصميم.
+- تكلفة تطوير الواجهة الأمامية.
+- تكلفة تطوير الخادم وقاعدة البيانات.
+- تكلفة التكامل مع خدمات الذكاء الاصطناعي.
+- تكلفة نظام الاشتراكات والأرصدة.
+- تكلفة لوحة الإدارة.
+- تكلفة الاختبارات والأمان.
+- تكلفة النشر والتشغيل.
+- تكلفة الصيانة والدعم.
+- تكلفة إضافة تطبيقات Android وiOS في مرحلة مستقلة.
+- الضرائب وأي مصروفات إضافية.
+
+يرجى تقديم عرضين:
+
+**العرض الأول:** تنفيذ نسخة MVP ويب فقط.
+
+**العرض الثاني:** تنفيذ نسخة MVP ويب مع تطبيقات Android وiOS.
+
+الميزانية الاسترشادية المتاحة للمرحلة الأولى تتراوح بين 30,000 و60,000 ريال سعودي، ونرحب بتقديم نطاق تنفيذ مرحلي يناسب هذه الميزانية.
+
+### 13. معلومات الشركة المطلوبة من مقدم العرض
+
+يرجى إرفاق:
+
+- نبذة عن الشركة وسابقة الأعمال.
+- روابط مشاريع مشابهة.
+- خبرة التكامل مع APIs للذكاء الاصطناعي.
+- الفريق المسؤول عن المشروع.
+- اسم مدير المشروع.
+- الجدول الزمني.
+- التكلفة التفصيلية.
+- شروط الدفع.
+- مدة الضمان.
+- تكلفة الدعم بعد الإطلاق.
+
+### 14. شروط التعاقد
+
+- دفعات مرتبطة بمراحل تسليم قابلة للاختبار.
+- عدم سداد كامل قيمة المشروع مقدمًا.
+- عدم استخدام خدمات أو APIs مدفوعة دون موافقة المالك.
+- عدم ربط المشروع بحسابات شخصية تابعة لشركة التطوير.
+- تسليم الكود المصدري والتوثيق.
+- تحديد آلية قبول أو رفض كل مرحلة.
+- تحديد تكلفة أي تغيير خارج نطاق العمل مسبقًا.
+
+**نرجو إرسال العرض الفني والمالي بصورة منفصلة، مع توضيح جميع الافتراضات والاستثناءات.**</description></item>
 <item><title>Laravel Creator Content Platform</title><link>https://www.freelancer.com/projects/payment-processing/Laravel-Creator-Content-Platform</link><guid isPermaLink="false">freelancer:40885039</guid><pubDate>Sun, 27 Dec 2026 05:37:16 GMT</pubDate><description>1500-3000 USD | I need a scalable Laravel platform where creators can sell both videos and pictures. The platform must support pay-per-view individual posts, pay-to-download individual files, and monthly access without automatic renewal.
 
 I need clear user roles and permissions for Super Admin, Admin, Models/Creators, and Customers. Creators should be able to upload and manage their content, while customers can purchase access through the available purchase options.
@@ -490,11 +693,6 @@ Ideal skills and experience:
 - Ability to create content that builds trust and showcases work.
 
 Please provide samples of previous work and a brief outline of your approach.</description></item>
-<item><title>Profitable Beauty Dropshipping Store</title><link>https://www.freelancer.com/projects/dropshipping/Profitable-Beauty-Dropshipping-Store</link><guid isPermaLink="false">freelancer:40881439</guid><pubDate>Thu, 24 Dec 2026 03:33:15 GMT</pubDate><description>250-750 CAD | I want a fully set up Shopify dropshipping store focused on unique, top-rated beauty and personal care products for adults of all ages.
-
-The store should be ready to launch, including product research and selection, supplier setup, product listings, store design, essential pages, payment and shipping configuration, and the accounts needed to operate the business. I also need the store handed over with all access details so I can manage it directly.
-
-The goal is to receive a professional, conversion-focused store that is ready to start selling, with products chosen for strong demand and profit potential.</description></item>
 <item><title>Hostinger Website Redesign &amp; SEO</title><link>https://www.freelancer.com/projects/content-management-system/Hostinger-Website-Redesign-SEO</link><guid isPermaLink="false">freelancer:40881316</guid><pubDate>Thu, 24 Dec 2026 00:55:40 GMT</pubDate><description>15-25 AUD/hr | Hostinger Website Redesign – Layout, Mobile Optimisation &amp; SEO
 
 Business: RackSpec – Independent Pallet Racking Inspections
