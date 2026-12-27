@@ -3,6 +3,15 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Laravel Creator Content Platform</title><link>https://www.freelancer.com/projects/payment-processing/Laravel-Creator-Content-Platform</link><guid isPermaLink="false">freelancer:40885039</guid><pubDate>Sun, 27 Dec 2026 05:14:29 GMT</pubDate><description>1500-3000 USD | I need a scalable Laravel platform where creators can sell both videos and pictures. The platform must support pay-per-view individual posts, pay-to-download individual files, and monthly access without automatic renewal.
+
+I need clear user roles and permissions for Super Admin, Admin, Models/Creators, and Customers. Creators should be able to upload and manage their content, while customers can purchase access through the available purchase options.
+
+The platform will collect customer payments and pay creators later, so the build needs commission tracking, creator earnings balances, payout management, and reporting for platform and creator revenue.
+
+CCBill compliance must be considered from day one, including an architecture that supports its payment and content-access requirements. The codebase should be clean, secure, maintainable, and structured to grow with additional platform features over time.
+
+I already a approved ccbill merchant account</description></item>
 <item><title>Elementor Business Website Development</title><link>https://www.freelancer.com/projects/elementor/Elementor-Business-Website-Development</link><guid isPermaLink="false">freelancer:40885004</guid><pubDate>Sun, 27 Dec 2026 04:43:42 GMT</pubDate><description>250-750 AUD | I need a WordPress website built with Elementor to showcase my business and services. The site should have a professional, user-friendly design and include these pages:
 
 - Home
@@ -591,11 +600,6 @@ Founder | RackSpec
 See live website in mock up phase https://rackspec.com.au/ 
 
 INSPECT • ASSESS • PROTECT</description></item>
-<item><title>Personal Brand Portfolio Website</title><link>https://www.freelancer.com/projects/web-design/Personal-Brand-Portfolio-Website</link><guid isPermaLink="false">freelancer:40881233</guid><pubDate>Wed, 23 Dec 2026 22:10:46 GMT</pubDate><description>250-750 USD | I want to build a warm and personal portfolio website that helps me strengthen my personal brand, grow my network, and connect with new people.
-
-The site should present my background clearly and professionally while still feeling approachable. It needs dedicated sections for my about me content, skills, and contact details, with a responsive design that works smoothly across desktop and mobile devices.
-
-Please create a polished, easy-to-navigate website that I can use as the foundation for marketing my profile and building meaningful professional connections.</description></item>
 <item><title>Hipcamp Advertising and WordPress Booking Setup</title><link>https://www.freelancer.com/projects/facebook-ads/Hipcamp-Advertising-WordPress-Booking</link><guid isPermaLink="false">freelancer:40879864</guid><pubDate>Tue, 22 Dec 2026 22:39:00 GMT</pubDate><description>15-25 USD/hr | I need help choosing whether Facebook advertising or Google advertising will work best for promoting my place to stay or camp, with a focus on attracting families and casual weekend visitors.
 
 I also need improvements made to my WordPress website so it presents the booking process clearly and professionally. This includes creating a customer agreement-style booking or buy button that sends visitors directly to my Hipcamp booking page when clicked.  Hipcamp.com
