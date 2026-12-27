@@ -3,6 +3,64 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Auto Parts Business Website</title><link>https://www.freelancer.com/projects/web-design/Auto-Parts-Business-Website</link><guid isPermaLink="false">freelancer:40885432</guid><pubDate>Sun, 27 Dec 2026 11:44:19 GMT</pubDate><description>30-250 USD | I need a professional website that presents my auto parts business and clearly explains what we offer. The site should include an introduction to the business and make it easy for visitors to understand our services and contact us.
+
+Please create a clean, trustworthy, and mobile-friendly design that suits the automotive industry. The finished website should be easy for me to update and ready to publish.</description></item>
+<item><title>Hostinger Website Builder Fixes, GTM Tracking &amp; PPC Landing Pages (UK Trade Site)</title><link>https://www.freelancer.com/projects/web-development/Hostinger-Website-Builder-Fixes-GTM</link><guid isPermaLink="false">freelancer:40885431</guid><pubDate>Sun, 27 Dec 2026 11:43:49 GMT</pubDate><description>250-750 USD | We need an experienced web developer familiar with Hostinger Website Builder, Google Tag Manager (GTM), and PPC landing page conversion optimisation to fix several urgent issues on our live 25-page UK service website and build new PPC landing pages ahead of a Google Ads launch.
+
+Exact URLs, assets, GTM/Google Ads access, wireframes, and copy outlines will be provided privately once awarded. Please quote a fixed price broken down by the phases below, plus your estimated turnaround time.
+
+PHASE 1 — URGENT PRE-LAUNCH FIXES (ALL 25 PAGES)
+
+1. Header Logo &amp; Phone Number: Our current header logo graphic has an incorrect phone number baked into the image. Remove the phone number from the logo artwork so it is a clean brand mark only (linking to the homepage), and display our correct freephone number as clickable live HTML text (tel: link) visible on both desktop and mobile.
+
+2. Fix Thank-You Page: Replace an incorrect phone number in the body text and its tel: link with the correct number; fix a small copy typo; set a unique page title and meta description; add noindex, nofollow and remove the thank-you page from the XML sitemap; add a 301 redirect from the trailing-slash version (currently 404) to the live thank-you URL.
+
+3. Fix Call Buttons on 4 Service Pages: Update the "Call Us Now" button links on 4 service pages from the incorrect tel: number to the correct one, and display the phone digits as live text alongside the button label.
+
+4. Footer Fixes (All 25 Pages): Remove or fix a broken footer background image (srcset="null..." with missing src) appearing site-wide, and update or hide 3 footer social icons currently pointing to a sister company.
+
+PHASE 2 — CONVERSION, FORM &amp; GTM TRACKING UPGRADES
+
+1. Mobile Sticky Call Bar: Add a persistent bottom bar on mobile screens (&lt;768px) with a live tap-to-call button and a "Request Callback" button that scrolls to or opens the quote form, with proper bottom padding.
+
+2. Replace mailto: Quote Buttons: Update 3 quote/consultation CTA buttons (on the homepage, About page, and Services page) so they go to the tracked enquiry form instead of opening an email client.
+
+3. Upgrade Enquiry Forms: Update all site enquiry forms to include required Phone Number and Postcode fields, a Project Type dropdown, and an optional Site Photos / Plans upload. Add hidden attribution fields (gclid, utm_source, utm_medium, utm_campaign, utm_term, landing_page) captured from URL parameters into sessionStorage so they persist across pages and pass through with the enquiry notification. (If Hostinger's native form cannot support hidden fields or file uploads, implement a clean embedded form that redirects to the thank-you page.)
+
+4. GTM &amp; Google Ads Conversion QA:
+   - Verify our existing thank-you conversion fires once per submission, including when ?gclid= parameters are present (adjust trigger from exact URL to Page Path if needed).
+   - Verify our phone-click conversion fires on all new tel: links.
+   - Enable Enhanced Conversions for Leads (hashed email &amp; phone) and configure Google Website Call Conversions / dynamic number insertion on our live text freephone number.
+   - Confirm that sister-company tags inside the same GTM container remain strictly scoped to the sister domain and never fire on this site.
+
+PHASE 3 — NEW PPC LANDING PAGES &amp; EXISTING PAGE UPGRADES
+
+1. Build 3 New Dedicated PPC Landing Pages (mobile-first, fast loading, matching existing site styling, with above-the-fold tap-to-call + postcode callback form, trust strip, scope of works, regional coverage, project proof, and FAQ schema):
+   - 1 Regional Geo Hub landing page (covering London and 6 surrounding Home Counties, ideally with lightweight ?area= headline personalisation or modular county sections)
+   - 2 Core Service landing pages
+2. Optional Additional Landing Pages (please quote separately as add-ons):
+   - 2 further specialist service landing pages (same template and structure)
+3. Upgrade 3 Existing Service Pages: Tighten hero copy and H1s for PPC relevance, add above-the-fold phone CTA and form placement, service-specific proof, and FAQ schema.
+
+PHASE 4 — TECHNICAL &amp; SEO CLEANUP
+
+- Add a single H1 to 5 project pages currently missing one.
+- Give all 15 project pages unique page titles and meta descriptions (currently duplicated).
+- Fix a spelling typo in the page title of the About page.
+- Upload a proper favicon (48x48+ and 180x180 Apple touch icon) and a 1200x630 og:image.
+
+SIGN-OFF REQUIREMENTS
+
+- Site-wide source check confirms zero remaining instances of the old/incorrect phone number.
+- Full desktop and mobile QA across all modified and new pages.
+- GTM Preview / Tag Assistant verification showing conversions firing cleanly in a named GTM version.
+
+TO BE CONSIDERED, PLEASE INCLUDE IN YOUR BID:
+
+1. Confirmation that you have worked with Hostinger Website Builder before (and how you would handle hidden gclid form fields on it).
+2. A fixed-price breakdown across Phases 1–4 (plus the 2 optional landing pages priced separately) and your estimated timeline.
+3. Examples of 2–3 mobile-first lead-generation landing pages you have built.</description></item>
 <item><title>Modern Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Website-Redesign-40885302</link><guid isPermaLink="false">freelancer:40885302</guid><pubDate>Sun, 27 Dec 2026 09:15:58 GMT</pubDate><description>2-8 USD/hr | I want to reshape my existing website with a more modern, professional appearance. The new design should feel clean and minimal, using plenty of white space to improve readability and create a polished user experience.
 
 The redesign should cover:
@@ -670,37 +728,6 @@ Payment
 Payment is made only for leads that meet all the requirements above. I would like to start with a small trial of 2 leads, with the possibility of ongoing work if the quality is good.
 
 Please explain your lead generation methods and how you verify customer interest and permission to be contacted.</description></item>
-<item><title>Online Art Gallery Development</title><link>https://www.freelancer.com/projects/web-development/Online-Art-Gallery-Development-40881840</link><guid isPermaLink="false">freelancer:40881840</guid><pubDate>Thu, 24 Dec 2026 10:16:01 GMT</pubDate><description>250-750 USD | I'm looking for an experienced web developer to create a sophisticated online platform to showcase and sell original physical artworks.
-
-Key Features:
-- High-quality image display for artworks and high-resolution zoom or close up.
-- Elegant typography
-- Artist profiles and descriptions
-- Enquiry system for potential buyers
-- Secure and user-friendly navigation
-
-Ideal Skills and Experience:
-- Expertise in e-commerce website development
-- Strong design skills for an appealing, art-centric layout
-- Experience with enquiry or contact forms integration
-- Knowledge of SEO to enhance site visibility
-
-Please include examples of previous similar work in your bids.</description></item>
-<item><title>Website Redesign for Increased Enquiries</title><link>https://www.freelancer.com/projects/web-design/Website-Redesign-for-Increased-Enquiries</link><guid isPermaLink="false">freelancer:40881659</guid><pubDate>Thu, 24 Dec 2026 07:13:55 GMT</pubDate><description>250-750 CAD | I'm looking for an experienced web designer to improve an existing website. The goal is to get more customer enquiries.
-
-The following areas need improvement:
-
-- Homepage: Refine the message and optimize call-to-action buttons.
-- Service Pages: Enhance content and streamline the contact form.
-- Trust Elements: Add and improve customer reviews, showcase past work, and include additional trust details.
-
-Ideal skills and experience:
-
-- Strong portfolio in web design, particularly for service-based businesses.
-- Proven track record in increasing customer enquiries through effective design.
-- Ability to create content that builds trust and showcases work.
-
-Please provide samples of previous work and a brief outline of your approach.</description></item>
 <item><title>Hostinger Website Redesign &amp; SEO</title><link>https://www.freelancer.com/projects/content-management-system/Hostinger-Website-Redesign-SEO</link><guid isPermaLink="false">freelancer:40881316</guid><pubDate>Thu, 24 Dec 2026 00:55:40 GMT</pubDate><description>15-25 AUD/hr | Hostinger Website Redesign – Layout, Mobile Optimisation &amp; SEO
 
 Business: RackSpec – Independent Pallet Racking Inspections
