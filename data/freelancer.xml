@@ -3,6 +3,19 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Secure Cloudflare Media Player Integration</title><link>https://www.freelancer.com/projects/cloudflare/Secure-Cloudflare-Media-Player</link><guid isPermaLink="false">freelancer:40886007</guid><pubDate>Sun, 27 Dec 2026 20:55:57 GMT</pubDate><description>30-250 USD | I need my custom-built website and hosting platform connected to my Cloudflare account to deliver purchased branded media through a secure, branded player.
+
+The first version must support all content types, including downloadable print files, along with music, audio, flipbooks, and narrated stories. After a customer completes a purchase, they should receive login credentials by email that grant access only to the content they purchased.
+
+All media will be streamed or delivered from my secure Cloudflare account. I need the player, files, and access controls designed to prevent resale, redistribution, unauthorized downloads where applicable, and account sharing. Access must be tied to a specific email address so I can identify misuse and cancel access when necessary.
+
+The completed integration should securely connect purchase records from my website with Cloudflare-hosted content, automatically provision buyer access after purchase, and ensure each buyer can only access their own purchased media.
+
+The example website that will link with Cloudflare and the customer's media files will look similar to this. Product purchases will occur through Stripe on my website with custom email being sent to the buyer with link and access to the media player app and their music files on Cloudflare.
+
+I will send screenshots of the media website once freelancers express interest in the project.
+
+Please provide a guestimate of costs. I will build the website, connect payment processor, set up buckets on Cloudflare. I need integration to email send after purchase, cloudflare integration for streaming purchased files and login verfication to Cloudflare files after purchase.</description></item>
 <item><title>Launch Ottawa Paving Business Plan</title><link>https://www.freelancer.com/projects/website-design/Launch-Ottawa-Paving-Business-Plan</link><guid isPermaLink="false">freelancer:40885925</guid><pubDate>Sun, 27 Dec 2026 19:21:12 GMT</pubDate><description>750-1500 CAD | NATIONAL CAPITALS PAVING
 
 Company Development – Specifications &amp; Scope of Work
@@ -902,13 +915,6 @@ Before launch, I need every purchase flow, download, streaming link, QR ticket, 
 <item><title>Developer Partner and Virtual Assistant</title><link>https://www.freelancer.com/projects/web-development/Developer-Partner-Virtual-Assistant</link><guid isPermaLink="false">freelancer:40882559</guid><pubDate>Thu, 24 Dec 2026 23:34:50 GMT</pubDate><description>250-750 USD | I need an all-round partner who can support both the technical and day-to-day side of my project. This includes building and improving a website or app, managing messages, schedules, and administrative work, and helping with sales, marketing, and overall business growth.
 
 I want someone reliable, proactive, and comfortable taking responsibility across development, virtual assistance, and business support. Please share your relevant experience and how you can contribute as a long-term partner.</description></item>
-<item><title>Driver Education Portal Website</title><link>https://www.freelancer.com/projects/web-development/Driver-Education-Portal-Website</link><guid isPermaLink="false">freelancer:40882231</guid><pubDate>Thu, 24 Dec 2026 16:21:00 GMT</pubDate><description>30-250 USD | I need a fresh new website to replace the current WordPress site, drivereducation360.com. The new site should support future edits using Claude AI and provide secure, easy-to-use dashboards for students, parents or guardians, and teachers/office staff.
-
-The main priority is to build a complete system where all core functions work together, including portals, scheduling for classes and driving lessons, payments, required parent-signed terms/forms, attendance tracking, grades, and document uploads.
-
-The website should allow us to manage student records, class schedules, driving schedules, payments, attendance, grades, and uploaded documents in one place. Parents or guardians need access to review and sign required terms, while students and teachers should have the appropriate information and tools available through their own dashboards.
-
-I am open to the best technical approach. A custom PHP website may be a better fit than WordPress, but I am open to WordPress or another practical solution if it can securely support these portal and management features while remaining maintainable for future updates.</description></item>
 <item><title>Hostinger Website Redesign &amp; SEO</title><link>https://www.freelancer.com/projects/content-management-system/Hostinger-Website-Redesign-SEO</link><guid isPermaLink="false">freelancer:40881316</guid><pubDate>Thu, 24 Dec 2026 00:55:40 GMT</pubDate><description>15-25 AUD/hr | Hostinger Website Redesign – Layout, Mobile Optimisation &amp; SEO
 
 Business: RackSpec – Independent Pallet Racking Inspections
