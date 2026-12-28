@@ -3,6 +3,11 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build Three Animated Laravel Websites</title><link>https://www.freelancer.com/projects/3d-animation/Build-Three-Animated-Laravel-Websites</link><guid isPermaLink="false">freelancer:40886979</guid><pubDate>Mon, 28 Dec 2026 12:49:44 GMT</pubDate><description>30-250 USD | I need three Laravel websites built quickly. I will provide a complete design file with all pages for each website.
+
+Please implement the designs accurately and add animated 3D background effects throughout the sites. The effects must work smoothly on both phones and computers.
+
+The final deliverable should include three responsive, functional Laravel websites that match the provided designs and have polished 3D animated backgrounds.</description></item>
 <item><title>Portuguese Website Copywriting</title><link>https://www.freelancer.com/projects/portuguese-translator/Portuguese-Website-Copywriting</link><guid isPermaLink="false">freelancer:40886505</guid><pubDate>Mon, 28 Dec 2026 07:07:44 GMT</pubDate><description>250-750 USD | I need clear, engaging Portuguese copy for website pages aimed at everyday consumers. The content should explain our services or products in a simple, persuasive way that is easy to understand and helps visitors quickly see the value we offer.
 
 Please provide polished, accurate copy that matches a professional brand voice and is ready to use on the website.</description></item>
@@ -824,31 +829,6 @@ Please include the following in your proposal:
 - Your monthly rate.
 
 We are interested in establishing a long-term working relationship with a reliable SEO professional who prioritizes quality over quantity and can contribute to the sustainable growth of Mecella WP.</description></item>
-<item><title>AI Medical Tourism Platform Development</title><link>https://www.freelancer.com/projects/mobile-app-development/Medical-Tourism-Platform-Development</link><guid isPermaLink="false">freelancer:40883476</guid><pubDate>Fri, 25 Dec 2026 18:45:41 GMT</pubDate><description>250-750 USD | Build an AI-Powered Medical Tourism Platform — Website, PWA, Android &amp; iOS
-
-We are seeking an experienced developer or development team to build a complete medical tourism management platform covering patient enquiries, clinical coordination, treatment-related services, travel, payments and follow-up.
-
-Required delivery: Responsive website, installable PWA, Android app and iOS app, sharing one backend and synchronised records. All four must support the complete authorised functionality—not reduced versions.
-
-Core requirements:
-
-- Multilingual AI assistant : including English, with RTL support; voice and text interaction, document/image/video uploads, missing-information questions, approved clinical-response translation and next-step guidance. AI must remain under human supervision.
-- Fourteen role-based dashboards: Patients, caretakers, providers, clinical/finance/operations administrators, case managers, field staff and geographical administrators.
-- Patient journey management: Structured intake, secure medical records, clinical review, tele-consultation, versioned estimates, consent and a twenty-one-stage tracker.
-- Provider operations: Verified onboarding, service listings, quotations, case-linked bookings, approvals, completion evidence and settlements.
-- Finance: Four wallet balances, deposits, invoices, refunds, reconciliation, separate staff-expense wallets and approved payment gateways. Read-only accountant access.
-- Travel and field coordination: Visa/passport tracking, itineraries, accommodation, transfers, pickup tasks, staff rotation, SOS and follow-up. Manual-assisted travel workflows must operate where APIs are unavailable.
-- Private communication: Case-specific chat, voice, images, videos and documents. Only concerned, authorised stakeholders participate.
-- Automation and integrations: Approved LLMs, OpenRouter, relevant Zoho services, email, SMS, WhatsApp, Telegram and push notifications.
-- Reporting and security: At least fifteen exportable reports, permission-controlled access, audit history, encrypted backups and tested restoration.
-
-The platform will run on Client-controlled infrastructure, repositories and service accounts. Confidential information must not be reused or submitted to unapproved external AI services.
-
-Delivery includes: UX/UI and Figma designs, development, integrations, continuous testing, three complete mock-patient journeys, production deployment, app-store submission work, source code, documentation and training. Include six months’ software support, support for the first three real-patient cycles and one month of clearly defined digital marketing services.
-
-Please submit: Relevant live healthcare and mobile-app examples, proposed architecture, team details, fixed-price quotation, milestone-wise features and dates, recurring service costs, dependencies and explicit exclusions.
-
-Payments will use Freelancer milestones, released after working demonstrations, testing, correction and written acceptance. The detailed SRS will be shared privately under NDA.</description></item>
 <item><title>Premium Web Designer for Live Collaboration</title><link>https://www.freelancer.com/projects/animation/Premium-Web-Designer-for-Live</link><guid isPermaLink="false">freelancer:40882886</guid><pubDate>Fri, 25 Dec 2026 09:25:19 GMT</pubDate><description>15-25 USD/hr | I am an experienced software engineer building premium, award-level websites using AI-assisted development tools, Next.js and GSAP.
 I am looking for a talented creative web designer who can work directly with me through live screen-sharing and Figma collaboration sessions.
 My objective is not to outsource website development but to collaborate with someone who has exceptional visual taste and can elevate my existing designs.
