@@ -150,29 +150,6 @@ The main goal is to ensure visitors can effortlessly buy a product or package. I
 - Attention to detail and a keen eye for aesthetics
 
 Looking forward to your proposals!</description></item>
-<item><title>Build Multi-Tenant WhatsApp SaaS Platform</title><link>https://www.freelancer.com/projects/full-stack-development/Build-Multi-Tenant-WhatsApp-SaaS</link><guid isPermaLink="false">freelancer:40886333</guid><pubDate>Mon, 28 Dec 2026 04:44:49 GMT</pubDate><description>200-300 USD | IMPORTANT BUDGET NOTE: The $200 budget listed on this project is a placeholder only for posting purposes, as we are open to market estimates. Please review the attached System Blueprint PDF carefully and submit your actual, realistic quote and timeline based on the full scope.
-We are looking for a Senior Full-Stack Developer or Software Agency to build a complete Multi-Tenant WhatsApp Business Cloud API SaaS Platform from scratch (v1.0).
-
-Key Scope &amp; Features (Full details in attached PDF):
-
-• Onboarding: Standalone tenant registration (2FA, RBAC) + Meta Embedded Signup (one-click WABA &amp; phone connection).
-• Hybrid Billing &amp; ZATCA: SaaS subscriptions + dual WhatsApp billing (Direct Meta BYOC &amp; Prepaid Reseller Wallet with dynamic markup) + Saudi payment gateways (Moyasar/Tap/HyperPay) &amp; ZATCA e-invoicing.
-• Developer Hub: Unified REST API wrapping Meta Cloud API, Webhook forwarder, and Swagger docs.
-• Campaigns &amp; Templates: Visual template builder (Meta sync), CSV contact manager, and queue-based bulk broadcasting.
-• Inbox &amp; Chatbot: Real-time WebSockets shared team inbox + drag-and-drop visual chatbot builder.
-• Super Admin: Full tenant, subscription, pricing markup, and system queue management.
-
-Tech Stack &amp; Requirements:
-
-• UI/UX: Native Arabic (Primary RTL) &amp; English (LTR) support.
-• Stack: Next.js (Tailwind CSS), Node.js (NestJS) / Laravel / FastAPI, PostgreSQL, Redis + BullMQ, WebSockets, Docker.
-• Security: AES-256 token encryption, Webhook signature validation, and full Git source code handover.
-
-Mandatory Screening (Start your bid with "CLOUD-WABA"):
-
-1. Share links/demos of WhatsApp Cloud API or multi-tenant SaaS platforms you have built.
-2. Confirm your experience with Meta Embedded Signup &amp; Credit Lines.
-3. Provide your actual total cost estimate, proposed tech stack, timeline, and milestone breakdown.</description></item>
 <item><title>Full-Stack Technical Lead Needed</title><link>https://www.freelancer.com/projects/full-stack-development/Full-Stack-Technical-Lead-Needed</link><guid isPermaLink="false">freelancer:40886312</guid><pubDate>Mon, 28 Dec 2026 04:28:39 GMT</pubDate><description>250-750 USD | Summary
 We are seeking an experienced and versatile Full-Stack Technical Lead to take ownership of the end-to-end development, architecture, and ongoing technical support for our global products. In this remote leadership role, you will lead backend architectural decisions, maintain our Electron-based desktop application, drive product security and incident resolution, and spearhead the adoption of AI-driven engineering practices while collaborating closely with distributed international teams.
 
