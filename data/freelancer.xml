@@ -22,69 +22,6 @@ I need the completed work delivered by Friday. Please share relevant portfolio e
 The website should clearly cover cases involving scams or fraud, lost wallet access or passwords, and funds sent to the wrong address. Clients must be able to securely submit their basic contact details, a short description of their situation, wallet addresses, and transaction details.
 
 The finished site should be trustworthy, easy to navigate, mobile-friendly, and built with a clear enquiry or case-submission flow.</description></item>
-<item><title>Build Scalable E-Commerce Platform</title><link>https://www.freelancer.com/projects/full-stack-development/Build-Scalable-Commerce-Platform</link><guid isPermaLink="false">freelancer:40887354</guid><pubDate>Mon, 28 Dec 2026 18:01:49 GMT</pubDate><description>15-25 USD/hr | I’m planning to build a modern, scalable e-commerce webstore, and I’m looking for an experienced full-stack developer who can manage the entire development process from start to finish.
-
-The goal is to create a professional online shopping platform where customers can browse products, search and filter items, manage shopping carts, and complete orders through a smooth and intuitive experience.
-
-1. Customer-Facing Website
-
-Modern, responsive homepage with featured products and categories.
-
-Product listings with search, filtering, and sorting.
-
-Product detail pages with images, descriptions, pricing, and stock availability.
-
-Shopping cart and streamlined checkout process.
-
-Customer registration, authentication, and profile management.
-
-Order history and order tracking.
-
-Wishlist and customer reviews.
-
-2. Admin Dashboard
-
-Dashboard displaying sales, revenue, orders, and customer analytics.
-
-Product, category, and inventory management.
-
-Order processing and status management.
-
-Customer management.
-
-Discount codes and promotional campaigns.
-
-Sales reports and analytics.
-
-3. Recommended Technical Stack
-
-Frontend: Next.js, React, TypeScript, Tailwind CSS.
-
-Backend: Node.js, NestJS.
-
-Database: PostgreSQL, Redis.
-
-ORM: Prisma.
-
-Authentication: Auth.js.
-
-Cloud Storage: AWS S3.
-
-Infrastructure: AWS, Vercel.
-
-Testing: Jest, Playwright.
-
-I'm open to your technical recommendations if you can suggest a better approach for scalability, performance, and maintainability.
-
-4. Development Expectations
-
-I expect you to take ownership of the complete development lifecycle, including system architecture, UI/UX implementation, frontend and backend development, database design, testing, and deployment.
-
-The application should have clean architecture, secure authentication, optimized performance, responsive layouts, SEO-friendly pages, and cross-browser compatibility.
-
-Before starting, I'd like you to review the requirements, propose the system architecture, identify potential technical challenges, and provide a realistic timeline with clear milestones.
-
-Final Goal: Deliver a fully functional, production-ready e-commerce platform with a polished customer-facing storefront and a comprehensive admin dashboard. The codebase should be clean, scalable, well-documented, and easy to extend.</description></item>
 <item><title>Party Rental WordPress Booking Site</title><link>https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site</link><guid isPermaLink="false">freelancer:40887330</guid><pubDate>Mon, 28 Dec 2026 17:44:19 GMT</pubDate><description>250-750 USD | I need a new WordPress website for a startup party rental business that creates a professional online presence and makes it easy for customers to book rental items and pay a deposit online.
 
 The site should showcase our inventory across:
