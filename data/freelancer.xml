@@ -94,16 +94,6 @@
     Provide a summary of completed work.
 
     Recommend future improvements.</description></item>
-<item><title>WordPress Community &amp; DIY Project Developer (Hometalk Style + Claude MCP &amp; AI Images)</title><link>https://www.freelancer.com/projects/web-development/WordPress-Community-DIY-Project</link><guid isPermaLink="false">freelancer:40886077</guid><pubDate>Sun, 27 Dec 2026 22:25:23 GMT</pubDate><description>250-750 USD | . I am looking for an experienced WordPress developer to build a DIY construction and home improvement community website modeled after Hometalk.com. I already have my domain and a GreenGeeks 4GB VPS ready.
-Core Requirements:
-1. Theme &amp; Layout: Build on Kadence or Blocksy with a clean, visual card/grid layout for DIY tutorials, categorized by project type (Build, Paint, Organize, etc.).
-2. Member Accounts &amp; Social Integration: Full user registration, member profiles, user following, bookmarking/saving projects, and commenting/Q&amp;A functionality (e.g., BuddyPress/BuddyBoss).
-3. Frontend Project Submissions: Logged-in members must be able to submit their own step-by-step DIY projects (title, materials/tools list, step-by-step text, and step photos) from the frontend, routed to an admin approval queue.
-4. Claude AI Article Workflow Install and configure a WordPress MCP server plugin (such as Easy MCP AI or SPD MCP) over HTTPS so I can connect my Claude subscription to generate 3–4 structured DIY articles per week directly into WordPress as Drafts for my review before publishing.
-5. AI Image Generation: Install and configure Media Lume (or equivalent Media Library AI generator) so I can generate header images and individual step-by-step photos directly inside the post editor.
-6. Monetization: Configure Ad Inserter (or similar) to automatically display multiple ad units within articles (after intro, between steps, and sidebar) without breaking mobile layout.
-7. VPS Optimization: Configure basic caching and image compression so the site runs fast on a 4GB VPS.
-To Apply: Please share 1–2 examples of WordPress membership/directory sites you have built and confirm you are familiar with setting up WordPress MCP plugins for Claude.</description></item>
 <item><title>Secure Cloudflare Media Player Integration</title><link>https://www.freelancer.com/projects/cloudflare/Secure-Cloudflare-Media-Player</link><guid isPermaLink="false">freelancer:40886007</guid><pubDate>Sun, 27 Dec 2026 20:55:57 GMT</pubDate><description>30-250 USD | I need my custom-built website and hosting platform connected to my Cloudflare account to deliver purchased branded media through a secure, branded player.
 
 The first version must support all content types, including downloadable print files, along with music, audio, flipbooks, and narrated stories. After a customer completes a purchase, they should receive login credentials by email that grant access only to the content they purchased.
@@ -990,6 +980,17 @@ Remote, hourly paid sessions.
 Two one-hour sessions immediately.
 Potential for long-term collaboration across multiple projects.
 Please share three of your best live websites, your specific contribution to each project, and your hourly rate. Experience with premium brands, interactive websites or Awwwards-recognised projects is preferred.</description></item>
+<item><title>Build Adult Video Store Tickets</title><link>https://www.freelancer.com/projects/wordpress/Build-Adult-Video-Store-Tickets</link><guid isPermaLink="false">freelancer:40882660</guid><pubDate>Fri, 25 Dec 2026 03:19:26 GMT</pubDate><description>250-750 USD | I need my Philadelphia film studio’s online store built on my existing Hostinger account and domain. The site was started with Hostinger’s AI builder, but the finished store must run on WordPress and WooCommerce within the same Hostinger account.
+
+This store will sell adult content, so you must be 18+ and comfortable working on this type of site. The project includes an 18+ age check at entry, product pages for 3 to 6 videos, and one event setup to start.
+
+Each video must support a one-time purchase with Both streaming and download access through Bunny Stream. Video files are approximately 3 GB each. Customers should be able to use Guest checkout allowed.
+
+I also need event ticket sales with a unique QR code ticket per buyer, using FooEvents or Event Tickets plugin. The event setup must support paid tickets as well as free tickets for invited guests.
+
+Checkout must be configured through Segpay (or CCBill) for both video purchases and event tickets. I have Neither one yet, so I will need guidance on the required merchant-account setup and a solution that can be completed once approval is in place.
+
+Before launch, I need every purchase flow, download, streaming link, QR ticket, free guest ticket, and checkout process thoroughly tested. The finished site should be ready for customers to purchase videos and event tickets on my live domain.</description></item>
 <item><title>Hostinger Website Redesign &amp; SEO</title><link>https://www.freelancer.com/projects/content-management-system/Hostinger-Website-Redesign-SEO</link><guid isPermaLink="false">freelancer:40881316</guid><pubDate>Thu, 24 Dec 2026 00:55:40 GMT</pubDate><description>15-25 AUD/hr | Hostinger Website Redesign – Layout, Mobile Optimisation &amp; SEO
 
 Business: RackSpec – Independent Pallet Racking Inspections
