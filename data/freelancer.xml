@@ -3,13 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Build MSP Ticketing System</title><link>https://www.freelancer.com/projects/web-development/Build-MSP-Ticketing-System</link><guid isPermaLink="false">freelancer:40887084</guid><pubDate>Mon, 28 Dec 2026 14:18:31 GMT</pubDate><description>15-25 USD/hr | I need a web-based trouble ticketing system for my MSP. 
-
-The system should allow me to manage customers and technicians, while restricting new ticket submission to technicians and admins only. Each ticket must capture the customer, issue description, priority, status, and assigned technician.
-
-When a ticket is created, the system should automatically email notifications to both the admin email address and the assigned technician’s email address.
-
-I also need a knowledge base section where I can create and manage internal documentation for myself and technicians. The completed solution should be accessible through a web browser and provide a clear, practical workflow for creating, assigning, tracking, and updating trouble tickets.</description></item>
 <item><title>Build Three Animated Laravel Websites</title><link>https://www.freelancer.com/projects/3d-animation/Build-Three-Animated-Laravel-Websites</link><guid isPermaLink="false">freelancer:40886979</guid><pubDate>Mon, 28 Dec 2026 12:49:44 GMT</pubDate><description>30-250 USD | I need three Laravel websites built quickly. I will provide a complete design file with all pages for each website.
 
 Please implement the designs accurately and add animated 3D background effects throughout the sites. The effects must work smoothly on both phones and computers.
