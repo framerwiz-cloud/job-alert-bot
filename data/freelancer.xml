@@ -3,6 +3,13 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build MSP Trouble Ticket System</title><link>https://www.freelancer.com/projects/web-application/Build-MSP-Trouble-Ticket-System</link><guid isPermaLink="false">freelancer:40887605</guid><pubDate>Mon, 28 Dec 2026 22:54:39 GMT</pubDate><description>30-250 USD | I need a hosted trouble ticketing system for a small MSP with three technicians. The system must be accessible by the admin and technicians, with admins able to manage technician accounts, companies, and ticket assignments.
+
+Only admins and technicians will create new tickets. Each ticket should require the company, issue description, assigned technician, and due date. Ticket statuses must include New, In Progress, Waiting on Client, and Closed.
+
+When a technician is assigned to a ticket, the system should automatically send an email notification to both the assigned technician and the admin. When a ticket is closed, the admin should receive an email notification.
+
+I also need a searchable knowledge base section where admins and technicians can create, organize, and access support documentation. The final deliverable should be a working hosted application with the ticketing workflow, user management, email notifications, and searchable knowledge base fully functional.</description></item>
 <item><title>Watercolor Art Card E-commerce Site</title><link>https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site</link><guid isPermaLink="false">freelancer:40887503</guid><pubDate>Mon, 28 Dec 2026 20:34:13 GMT</pubDate><description>20-50 USD/hr | I'm looking for an experienced web developer to create an e-commerce site for my watercolor art cards. 
 
 The site should allow customers to:
