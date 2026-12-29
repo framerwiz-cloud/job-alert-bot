@@ -3,6 +3,33 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WordPress/PHP Developer for Site Recovery &amp; Stabilization</title><link>https://www.freelancer.com/projects/wordpress/WordPress-PHP-Developer-for-Site</link><guid isPermaLink="false">freelancer:40888948</guid><pubDate>Tue, 29 Dec 2026 20:54:03 GMT</pubDate><description>2-8 USD/hr | We are looking for an experienced WordPress/PHP developer to diagnose, repair, and stabilize an existing WordPress website that was recently restored following an error. This is not a rebuild — the priority is to identify what's broken, preserve all existing data, and restore full functionality.
+
+The site may have damaged or conflicting plugins, theme issues, database problems, or misconfigured server settings. We need a methodical specialist who can assess the current state, document findings, and carry out approved repairs with minimal disruption to working functionality.
+
+Requirements:
+- Strong hands-on WordPress troubleshooting and recovery experience
+- PHP and MySQL/database diagnostics
+- Plugin and theme conflict resolution
+- Hosting/server environment experience (cPanel, Plesk, Apache, Nginx)
+- SSL, redirects, and file permissions
+- Registration, login, and membership/user-role functionality
+- Forms, transactional emails, and notification systems
+- WordPress security and malware scanning
+- Performance and mobile/responsive testing
+- Experience with real estate listings, marketplaces, membership portals, or multi-user platforms is a strong advantage
+
+Deliverables:
+- Initial diagnostic review of the WordPress installation and recovery state
+- Verification of a complete backup before any major changes
+- Written technical assessment documenting all identified issues
+- Itemized repair recommendations with estimated hours before additional work proceeds
+- Repair of approved issues without unnecessarily rebuilding working functionality
+- Final functional testing and repair documentation
+
+Work arrangement: This is an hourly engagement. An initial diagnostic phase of approximately 3–5 hours is expected before a full repair estimate is provided. You will work as a technical specialist under a managed-delivery arrangement — the project lead handles client communication and scope, and you focus on clean technical execution.
+
+About the project: This is a live website used for client-facing services, potentially involving membership areas and property/investment-related functionality. There is potential for ongoing WordPress development and maintenance work for the right developer.</description></item>
 <item><title>GoHighLevel CRM Automation Setup</title><link>https://www.freelancer.com/projects/crm/GoHighLevel-CRM-Automation-Setup</link><guid isPermaLink="false">freelancer:40888885</guid><pubDate>Tue, 29 Dec 2026 19:37:43 GMT</pubDate><description>30-250 USD | I need a fully configured, tested, and documented GoHighLevel system that centralizes lead capture, sales activity, appointment booking, follow-ups, quotations, and conversion reporting.
 
 The first priority is connecting Facebook Ads, website forms, and live chat. New leads from these sources should receive an instant reply and be invited to book a consultation.
