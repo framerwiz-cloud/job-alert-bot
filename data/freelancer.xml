@@ -3,6 +3,99 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WordPress &amp; WooCommerce Developer for FFL Retail and Custom Engraving Website</title><link>https://www.freelancer.com/projects/web-development/WordPress-WooCommerce-Developer-for-FFL</link><guid isPermaLink="false">freelancer:40887881</guid><pubDate>Tue, 29 Dec 2026 04:48:52 GMT</pubDate><description>30-250 USD | We’re seeking an experienced developer to build a mobile-friendly website for a licensed U.S. firearms dealer with a dedicated custom engraving section. The owner must be able to manage content, products and inquiries without ongoing developer assistance.
+
+Please quote an integrated site as the base project and a separate engraving site as an alternative. We prefer WordPress and WooCommerce on existing hosting, subject to a technical review.
+
+The scope includes custom design, a searchable catalog, distributor data integration, an approved payment gateway, engraving galleries and quote requests, analytics, basic SEO, security, backups, testing and owner training. Distributor access and payment gateway information are available. Compatibility and permitted use still need verification.
+
+Your bid must distinguish catalog imports from live stock updates, order submission and dropshipping. Explain which functions are included, which require third-party services and what happens if a feed fails. Identify any existing systems we would need to retain.
+
+Please include
+- Relevant portfolio examples and your specific role
+- Your approach to regulated retail, secure integrations and staging
+- A fixed fee by milestone, estimated schedule and dependencies
+- Separate costs for each integration, optional features, licenses and renewals
+- Proposed warranty, response times and post-launch support
+- Assumptions, exclusions and questions you need answered before committing
+
+See the attached scope for acceptance tests and handover requirements. If discovery is needed before a firm integration quote, price it separately and explain what it will establish. Please use the platform for all bid communications. No credentials will be shared during bidding.</description></item>
+<item><title>Polish Wix Studio Website Responsiveness</title><link>https://www.freelancer.com/projects/wix/Polish-Wix-Studio-Website-Responsiveness</link><guid isPermaLink="false">freelancer:40887878</guid><pubDate>Tue, 29 Dec 2026 04:47:55 GMT</pubDate><description>30-250 AUD | Important: This is an adult-oriented website. There are no explicit graphics, but adult language is used throughout the content.
+
+
+Dear Web Designer,
+
+I am looking for an experienced Wix Studio designer to help me complete the final customisation and optimisation of my website template.
+
+Template:
+https://advertfox.wixstudio.com/rougeopera
+(The actual website link will be provided privately.)
+
+
+What I am looking for:
+
+My main priority is ATTENTION TO DETAIL.
+
+I want the finished website to look polished, professional and consistent throughout.
+
+Ideally, you should have:
+* Strong knowledge and practical experience with Wix Studio.
+* Excellent attention to detail.
+* An eye for professional website design and layout.
+* Experience optimising websites across desktop, laptop, tablet and mobile devices.
+* The ability to maintain consistent fonts, font sizes, buttons, spacing and styling across all pages.
+
+
+
+Pages requiring attention
+
+1. Home Page
+Desktop: Pretty much finished and looking good.
+Laptop: Pretty much finished and looking good.
+Mobile: Check for consistency 
+
+
+2. Girlfriend Experience Page
+Desktop: Check overall consistency and make any necessary adjustments.
+Laptop and mobile: Needs responsive optimisation to ensure everything looks professional and fits correctly.
+
+
+3. Goddess Experience Page
+Desktop: Check overall consistency.
+Laptop and mobile: Needs responsive optimisation.
+Important: The styling (fonts, font sizes, buttons, spacing, etc.) must be consistent with the Girlfriend Experience page.
+
+
+4. Online Services &amp; Availability
+These are two relatively simple pages.
+Only minor adjustments required.
+Add a little more spacing between sections to improve the overall layout and readability.
+
+
+5. About Page
+
+Laptop: Looking good.
+Laptop and mobile: Please pay particular attention to responsive optimisation, spacing, alignment and overall presentation.
+
+
+6. My Links Page
+Pretty much finished. Just check that everything looks consistent.
+
+
+Final expectations:
+
+I am not looking for a complete redesign. The template is already customised, and most of the work has been done.
+
+I need someone who can take care of the final details, identify anything that looks slightly out of place and make the necessary adjustments.
+
+The finished website should look professional, elegant and consistent across all devices.
+
+Attention to detail is extremely important to me.
+
+Please let me know about your Wix Studio experience, availability and estimated cost for completing this work.
+
+Kind regards,
+Peter</description></item>
 <item><title>Set Up Digital Etsy Store</title><link>https://www.freelancer.com/projects/etsy/Set-Digital-Etsy-Store</link><guid isPermaLink="false">freelancer:40887824</guid><pubDate>Tue, 29 Dec 2026 03:48:33 GMT</pubDate><description>30-250 USD | I need a new Etsy store set up for selling digital downloads, specifically business or social media files. Please create and configure the shop so it is ready to launch, including the essential store settings and product listing structure for digital products.
 
 The finished store should be organized, professional, and ready for me to add or publish my business and social media digital files.</description></item>
@@ -780,61 +873,6 @@ The main requirements include:
 
 I'd also like you to take care of the technical setup, including domain configuration, SSL, and any necessary custom coding, ensuring the store is fully functional and ready for launch.
 Please include a few suitable Shopify theme recommendations along with examples of fashion or apparel stores you've previously developed. This will help me evaluate your work and choose a design direction that best fits the brand. Maria</description></item>
-<item><title>Laravel Filament Franchise Reporting Portal</title><link>https://www.freelancer.com/projects/laravel/Laravel-Filament-Franchise-Reporting</link><guid isPermaLink="false">freelancer:40884448</guid><pubDate>Sat, 26 Dec 2026 15:25:11 GMT</pubDate><description>30-250 USD | We are a growing UK-based food franchise looking for an experienced Laravel developer to build a web-based franchise management portal.
-
-The project will be developed in phases, with the initial priority being financial reporting.
-
-Phase 1 – Franchise Reporting (Urgent)
-
-- Franchise and store management
-- Weekly sales reporting across multiple sales channels
-- Automatic commission and fee calculations
-- Payment settlements, deductions and reimbursements
-- Outstanding balances and payment history
-- Professional downloadable PDF statements
-- Management dashboard
-
-Phase 2 – Franchisee Portal
-
-- Individual franchisee logins
-- Access to financial reports, statements and documents
-- Role-based permissions
-
-Phase 3 – Ordering Portal
-
-- Product catalogue and pricing
-- Franchisee stock ordering
-- Order management and history
-
-Technical Requirements
-
-- Laravel, Filament and MySQL/MariaDB
-- Compatible with cPanel hosting
-- Clean, scalable and maintainable code
-- Development through our private GitHub repository
-- Responsive and professional interface
-- Full source code ownership
-
-We encourage the use of AI-assisted development tools such as Claude Code, Codex or Cursor to improve development speed and efficiency. However, strong programming knowledge, testing and code quality are essential.
-
-We are looking for a reliable developer who can work with us on an ongoing basis as the platform expands. We also have other development projects available for the right candidate.
-
-A detailed project specification and example reports will be provided to shortlisted developers.
-
-When applying, please include:
-
-- Examples of previous Laravel and Filament projects
-- Your experience with financial reporting systems
-- Your preferred AI development tools
-- Estimated cost and completion time for Phase 1
-- Your availability to start immediately
-
-Please submit a fixed-price quotation for Phase 1 only. Further phases will be agreed separately.
-
-Generic and automated proposals will not be considered. Please start your proposal with the word "FRANCHISE" to confirm you have read the project requirements.</description></item>
-<item><title>Create Personal Blog Websites</title><link>https://www.freelancer.com/projects/web-design/Create-Personal-Blog-Websites</link><guid isPermaLink="false">freelancer:40884071</guid><pubDate>Sat, 26 Dec 2026 09:01:40 GMT</pubDate><description>250-750 USD | I need several similar blog websites for sharing my personal articles and stories. I am new to website creation, so I need a straightforward setup that is easy for me to manage and update after delivery.
-
-Each site should support photo galleries and video posts, with a clean, reader-friendly layout suitable for publishing written content and personal media. Please build the websites so they have a consistent style while allowing me to add new articles, images, and videos easily.</description></item>
 <item><title>Premium Web Designer for Live Collaboration</title><link>https://www.freelancer.com/projects/animation/Premium-Web-Designer-for-Live</link><guid isPermaLink="false">freelancer:40882886</guid><pubDate>Fri, 25 Dec 2026 09:25:19 GMT</pubDate><description>15-25 USD/hr | I am an experienced software engineer building premium, award-level websites using AI-assisted development tools, Next.js and GSAP.
 I am looking for a talented creative web designer who can work directly with me through live screen-sharing and Figma collaboration sessions.
 My objective is not to outsource website development but to collaborate with someone who has exceptional visual taste and can elevate my existing designs.
