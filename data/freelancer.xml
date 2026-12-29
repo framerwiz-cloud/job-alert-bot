@@ -117,13 +117,6 @@ See the attached scope for acceptance tests and handover requirements. If discov
 <item><title>Set Up Digital Etsy Store</title><link>https://www.freelancer.com/projects/etsy/Set-Digital-Etsy-Store</link><guid isPermaLink="false">freelancer:40887824</guid><pubDate>Tue, 29 Dec 2026 03:48:33 GMT</pubDate><description>30-250 USD | I need a new Etsy store set up for selling digital downloads, specifically business or social media files. Please create and configure the shop so it is ready to launch, including the essential store settings and product listing structure for digital products.
 
 The finished store should be organized, professional, and ready for me to add or publish my business and social media digital files.</description></item>
-<item><title>Build MSP Trouble Ticket System</title><link>https://www.freelancer.com/projects/web-application/Build-MSP-Trouble-Ticket-System</link><guid isPermaLink="false">freelancer:40887605</guid><pubDate>Mon, 28 Dec 2026 22:54:39 GMT</pubDate><description>30-250 USD | I need a hosted trouble ticketing system for a small MSP with three technicians. The system must be accessible by the admin and technicians, with admins able to manage technician accounts, companies, and ticket assignments.
-
-Only admins and technicians will create new tickets. Each ticket should require the company, issue description, assigned technician, and due date. Ticket statuses must include New, In Progress, Waiting on Client, and Closed.
-
-When a technician is assigned to a ticket, the system should automatically send an email notification to both the assigned technician and the admin. When a ticket is closed, the admin should receive an email notification.
-
-I also need a searchable knowledge base section where admins and technicians can create, organize, and access support documentation. The final deliverable should be a working hosted application with the ticketing workflow, user management, email notifications, and searchable knowledge base fully functional.</description></item>
 <item><title>Watercolor Art Card E-commerce Site</title><link>https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site</link><guid isPermaLink="false">freelancer:40887503</guid><pubDate>Mon, 28 Dec 2026 20:34:13 GMT</pubDate><description>20-50 USD/hr | I'm looking for an experienced web developer to create an e-commerce site for my watercolor art cards. 
 
 The site should allow customers to:
@@ -655,6 +648,58 @@ The main requirements include:
 
 I'd also like you to take care of the technical setup, including domain configuration, SSL, and any necessary custom coding, ensuring the store is fully functional and ready for launch.
 Please include a few suitable Shopify theme recommendations along with examples of fashion or apparel stores you've previously developed. This will help me evaluate your work and choose a design direction that best fits the brand. Maria</description></item>
+<item><title>Laravel Filament Franchise Reporting Portal</title><link>https://www.freelancer.com/projects/laravel/Laravel-Filament-Franchise-Reporting</link><guid isPermaLink="false">freelancer:40884448</guid><pubDate>Sat, 26 Dec 2026 15:25:11 GMT</pubDate><description>30-250 USD | We are a growing UK-based food franchise looking for an experienced Laravel developer to build a web-based franchise management portal.
+
+The project will be developed in phases, with the initial priority being financial reporting.
+
+Phase 1 – Franchise Reporting (Urgent)
+
+- Franchise and store management
+- Weekly sales reporting across multiple sales channels
+- Automatic commission and fee calculations
+- Payment settlements, deductions and reimbursements
+- Outstanding balances and payment history
+- Professional downloadable PDF statements
+- Management dashboard
+
+Phase 2 – Franchisee Portal
+
+- Individual franchisee logins
+- Access to financial reports, statements and documents
+- Role-based permissions
+
+Phase 3 – Ordering Portal
+
+- Product catalogue and pricing
+- Franchisee stock ordering
+- Order management and history
+
+Technical Requirements
+
+- Laravel, Filament and MySQL/MariaDB
+- Compatible with cPanel hosting
+- Clean, scalable and maintainable code
+- Development through our private GitHub repository
+- Responsive and professional interface
+- Full source code ownership
+
+We encourage the use of AI-assisted development tools such as Claude Code, Codex or Cursor to improve development speed and efficiency. However, strong programming knowledge, testing and code quality are essential.
+
+We are looking for a reliable developer who can work with us on an ongoing basis as the platform expands. We also have other development projects available for the right candidate.
+
+A detailed project specification and example reports will be provided to shortlisted developers.
+
+When applying, please include:
+
+- Examples of previous Laravel and Filament projects
+- Your experience with financial reporting systems
+- Your preferred AI development tools
+- Estimated cost and completion time for Phase 1
+- Your availability to start immediately
+
+Please submit a fixed-price quotation for Phase 1 only. Further phases will be agreed separately.
+
+Generic and automated proposals will not be considered. Please start your proposal with the word "FRANCHISE" to confirm you have read the project requirements.</description></item>
 <item><title>Premium Web Designer for Live Collaboration</title><link>https://www.freelancer.com/projects/animation/Premium-Web-Designer-for-Live</link><guid isPermaLink="false">freelancer:40882886</guid><pubDate>Fri, 25 Dec 2026 09:25:19 GMT</pubDate><description>15-25 USD/hr | I am an experienced software engineer building premium, award-level websites using AI-assisted development tools, Next.js and GSAP.
 I am looking for a talented creative web designer who can work directly with me through live screen-sharing and Figma collaboration sessions.
 My objective is not to outsource website development but to collaborate with someone who has exceptional visual taste and can elevate my existing designs.
