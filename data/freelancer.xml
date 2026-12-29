@@ -3,7 +3,7 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>WordPress + WooCommerce + WPRently Party Rental Site — No Booqable</title><link>https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site</link><guid isPermaLink="false">freelancer:40887330</guid><pubDate>Tue, 29 Dec 2026 14:31:34 GMT</pubDate><description>250-750 USD | UPDATE — PLEASE READ BEFORE BIDDING. Generic and auto-generated bids will be ignored.
+<item><title>WordPress + WooCommerce + WPRently Party Rental Site — No Booqable</title><link>https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site</link><guid isPermaLink="false">freelancer:40887330</guid><pubDate>Tue, 29 Dec 2026 14:45:14 GMT</pubDate><description>250-750 USD | UPDATE — PLEASE READ BEFORE BIDDING. Generic and auto-generated bids will be ignored.
 
 We are rebuilding East Valley Event Rental (eastvalleyeventrental.com), a party/event rental business in Queen Creek, Arizona, in WordPress. The full RFP is attached. This update adds specific technical requirements. If your bid does not address every numbered item below, it will not be considered.
 
@@ -26,6 +26,19 @@ D. A realistic timeline by phase. Bids promising the full build in under 14 days
 E. How you will implement: quote cart/manual approval, Stripe deposits and security-deposit holds, agreements, reminders, and SEO migration.
 
 Start your bid with the phrase "EVER WPRently" so we know you read this update.
+
+CLARIFICATIONS — MVP SCOPE AND POLICIES
+
+1. MVP workflow: Quote cart with manual approval. No instant auto-confirmation. Customers build a cart, submit a quote request with event date/location, we verify availability and delivery, then approve and send the final quote.
+2. Stripe deposits ARE required at launch. Deposit rule: if the event is more than 10 days away, a 25% deposit is charged to confirm; if the event is 9 days or less away, 100% of the total is due at confirmation.
+3. Cancellation policy: orders may be cancelled up to 7 days before the event date with the deposit fully refunded.
+4. Delivery pricing: $1.00 per mile from our Queen Creek, Arizona location for delivery, and a separate $1.00 per mile charge for pickup. Minimum delivery charge $10.
+5. Setup fee is 15% of the rental subtotal; teardown is included for customers who pay the setup fee.
+6. Initial catalog: developer loads products from the owner's Booqable export (names, photos, prices, quantities); owner verifies before launch. Price this explicitly.
+7. AI assistant is Phase 2, priced separately. Do not include it in the MVP price.
+8. Rental engine: WPRently / Booking and Rental Manager for WooCommerce (Pro). No Booqable. Start your bid with "EVER WPRently".
+
+Please price the MVP (WordPress + WooCommerce + WPRently Pro + Stripe deposits + quote cart/manual approval + initial catalog load + SEO migration) separately from Phase 2 (AI assistant) and list all plugin license costs and who owns them.
 
 --- ORIGINAL PROJECT DESCRIPTION ---
 
