@@ -3,6 +3,26 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>React Frontend Development</title><link>https://www.freelancer.com/projects/react-js/React-Frontend-Development-40888640</link><guid isPermaLink="false">freelancer:40888640</guid><pubDate>Tue, 29 Dec 2026 16:03:09 GMT</pubDate><description>30-250 USD | We’re looking for a developer to make ongoing
+UX updates 
+
+We provide screenshots and mockups. You’ll turn
+them into working updates across, including page layouts, toolbars,
+tables, forms, and popups.
+
+Required skills:
+- React, JavaScript/TypeScript, and responsive CSS.
+- Experience with SaaS dashboards or CRM interfaces.
+- Ability to work in an existing codebase and reuse
+  shared components for consistent spacing and styles.
+- GitHub pull requests and desktop/mobile testing.
+
+For each update, send a short summary and screenshots
+showing what changed and what you tested.
+
+To apply, share two relevant examples and explain
+which parts you implemented yourself. We’ll start
+with one small paid task before assigning more work.</description></item>
 <item><title>Modern Professional Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Professional-Website-Redesign-40888561</link><guid isPermaLink="false">freelancer:40888561</guid><pubDate>Tue, 29 Dec 2026 15:00:13 GMT</pubDate><description>8-15 USD/hr | I need a complete redesign of my website to give it a more modern and professional appearance. The work should be completed independently with minimal disruption to our day-to-day productivity.
 
 Please have a strong portfolio of successful website redesigns and be able to deliver polished, high-quality work efficiently. I require daily progress reviews so I can stay informed and provide timely feedback throughout the project.</description></item>
@@ -11,57 +31,6 @@ Please have a strong portfolio of successful website redesigns and be able to de
 The initial scope is to recreate the homepage and cushion collection pages in Shopify, closely following the look, structure, branding, and user experience of the supplied design.
 
 On the collection pages, customers must be able to choose cushion options such as size, fabric, or filling before adding products to their cart. The implementation should be responsive, easy to manage through Shopify, and ready for product content to be added.</description></item>
-<item><title>WordPress + WooCommerce + WPRently Party Rental Site — No Booqable</title><link>https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site</link><guid isPermaLink="false">freelancer:40887330</guid><pubDate>Tue, 29 Dec 2026 14:45:14 GMT</pubDate><description>250-750 USD | UPDATE — PLEASE READ BEFORE BIDDING. Generic and auto-generated bids will be ignored.
-
-We are rebuilding East Valley Event Rental (eastvalleyeventrental.com), a party/event rental business in Queen Creek, Arizona, in WordPress. The full RFP is attached. This update adds specific technical requirements. If your bid does not address every numbered item below, it will not be considered.
-
-REQUIRED STACK — NO EXCEPTIONS
-1. WordPress + WooCommerce.
-2. WPRently / Booking and Rental Manager for WooCommerce (Pro) as the rental engine. Do NOT propose Booqable or any other third-party rental SaaS. We are leaving Booqable because its product pages hurt our SEO and AI-search visibility.
-3. Stripe fully integrated through WooCommerce: deposits, balances, and security-deposit holds.
-
-REQUIRED WORKFLOW
-4. Quote cart with manual approval — NOT instant auto-confirmation. Customers select items, quantities, and dates and submit a quote request; we review, adjust delivery/setup, then approve and collect payment.
-5. Date + quantity availability by item, delivery/setup considerations, rental agreements, and automated reminders.
-6. SEO and local-search migration from the current GoDaddy Airo site, including product/catalog pages that search engines and AI assistants can actually index. No iframe/embedded catalog.
-7. Training/documentation and post-launch support. AI assistant/chat features are a separate optional phase — do not include them in the base price.
-
-TO BE CONSIDERED, YOUR BID MUST INCLUDE
-A. The word "WPRently" and your direct experience with WPRently / Booking and Rental Manager for WooCommerce. If you have never used it, say so honestly and explain your closest equivalent experience.
-B. Links to live rental sites you built (party/event/equipment rental preferred). If you have none, say so — do not link generic WooCommerce stores as rental examples.
-C. Your total price by phase, including who pays for WPRently Pro and any other plugin licenses. Placeholder bids with different prices in the text will be rejected.
-D. A realistic timeline by phase. Bids promising the full build in under 14 days will be rejected.
-E. How you will implement: quote cart/manual approval, Stripe deposits and security-deposit holds, agreements, reminders, and SEO migration.
-
-Start your bid with the phrase "EVER WPRently" so we know you read this update.
-
-CLARIFICATIONS — MVP SCOPE AND POLICIES
-
-1. MVP workflow: Quote cart with manual approval. No instant auto-confirmation. Customers build a cart, submit a quote request with event date/location, we verify availability and delivery, then approve and send the final quote.
-2. Stripe deposits ARE required at launch. Deposit rule: if the event is more than 10 days away, a 25% deposit is charged to confirm; if the event is 9 days or less away, 100% of the total is due at confirmation.
-3. Cancellation policy: orders may be cancelled up to 7 days before the event date with the deposit fully refunded.
-4. Delivery pricing: $1.00 per mile from our Queen Creek, Arizona location for delivery, and a separate $1.00 per mile charge for pickup. Minimum delivery charge $10.
-5. Setup fee is 15% of the rental subtotal; teardown is included for customers who pay the setup fee.
-6. Initial catalog: developer loads products from the owner's Booqable export (names, photos, prices, quantities); owner verifies before launch. Price this explicitly.
-7. AI assistant is Phase 2, priced separately. Do not include it in the MVP price.
-8. Rental engine: WPRently / Booking and Rental Manager for WooCommerce (Pro). No Booqable. Start your bid with "EVER WPRently".
-
-Please price the MVP (WordPress + WooCommerce + WPRently Pro + Stripe deposits + quote cart/manual approval + initial catalog load + SEO migration) separately from Phase 2 (AI assistant) and list all plugin license costs and who owns them.
-
---- ORIGINAL PROJECT DESCRIPTION ---
-
-I need a new WordPress website for a startup party rental business that creates a professional online presence and makes it easy for customers to book rental items and pay a deposit online.
-
-The site should showcase our inventory across:
-- Tents, tables, chairs and event furniture
-- Inflatables, games and party entertainment
-- Decorations, tableware and catering equipment
-
-It should include rental-specific functionality for product listings, availability management, online bookings, and secure deposit payments. Customers should be able to browse items, select rental dates, add products to their booking, and complete the booking process with a deposit.
-
-Please set up the WordPress site with a clean, mobile-friendly design and an easy-to-manage backend so I can update inventory, pricing, availability, and booking details as the business grows.
-
-SEND ME AN EXAMPLE RENTAL SITE you have designed or the best one on the web. I need help with ensuring every bell and whistle to help my rental company is achieved.</description></item>
 <item><title>AI SaaS Architecture Review</title><link>https://www.freelancer.com/projects/software-architecture/SaaS-Architecture-Review</link><guid isPermaLink="false">freelancer:40888333</guid><pubDate>Tue, 29 Dec 2026 10:50:42 GMT</pubDate><description>750-1500 AUD | AI Software Architect Needed to Review Startup Idea and Development ProposalI'm building an AI-powered enterprise software startup focused on workforce transformation, operational efficiency and AI automation.I already have a detailed product concept and a proposal from a software development company.Before investing in development, I want an experienced AI Solutions Architect or Fractional CTO to independently assess the project.I need someone who can:Evaluate the technical feasibility of the product.Review the existing developer proposal.Recommend the best software architecture.Identify technical risks and limitations.Advise on realistic development costs and timelines.Help determine the best approach to building a functional prototype.I'm looking for someone with genuine experience designing AI-powered SaaS applications, not simply building websites or AI chatbots.This is initially a paid consultation and technical review, with potential for ongoing advisory work.Please share your relevant experience, examples of previous projects and estimated consultation fee.Claude</description></item>
 <item><title>Consultant and Speaker Website</title><link>https://www.freelancer.com/projects/web-design/Consultant-Speaker-Website</link><guid isPermaLink="false">freelancer:40888252</guid><pubDate>Tue, 29 Dec 2026 09:33:52 GMT</pubDate><description>250-750 USD | I need a professional website that presents my consulting and speaking services clearly, with the main focus on generating consulting enquiries.
 
