@@ -3,7 +3,7 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Move small school uniform shop from BigCommerce to Shopify + simple website pages</title><link>https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop</link><guid isPermaLink="false">freelancer:40889042</guid><pubDate>Tue, 29 Dec 2026 22:34:54 GMT</pubDate><description>250-750 AUD | Budget: Fixed price, $250–$750 AUD
+<item><title>Move small school uniform shop from BigCommerce to Shopify + simple website pages</title><link>https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop</link><guid isPermaLink="false">freelancer:40889042</guid><pubDate>Tue, 29 Dec 2026 22:54:19 GMT</pubDate><description>250-750 AUD | Budget: Fixed price, $250–$750 AUD
 
 Description:
 
@@ -35,7 +35,31 @@ Any paid apps or themes needed, and their monthly cost
 Links to 2–3 Shopify stores you have built
 How you would handle the child's name and class field at checkout
 
-Payment through Freelancer milestones. To show you've read this, please start your bid with the word "UNIFORM".</description></item>
+Payment through Freelancer milestones. To show you've read this, please start your bid with the word "UNIFORM".
+
+FAQ (updated)
+
+Child's name and class: Required on each uniform item, entered on the product page before Add to cart, so families can order for siblings in different classes in one order. Class is a dropdown that volunteers can edit each year, plus a "New Kindergarten / not sure" option. Please pre-fill the last name and class used. These must show against each item on the order, packing slip and confirmation email. Not required for donations or the cookbook. Ideally no paid app. If one is needed, state the monthly cost.
+
+Express checkout: "Buy it now" and express buttons must not bypass the child and class fields. Disable them, or make sure the fields are still required.
+
+Product export: We'll provide the BigCommerce product CSV with all size variants, stock levels, SKUs and image links. It's in BigCommerce format, so mapping to Shopify should be included in your fixed price (state any one-off migration tool cost). Please also standardise inconsistent size names (e.g. "S" vs "s", "L" vs "Large"). The current store stays live during migration.
+
+Payments: Shopify Payments for uniform orders and donations, in one checkout. No separate gateway.
+
+Donations: One simple page with preset amounts ($10, $20, $50) plus a custom amount, and a short "where your money goes" section.
+
+Volunteer form: No file uploads. Fields: name, email, mobile, child's class (optional), areas of interest (checkboxes), availability, Working With Children Check (yes/no, optional), comments, consent tick box. Submissions emailed to an address we can change later, with a backup copy saved. An embedded Google Form or a free Shopify form is fine.
+
+TryBooking: Simple event cards with "Book on TryBooking" buttons, or one auto-updating TryBooking widget if available. No per-event embedding.
+
+Design: A free Shopify theme (Dawn is fine), clean and mobile-first, with big clear buttons and easy-to-read text. Colours and style similar to our coming-soon page at krpspandc.org.au. FAQ as click-to-expand questions. A "Size guide" link on each product page plus one size chart page.
+
+Integrations: None beyond the above. No CRM or newsletter integration needed.
+
+What we'll provide before setup: Product export, school colours and logo (or a text logo to start), written content for all pages, and the class list.
+
+Please include in your bid: Fixed price, timeline, any paid apps or themes with monthly cost, and 2–3 Shopify stores you've built. Start your bid with "UNIFORM".</description></item>
 <item><title>Circle.so API Integration Developer</title><link>https://www.freelancer.com/projects/api-integration/Circle-API-Integration-Developer</link><guid isPermaLink="false">freelancer:40889015</guid><pubDate>Tue, 29 Dec 2026 22:06:15 GMT</pubDate><description>15-25 USD/hr | Senior Circle.so Developer &amp; API Integration Specialist – Remote
 
 Our Financial Health (OFH Initiative) seeks an experienced Circle.so developer to take full technical ownership of our growing membership ecosystem.
