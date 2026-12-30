@@ -660,19 +660,6 @@ Please create a polished, responsive website that works well across desktop and 
 Customers must enter a fundraiser-specific link or code before shopping so their order is credited to the correct fundraiser. Each fundraiser page should display the fundraiser name, goal, photo, and story.
 
 The store should support direct shipping of all snack orders to each customer. I need a clean, easy-to-use shopping experience, including product pages, cart, checkout setup, and a straightforward way to manage fundraiser links or codes and track attributed sales.</description></item>
-<item><title>Secure Cloudflare Media Player Integration</title><link>https://www.freelancer.com/projects/cloudflare/Secure-Cloudflare-Media-Player</link><guid isPermaLink="false">freelancer:40886007</guid><pubDate>Sun, 27 Dec 2026 20:55:57 GMT</pubDate><description>30-250 USD | I need my custom-built website and hosting platform connected to my Cloudflare account to deliver purchased branded media through a secure, branded player.
-
-The first version must support all content types, including downloadable print files, along with music, audio, flipbooks, and narrated stories. After a customer completes a purchase, they should receive login credentials by email that grant access only to the content they purchased.
-
-All media will be streamed or delivered from my secure Cloudflare account. I need the player, files, and access controls designed to prevent resale, redistribution, unauthorized downloads where applicable, and account sharing. Access must be tied to a specific email address so I can identify misuse and cancel access when necessary.
-
-The completed integration should securely connect purchase records from my website with Cloudflare-hosted content, automatically provision buyer access after purchase, and ensure each buyer can only access their own purchased media.
-
-The example website that will link with Cloudflare and the customer's media files will look similar to this. Product purchases will occur through Stripe on my website with custom email being sent to the buyer with link and access to the media player app and their music files on Cloudflare.
-
-I will send screenshots of the media website once freelancers express interest in the project.
-
-Please provide a guestimate of costs. I will build the website, connect payment processor, set up buckets on Cloudflare. I need integration to email send after purchase, cloudflare integration for streaming purchased files and login verfication to Cloudflare files after purchase.</description></item>
 <item><title>Modern Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Website-Redesign-40885302</link><guid isPermaLink="false">freelancer:40885302</guid><pubDate>Sun, 27 Dec 2026 09:15:58 GMT</pubDate><description>2-8 USD/hr | I want to reshape my existing website with a more modern, professional appearance. The new design should feel clean and minimal, using plenty of white space to improve readability and create a polished user experience.
 
 The redesign should cover:
