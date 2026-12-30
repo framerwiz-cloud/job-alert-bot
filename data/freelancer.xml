@@ -3,6 +3,15 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Stabilize Product Image Processing System</title><link>https://www.freelancer.com/projects/image-processing/Stabilize-Product-Image-Processing</link><guid isPermaLink="false">freelancer:40889694</guid><pubDate>Wed, 30 Dec 2026 09:18:19 GMT</pubDate><description>30-250 USD | Updates
+
+1- Standardize product color names; remove any marketing-related terms—only the actual color name should remain.
+2- Address issues with the existing project (developed with a previous programmer) designed to remove Chinese text from product images. The system is currently unstable: some images are processed correctly, while others remain unchanged. Additionally, although the control panel indicates that text has been removed, the images on the actual product pages on our website do not reflect these changes. Please investigate and resolve these issues.
+3- Improve the stability of the product queue to ensure the system does not inadvertently halt products during the `READY_FOR_KDX` or `PREPARING_FOR_KDX` stages.
+4- Once the Chinese text removal process is fixed, stabilize the image pipeline. Furthermore, implement a filter to exclude inappropriate images, such as those showing factories or workshops.
+5- Refine the "Duplicates" section so that it only identifies and blocks actual duplicate images, rather than flagging non-duplicate images as duplicates.
+6- Verify that the disk cleanup process correctly deletes both the images and the associated products, ensuring no residual data remains.
+7- Include the "specId" field in the data sent to our website when retrieving product information.</description></item>
 <item><title>Complete Shopify Store Rebuild</title><link>https://www.freelancer.com/projects/web-design/Complete-Shopify-Store-Rebuild</link><guid isPermaLink="false">freelancer:40889589</guid><pubDate>Wed, 30 Dec 2026 08:09:57 GMT</pubDate><description>30-250 CAD | I need my Shopify website rebuilt to give the store a new look, improve the customer experience, enhance key features, and resolve technical issues affecting speed and mobile usability.
 
 The rebuild should cover:
