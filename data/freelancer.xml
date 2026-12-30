@@ -3,6 +3,9 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Stripe WooCommerce Tax Setup</title><link>https://www.freelancer.com/projects/stripe/Fix-Stripe-WooCommerce-Tax-Setup</link><guid isPermaLink="false">freelancer:40890044</guid><pubDate>Wed, 30 Dec 2026 14:17:52 GMT</pubDate><description>30-250 USD | I need to resolve a Stripe setup issue on my WooCommerce website. WooCommerce is already installed and connected to Stripe, but Stripe is asking for a tax form or tax residency information before the account can be completed.
+
+My Stripe account is registered in the United Kingdom, although I initially linked a US account. I need the tax information requirement reviewed and the Stripe-WooCommerce connection configured correctly so I can proceed with accepting payments.</description></item>
 <item><title>AI Solutions Architect or Fractional CTO for Workforce Transformation OS Review</title><link>https://www.freelancer.com/projects/software-architecture/SaaS-Architecture-Review</link><guid isPermaLink="false">freelancer:40888333</guid><pubDate>Wed, 30 Dec 2026 14:10:27 GMT</pubDate><description>750-1500 AUD | I'm the founder of an early-stage technology startup building a Workforce Transformation Operating System, an AI-powered enterprise platform that helps CEOs, COOs and business owners identify where AI and automation can improve their operations. The platform analyses workforce and operational data, finds inefficiencies and repetitive activities, assesses which AI opportunities are realistic, estimates productivity gains and financial returns, and produces practical AI transformation roadmaps. Our long-term goal is an intelligent operating system that helps organisations continuously transform their workforce and operations through AI.
 
 We are at the early development stage. We have a detailed product concept and a technical proposal from a software development company, but we want an experienced, independent AI Solutions Architect or Fractional CTO to review everything before we commit further.
@@ -654,45 +657,6 @@ Ideal Skills &amp; Experience:
 - Ability to create professional yet playful designs
 
 Please share your portfolio and relevant experience. Looking forward to your creative ideas!</description></item>
-<item><title>Full-Stack Technical Lead Needed</title><link>https://www.freelancer.com/projects/full-stack-development/Full-Stack-Technical-Lead-Needed</link><guid isPermaLink="false">freelancer:40886312</guid><pubDate>Mon, 28 Dec 2026 04:28:39 GMT</pubDate><description>250-750 USD | Summary
-We are seeking an experienced and versatile Full-Stack Technical Lead to take ownership of the end-to-end development, architecture, and ongoing technical support for our global products. In this remote leadership role, you will lead backend architectural decisions, maintain our Electron-based desktop application, drive product security and incident resolution, and spearhead the adoption of AI-driven engineering practices while collaborating closely with distributed international teams.
-
-Key Responsibilities
-•	Architecture &amp; Development: Lead backend system design, technology evaluation, and core module development, ensuring high availability, scalability, robust security, and technical excellence.
-
-•	Client Application Engineering: Oversee the maintenance, performance optimization, and feature iteration of our desktop client (built with Electron and Vue.js).
-
-•	AI Integration &amp; Productivity: Champion deep AI adoption across the development lifecycle (AI-assisted coding, automated code review, workflow automation) and evaluate opportunities to embed LLM/AI capabilities into core product features.
-
-•	Troubleshooting &amp; Incident Resolution: Independently troubleshoot bugs, performance bottlenecks, system outages, and security vulnerabilities across global environments, delivering rapid, end-to-end resolutions.
-
-•	Security &amp; Compliance: Direct vulnerability assessments, penetration testing follow-ups, incident response, and patch implementations in alignment with international cybersecurity standards.
-
-•	Cross-Functional Collaboration: Partner seamlessly with overseas product, QA, and DevOps teams to conduct requirement reviews, align technical solutions, and mentor team members.
-
-•	Engineering Standards &amp; DevSecOps: Establish and refine engineering standards, comprehensive technical documentation, quality gates, and automated DevSecOps pipelines.
-
-Qualifications &amp; Requirements
-•	Leadership &amp; Experience: 5+ years of full-stack or backend engineering experience, with a proven track record of architecting and leading complex modules or mission-critical projects.
-
-•	Backend Expertise: Proficiency in Java and/or Node.js, with hands-on mastery of the Spring ecosystem (Spring Boot, Spring Cloud, etc.).
-
-•	Data &amp; Infrastructure: Strong experience with relational databases (particularly PostgreSQL), caching layers (e.g., Redis), message brokers (e.g., Kafka, RabbitMQ), and Linux system administration. Experience with DigitalOcean is a plus.
-
-•	AI Knowledge &amp; Adoption: Deep familiarity with modern AI technologies, tooling, and workflows—demonstrated ability to leverage LLM APIs, prompt engineering, agentic frameworks, and AI-powered developer tools (e.g., GitHub Copilot, Claude Code, Cursor) to multiply team velocity and product value.
-
-•	Cybersecurity Proficiency: Solid grounding in network architecture, OS internals, and security fundamentals; hands-on experience addressing vulnerabilities (OWASP Top 10, penetration testing remediation, incident response).
-
-•	Communication &amp; Remote Work: Fluent professional English (written and spoken) capable of leading async and sync discussions across Slack, email, documentation, and remote meetings. Highly self-driven with exceptional ownership in a distributed environment.
-
-Nice to Have
-•	Domain expertise in SaaS, supply chain management, or logistics optimization platforms.
-
-•	Professional security certifications (e.g., CISSP, CEH, CompTIA Security+) or practical experience implementing enterprise DevSecOps pipelines.
-
-•	Frontend / Desktop Skills: Solid experience with the Electron framework and client-side development using Vue.js.
-
-•	Demonstrated experience collaborating across international time zones and providing Tier-3 technical support to global enterprise clients.</description></item>
 <item><title>Modern Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Website-Redesign-40885302</link><guid isPermaLink="false">freelancer:40885302</guid><pubDate>Sun, 27 Dec 2026 09:15:58 GMT</pubDate><description>2-8 USD/hr | I want to reshape my existing website with a more modern, professional appearance. The new design should feel clean and minimal, using plenty of white space to improve readability and create a polished user experience.
 
 The redesign should cover:
