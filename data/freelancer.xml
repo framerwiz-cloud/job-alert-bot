@@ -3,6 +3,44 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Multi-Organizer Ticketing Platform Development</title><link>https://www.freelancer.com/projects/web-development/Multi-Organizer-Ticketing-Platform</link><guid isPermaLink="false">freelancer:40890615</guid><pubDate>Thu, 31 Dec 2026 01:04:59 GMT</pubDate><description>10000-20000 USD | I'm collecting fixed-price quotes for a multi-organizer event ticketing platform in the US. I'm comparing quotes before deciding whether to hire for all of it, part of it, or not at all.
+
+WHAT IT DOES
+Our company and approved organizers sell tickets to concerts and banquets in several US states. The largest events will have 5,000 to 20,000 seats.
+
+WEBSITE SCOPE
+1. Event browsing, event pages, and multi-city tours where each date has its own venue, seats, prices and reports
+2. Reserved, general admission, VIP, early-bird and complimentary tickets, plus add-ons, promo codes, presale links and tracked links
+3. Interactive seat maps for theaters and banquet tables, with timed holds, accessible seating and a non-map option. No seat may ever be sold twice.
+4. Stripe Connect with direct charges, platform fees by organizer or event, and full and partial refunds
+5. Guest checkout with cards, Apple Pay and Google Pay, and one PDF ticket with a unique QR code per seat
+6. Three automatic emails per order (buyer, organizer, company), with no duplicates after a refresh or retry
+7. A private dashboard for each organizer and a master dashboard for our company, with staff roles and Excel/CSV exports
+8. Box-office sales using the same live inventory, and phone-browser ticket scanning that also works offline and flags duplicate scans
+9. Live chat with a shared inbox (a third-party service is fine)
+10. A photography section with galleries and a quote form
+11. Banner ads and sponsorships with impression and click reports
+
+OPTIONAL, PRICED SEPARATELY
+A. iPhone and Android customer app using the same events, seats, orders and payments
+B. Organizer dashboard inside the app
+C. Staff ticket scanning inside the app
+
+REQUIRED AT HANDOVER
+- Full ownership of source code, hosting, domain, Stripe and app store accounts
+- Load test results for a major on-sale
+- Passing tests for: two buyers and one seat, an interrupted payment, one ticket scanned at two doors, and a partial refund on a group order
+
+PLEASE INCLUDE IN YOUR QUOTE
+1. A fixed price for the website, with separate lines for seat maps, Stripe Connect, dashboards, box office and check-in, and everything else
+2. A fixed price for each of A, B and C
+3. Weeks to launch the website, and extra weeks for the app
+4. Monthly running costs and your support price after launch
+5. What you would build yourself, and what you would buy (for example, a seat map service)
+6. One or two similar projects you built, and your role in each
+7. How you stop two people from buying the same seat at the same moment
+
+Start your reply with the word SEATMAP so I know you read this. Please don't build a sample or do unpaid design work. A clear quote is enough.</description></item>
 <item><title>WooCommerce Expert for Cannabis Stores: Site Edits + New Builds</title><link>https://www.freelancer.com/projects/woocommerce/WooCommerce-Expert-for-Cannabis-Stores</link><guid isPermaLink="false">freelancer:40890595</guid><pubDate>Thu, 31 Dec 2026 00:24:03 GMT</pubDate><description>15-25 USD/hr | WooCommerce expert needed for cannabis ecommerce: edit our existing store and build a few new stores (ongoing work)
 
 We run online stores in the cannabis space. We already have a live WordPress + WooCommerce site and need an experienced WooCommerce developer to (1) make edits and improvements to the existing site and (2) build a few new WooCommerce sites after that. This is ongoing work for the right person, not a one-off gig.
@@ -609,23 +647,6 @@ The final deliverable should include three responsive, functional Laravel websit
 <item><title>Portuguese Website Copywriting</title><link>https://www.freelancer.com/projects/portuguese-translator/Portuguese-Website-Copywriting</link><guid isPermaLink="false">freelancer:40886505</guid><pubDate>Mon, 28 Dec 2026 07:07:44 GMT</pubDate><description>250-750 USD | I need clear, engaging Portuguese copy for website pages aimed at everyday consumers. The content should explain our services or products in a simple, persuasive way that is easy to understand and helps visitors quickly see the value we offer.
 
 Please provide polished, accurate copy that matches a professional brand voice and is ready to use on the website.</description></item>
-<item><title>Snoopy ER Nurse Shirt Design</title><link>https://www.freelancer.com/projects/character-design/Snoopy-Nurse-Shirt-Design</link><guid isPermaLink="false">freelancer:40886439</guid><pubDate>Mon, 28 Dec 2026 06:08:13 GMT</pubDate><description>30-250 USD | I'm looking for a creative designer to create Snoopy-themed shirts for Emergency Room nurses. The design should be bold and ER-themed, incorporating Snoopy with various medical elements.
-
-Key Requirements:
-- Bold ER-themed design featuring Snoopy
-- Incorporate medical elements:
-  - Stethoscope, heart monitor line, scrubs
-  - Ambulance, emergency sign, medical cross
-  - Bandages, syringe, emergency room symbols
-- Wording: "Whatever holiday comes up"
-
-Ideal Skills &amp; Experience:
-- Graphic design expertise
-- Experience with character and theme integration
-- Familiarity with medical themes and terminology
-- Ability to create professional yet playful designs
-
-Please share your portfolio and relevant experience. Looking forward to your creative ideas!</description></item>
 <item><title>Modern Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-Website-Redesign-40885302</link><guid isPermaLink="false">freelancer:40885302</guid><pubDate>Sun, 27 Dec 2026 09:15:58 GMT</pubDate><description>2-8 USD/hr | I want to reshape my existing website with a more modern, professional appearance. The new design should feel clean and minimal, using plenty of white space to improve readability and create a polished user experience.
 
 The redesign should cover:
