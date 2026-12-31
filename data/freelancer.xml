@@ -285,6 +285,47 @@ Terms for gift certificates expire in 1 years after the sell, any not used sessi
 6 sessions $ 540
 12 sessions $960
 I need to be able to update and upload my food library and posts personally and independently after the project</description></item>
+<item><title>Secure Linux VPS Deployment Setup</title><link>https://www.freelancer.com/projects/linux/Secure-Linux-VPS-Deployment-Setup</link><guid isPermaLink="false">freelancer:40890327</guid><pubDate>Wed, 30 Dec 2026 18:07:04 GMT</pubDate><description>2-8 USD/hr | # Linux VPS Setup, Website Deployment &amp; Server Configuration
+
+We are looking for a reliable Linux VPS setup that can host our website or web application in a secure, stable, and properly configured environment. The project involves preparing a fresh VPS, installing and configuring the required services, deploying an existing website or application, and making sure everything works correctly before handover.
+
+The first step will be to prepare the VPS for production use. This includes installing or configuring a suitable Linux distribution, preferably Ubuntu LTS, updating system packages, setting up a non-root user with appropriate permissions, and configuring secure SSH access. The server should have a clean structure and all unnecessary services should be disabled.
+
+We need a web server configured using Nginx or Apache, depending on the application requirements. The configuration should include the correct document root, server blocks or virtual hosts, file permissions, and any required rewrite rules. The server should also be prepared to host the application and handle incoming requests properly.
+
+The required application environment must be installed and configured based on the project technology. For PHP-based websites, this may include PHP, PHP-FPM, and the necessary extensions. For Node.js applications, the setup should include the appropriate Node.js version, package dependencies, environment variables, and PM2 or another suitable process manager to keep the application running in the background. If a database is required, MySQL or MariaDB should be installed, configured, and connected to the application with properly managed database users and permissions.
+
+We also need the website or application deployed to the VPS. This includes transferring the project files, configuring the application, installing dependencies, setting up environment variables, connecting the database, and resolving any server-related configuration issues. The application should be accessible through our domain name, with the necessary DNS records and server configuration in place.
+
+SSL configuration is required to secure the website with HTTPS. We expect an SSL certificate to be installed, preferably through Let's Encrypt, with automatic renewal configured. HTTP requests should also redirect to HTTPS where appropriate.
+
+Security is an important part of this project. The VPS should have a properly configured UFW firewall, with only the necessary ports accessible. SSH access should be secured, file and directory permissions should be configured correctly, and unnecessary services or public access should be restricted. Basic protection against repeated unauthorized login attempts and automatic security updates should also be considered.
+
+We also need the server configured for reliable day-to-day operation. This includes setting up application auto-restart, configuring relevant web server and application services to start automatically after a reboot, and reviewing resource usage such as CPU, RAM, and disk space. Basic performance improvements, including caching and compression where appropriate, should be applied without affecting the application's functionality.
+
+A backup solution should also be configured for important website files, databases, and relevant configuration files. Backups should run on a defined schedule, and the storage location and restoration process should be documented. We also expect basic log management so that server errors and application issues can be investigated when needed.
+
+Expected Deliverables
+
+The completed project should include a fully configured Linux VPS with the required software and services installed, the website or application successfully deployed, domain and DNS configuration completed, and HTTPS working correctly.
+
+The server should have the agreed security settings, firewall rules, SSH configuration, application process management, and database configuration in place. Scheduled backups and basic monitoring should also be included where supported by the agreed scope.
+
+All major services should be tested, including web server operation, application availability, database connectivity, domain access, SSL configuration, and application behavior after a server restart.
+
+Documentation &amp; Handover
+
+We expect complete handover documentation covering the Linux distribution and version, installed software, web server configuration, application deployment location, database details, domain configuration, SSL setup, firewall rules, and backup configuration.
+
+The documentation should also explain how to restart services, manage the application, check server status, review logs, and perform basic maintenance. Backup and restoration instructions should be included if backups are configured as part of the project.
+
+All server and application access should be handed over securely. Any credentials created during setup must be transferred through a secure method, and ownership of the VPS, domain, application files, and related services should remain with us.
+
+The project will be considered complete once the website or application is running correctly on the VPS, the required services are configured and tested, and all documentation and access details have been handed over.
+
+Start your proposal With "black tea"
+
+Ubuntu Linux LTS, Nginx or Apache, PHP/PHP-FPM or Node.js, MySQL or MariaDB, PM2, SSH, UFW, Let's Encrypt, DNS, and SSL/TLS.</description></item>
 <item><title>Modern WordPress Corporate Website Redesign</title><link>https://www.freelancer.com/projects/web-design/Modern-WordPress-Corporate-Website</link><guid isPermaLink="false">freelancer:40890317</guid><pubDate>Wed, 30 Dec 2026 17:57:20 GMT</pubDate><description>2-8 USD/hr | Corporate Website Redesign &amp; Modernization
 
 We want to redesign an existing corporate website and turn it into a modern, professional, and easy-to-use platform that better represents the business. The aim is not just to change its appearance, but to improve the overall structure, user experience, performance, and way information is presented.
