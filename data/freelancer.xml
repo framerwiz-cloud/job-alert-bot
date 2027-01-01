@@ -3,68 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>WordPress Speed &amp; Core Web Vitals</title><link>https://www.freelancer.com/projects/wordpress/WordPress-Speed-Core-Web-Vitals-40892327</link><guid isPermaLink="false">freelancer:40892327</guid><pubDate>Fri, 01 Jan 2027 14:11:22 GMT</pubDate><description>2-8 USD/hr | WordPress Speed Optimization &amp; Core Web Vitals Improvement
-
-We are looking for an experienced WordPress performance specialist to improve the loading speed and overall performance of our existing website. The website is currently functional, but we want to make it faster, more responsive, and provide a better experience for visitors across desktop and mobile devices.
-
-The project should begin with a complete performance audit to identify what is slowing down the website. We want the existing website tested using tools such as Google PageSpeed Insights, Lighthouse, and GTmetrix. The audit should cover important performance metrics, including Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS), along with other relevant loading and responsiveness measurements.
-
-Based on the audit results, we need the developer to identify and resolve performance bottlenecks across the WordPress installation. This may include oversized images, unnecessary scripts, render-blocking CSS and JavaScript, excessive HTTP requests, poorly configured plugins, inefficient database queries, and unnecessary resources loading on individual pages.
-
-Image optimization is an important requirement. We want existing images reviewed and optimized without noticeably reducing their visual quality. This may include image compression, WebP or AVIF conversion where supported, proper image dimensions, lazy loading, and responsive image delivery. Images that appear above the fold should be handled carefully to avoid negatively affecting the main content loading time.
-
-We also need proper caching configuration. Depending on the hosting environment, this may include page caching, browser caching, object caching, and server-side caching. Suitable solutions such as LiteSpeed Cache, WP Rocket, Redis, or other compatible tools may be used where appropriate. CSS and JavaScript optimization should also be considered, including minification, deferred loading, and removal of unused resources where safe.
-
-The WordPress database should be reviewed and cleaned where necessary. This may include removing expired transients, unnecessary post revisions, spam comments, and other unused data. We also want unnecessary plugins and themes reviewed to reduce resource usage and avoid conflicts. Any optimization must preserve the existing website functionality.
-
-Server-side performance should also be considered. We need the PHP version, PHP-FPM configuration, database performance, and server resources reviewed to identify possible improvements. If a CDN is suitable for the website, we may also require Cloudflare or another content delivery network to be configured for faster content delivery.
-
-Particular attention should be given to mobile performance because a website that loads reasonably well on desktop may still perform poorly on mobile devices. We want the main pages, navigation, images, forms, and interactive elements to remain functional after optimization.
-
-Before making major changes, a complete backup of the existing website should be created. We also want performance measurements recorded before and after optimization so that improvements can be evaluated properly.
-
-Expected Deliverables
-
-The project should include an initial performance audit, identification of major bottlenecks, implementation of the agreed optimization improvements, and a final performance assessment.
-
-We expect improved loading performance across important website pages, properly configured caching, optimized images, reviewed database performance, and appropriate CSS and JavaScript optimization. Core Web Vitals should be measured and improvements documented. Specific performance scores will depend on the hosting environment, third-party scripts, website content, and other factors outside the optimization scope.
-
-The website must retain its existing design, content, and functionality. Contact forms, navigation, interactive sections, plugins, and other important features should be tested after the optimization work.
-
-Documentation &amp; Handover
-
-We expect a report showing the website's initial performance condition, the changes made, and the final performance measurements. The handover should also include details of caching configuration, installed optimization tools, CDN settings if applicable, and any relevant server-side changes.
-
-All administrator access and configuration details should be handed over securely. We also want basic guidance on maintaining website performance when adding new pages, images, plugins, and content in the future.</description></item>
-<item><title>Build Modern WooCommerce Store</title><link>https://www.freelancer.com/projects/woocommerce/Build-Modern-WooCommerce-Store-40892318</link><guid isPermaLink="false">freelancer:40892318</guid><pubDate>Fri, 01 Jan 2027 14:03:16 GMT</pubDate><description>2-8 USD/hr | WooCommerce E-commerce Store Development
-
-We are looking to develop a complete e-commerce website using WordPress and WooCommerce where customers can browse products, view detailed product information, add items to their shopping cart, and complete purchases through a secure checkout process.
-
-The website should have a professional and modern design that makes shopping straightforward for customers. We need a well-structured homepage featuring promotional banners, featured products, popular categories, new arrivals, and other important store sections. The overall design should reflect our brand identity and provide a consistent shopping experience across desktop, tablet, and mobile devices.
-
-The product catalog should support different product categories, product images, descriptions, pricing, sale prices, product variations, and stock availability. We may need support for simple and variable products, allowing customers to select options such as size, color, or other product attributes before adding items to their cart. Product search, category filtering, sorting, and individual product pages should also be included.
-
-The shopping cart and checkout process need to be simple and reliable. Customers should be able to review their selected products, update quantities, apply discount coupons, enter delivery details, and complete their orders without unnecessary steps. We also need payment gateway integration based on the supported payment providers and our business requirements. This may include Stripe, PayPal, or another suitable payment solution.
-
-Shipping configuration will be another important part of the project. We need shipping zones, delivery methods, shipping rates, and relevant delivery options configured according to our business requirements. Tax settings should also be configured where applicable. Customers should receive appropriate order confirmation emails, while administrators should receive notifications when new orders are placed.
-
-The WooCommerce administration area should be properly configured so our team can manage products, categories, inventory, orders, customers, coupons, and store settings. We want to be able to add new products, update prices, manage stock, process orders, and review customer information without needing a developer for everyday operations.
-
-We also need essential e-commerce features such as customer registration and login, account dashboards, order history, password recovery, product reviews, and wishlist functionality where required. Additional integrations, such as email marketing tools, analytics, and third-party shipping services, may be included depending on the agreed project scope.
-
-Performance, security, and search engine visibility should be considered throughout development. Product images should be optimized, unnecessary plugins should be avoided, and the website should follow a clean URL structure. Basic SEO configuration, SSL/HTTPS, security settings, and regular backup arrangements should also be addressed.
-
-Expected Deliverables
-
-We expect a fully functional WooCommerce store with a responsive storefront, configured product catalog, shopping cart, checkout, payment gateway, shipping settings, and order management system.
-
-The completed website should include all agreed pages, such as Home, Shop, Product Details, Cart, Checkout, My Account, About Us, and Contact Us. All important shopping workflows should be tested, including product selection, cart updates, coupon application, checkout, payment processing, and order notifications.
-
-Documentation &amp; Handover
-
-The final handover should include administrator access, store management instructions, payment gateway configuration details, shipping settings, and guidance on managing products, inventory, orders, and customers.
-
-We also expect a brief walkthrough explaining how to add products, update prices, manage orders, issue refunds where supported, create coupons, and review store performance. All third-party accounts and integrations should remain under our ownership.</description></item>
 <item><title>Driver Account Integration &amp; Automation Platform</title><link>https://www.freelancer.com/projects/api-integration/Driver-Account-Integration-Automation</link><guid isPermaLink="false">freelancer:40892305</guid><pubDate>Fri, 01 Jan 2027 13:46:51 GMT</pubDate><description>750-1500 USD | IMPORTANT – PLEASE READ THE ENTIRE JOB DESCRIPTION BEFORE SUBMITTING A BID.
 
 Please do not bid on this project without thoroughly reading and understanding our requirements. Generic, AI-generated proposals will be ignored.
