@@ -3,6 +3,76 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Driver Account Integration &amp; Automation Platform</title><link>https://www.freelancer.com/projects/api-integration/Driver-Account-Integration-Automation</link><guid isPermaLink="false">freelancer:40892305</guid><pubDate>Fri, 01 Jan 2027 13:46:51 GMT</pubDate><description>750-1500 USD | IMPORTANT – PLEASE READ THE ENTIRE JOB DESCRIPTION BEFORE SUBMITTING A BID.
+
+Please do not bid on this project without thoroughly reading and understanding our requirements. Generic, AI-generated proposals will be ignored.
+
+Payment and Project Completion: We have already encountered someone who attempted to scam us. We are not interested in arrangements involving repeated partial payments without a functional result. We expect a clear agreement regarding the complete project, pricing, and deliverables before work begins.
+Existing Platform: We already have a website with an administrative panel and a driver dashboard. We do not need these components rebuilt.
+Core Development: We are looking for an experienced developer who can handle the core functionality of our platform, specifically driver account integration.
+MOST IMPORTANT – NO PUBLIC API: The company we intend to integrate with does not provide a public API. We are fully aware of the potential risks associated with driver accounts. We are a group of drivers who already understand and accept these risks.
+
+
+Please only submit a proposal if you have the necessary technical expertise and can clearly explain your approach, its feasibility, and any limitations.
+
+We are looking for a serious, experienced, and reliable developer who can deliver results. Please do not waste our time or yours by bidding on a project you are not confident you can complete.
+
+
+
+the proposed platform would have the following workflows:
+
+User Registration and Onboarding
+
+Visit Website → Create Account / Google Sign In → Activate Free Trial → Access Dashboard → Securely Connect → Configure Preferences
+
+Delivery Block Search
+
+Select Delivery Stations → Set Working Days → Configure Availability Windows → Set Minimum Hourly Pay → Set Block Duration → Start Search → Identify Matching Offers → Notify User or Book Through an Authorized Integration → Update Dashboard and History
+
+Automated Scheduling
+
+Enable Scheduling → Add Start and End Times → Save Schedule → Automatically Start and Stop Search Sessions → Record Activity → Display Results
+
+Instant Offers
+
+Open Instant Offers → Configure Location Preferences → Receive Available Offers → Review Offer Details
+
+Dashboard and Activity Monitoring
+
+Access Dashboard → Monitor Search Status → View Upcoming Deliveries → View Accepted and Missed Offers → Review Recent Offers → View Search Session Logs
+
+Notifications
+
+Configure Notification Preferences → Select Email or Telegram → Receive Offer Alerts and Search Status Updates
+
+Subscription and Payment
+
+Activate Free Trial → Select Weekly or Monthly Plan → Complete Payment → Activate Subscription → Manage Renewal or Cancellation
+
+Referral Programme
+
+Generate Referral Code and Link → Share with Friends → Friend Registers → Friend Purchases Subscription → Earn Referral Credits → Apply Credits to Next Payment
+
+Account Settings
+
+Access Settings → Manage Stations → Configure Working Days → Manage Search Preferences → Set Region and Time Zone → Manage Connected Account
+
+Admin Dashboard
+
+Admin Login → Manage Users → Monitor System Activity → Manage Subscriptions and Payments → Manage Referral Rewards → View Revenue and Analytics → Manage Customer Support
+
+All functionalities would be supported by a secure cloud backend, database, background processing, real time updates and authorized integrations.
+
+Also API how would you get the API ( as theres no public API and it wont be provided )
+
+We already have a website with admin and driver panel (We are stuck at intergration as theres no API)
+
+
+COMPETITORS SITE
+https://busydrivers.com/
+https://flexingbot.com/
+https://routegrabber.com/
+https://ironflex.ai/</description></item>
 <item><title>Concrete Projects Showcase Website</title><link>https://www.freelancer.com/projects/web-design/Concrete-Projects-Showcase-Website</link><guid isPermaLink="false">freelancer:40892268</guid><pubDate>Fri, 01 Jan 2027 13:07:20 GMT</pubDate><description>250-750 USD | I'm looking for an experienced web developer to create a professional website that showcases our concrete work and helps generate new business.
 
 The website should feature:
@@ -737,15 +807,6 @@ Deliverables:
 Work arrangement: This is an hourly engagement. An initial diagnostic phase of approximately 3–5 hours is expected before a full repair estimate is provided. You will work as a technical specialist under a managed-delivery arrangement — the project lead handles client communication and scope, and you focus on clean technical execution.
 
 About the project: This is a live website used for client-facing services, potentially involving membership areas and property/investment-related functionality. There is potential for ongoing WordPress development and maintenance work for the right developer.</description></item>
-<item><title>GoHighLevel CRM Automation Setup</title><link>https://www.freelancer.com/projects/crm/GoHighLevel-CRM-Automation-Setup</link><guid isPermaLink="false">freelancer:40888885</guid><pubDate>Tue, 29 Dec 2026 19:37:43 GMT</pubDate><description>30-250 USD | I need a fully configured, tested, and documented GoHighLevel system that centralizes lead capture, sales activity, appointment booking, follow-ups, quotations, and conversion reporting.
-
-The first priority is connecting Facebook Ads, website forms, and live chat. New leads from these sources should receive an instant reply and be invited to book a consultation.
-
-The wider setup should also support cold email outreach, WordPress enquiries, HubSpot bookings, phone calls, direct emails, Stripe payments, and AI-assisted live chat. I need clear sales pipelines, lead tracking, automated email and SMS workflows, appointment reminders, quotation management, and reporting that helps reduce manual administration and prevent missed opportunities.
-
-Please configure the CRM, integrations, workflows, consultation campaigns for both free and paid bookings, and Stripe payment flow. Test everything thoroughly, provide clear documentation, and train staff so we can manage the system confidently after handover.
-
-In your proposal, include examples of similar GoHighLevel projects, your proposed implementation approach, estimated timeframe, and fixed-price quotation.</description></item>
 <item><title>Watercolor Art Card E-commerce Site</title><link>https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site</link><guid isPermaLink="false">freelancer:40887503</guid><pubDate>Mon, 28 Dec 2026 20:34:13 GMT</pubDate><description>20-50 USD/hr | I'm looking for an experienced web developer to create an e-commerce site for my watercolor art cards. 
 
 The site should allow customers to:
