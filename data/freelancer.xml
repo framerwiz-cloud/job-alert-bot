@@ -3,6 +3,11 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Build SMS Messaging Web Interface</title><link>https://www.freelancer.com/projects/full-stack-development/Build-SMS-Messaging-Web-Interface</link><guid isPermaLink="false">freelancer:40891800</guid><pubDate>Fri, 01 Jan 2027 02:08:30 GMT</pubDate><description>30-250 USD | I need a full-stack web application with an SMS-approved user interface. The website must allow only users approved by an administrator to send and receive SMS messages directly through the platform.
+
+The solution should include a secure user and approval workflow, an admin-facing way to control which users can access messaging, and a responsive interface for sending, viewing, and receiving SMS conversations. Please build both the frontend and backend, including the integration with a suitable SMS provider for two-way messaging.
+
+The completed application should be functional end to end, with approved users able to exchange SMS messages through the website and administrators able to manage access.</description></item>
 <item><title>Build Community Matrimony Platform</title><link>https://www.freelancer.com/projects/web-development/Build-Community-Matrimony-Platform</link><guid isPermaLink="false">freelancer:40891767</guid><pubDate>Fri, 01 Jan 2027 00:39:15 GMT</pubDate><description>3000-5000 CAD | I need a community-centric matrimony platform designed initially for one specific cultural or religious community, with the experience focused on trust, meaningful connections, and serious marriage matches rather than a profile-only matching site.
 
 The first release should include member registration, profile creation, search, and basic matching. Profiles must be verified through Government ID checked by the platform to help maintain authenticity and member confidence.
@@ -740,20 +745,6 @@ know your availability and hourly rate.</description></item>
 The initial scope is to recreate the homepage and cushion collection pages in Shopify, closely following the look, structure, branding, and user experience of the supplied design.
 
 On the collection pages, customers must be able to choose cushion options such as size, fabric, or filling before adding products to their cart. The implementation should be responsive, easy to manage through Shopify, and ready for product content to be added.</description></item>
-<item><title>Consultant and Speaker Website</title><link>https://www.freelancer.com/projects/web-design/Consultant-Speaker-Website</link><guid isPermaLink="false">freelancer:40888252</guid><pubDate>Tue, 29 Dec 2026 09:33:52 GMT</pubDate><description>250-750 USD | I need a professional website that presents my consulting and speaking services clearly, with the main focus on generating consulting enquiries.
-
-The site should establish my expertise and make it easy for prospective clients to understand how I can support them across:
-
-- Business strategy and growth
-- Leadership and team development
-- Transformation
-- Operations
-- Supply Chain
-- Sales Excellence
-
-It should also promote my availability as a speaker for Business conferences and corporate events, as well as Community events, podcasts and online webinars.
-
-I want a polished, credible, easy-to-navigate website with clear calls to action for consulting enquiries and speaking engagement requests. The final site should be responsive across desktop and mobile devices, with content sections that can be updated easily as my services, expertise, and speaking activities evolve.</description></item>
 <item><title>Watercolor Art Card E-commerce Site</title><link>https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site</link><guid isPermaLink="false">freelancer:40887503</guid><pubDate>Mon, 28 Dec 2026 20:34:13 GMT</pubDate><description>20-50 USD/hr | I'm looking for an experienced web developer to create an e-commerce site for my watercolor art cards. 
 
 The site should allow customers to:
