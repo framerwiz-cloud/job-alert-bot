@@ -3,6 +3,7 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Sales partners for small business websites, 20% commission</title><link>https://www.freelancer.com/projects/sales/Sales-partners-for-small-business</link><guid isPermaLink="false">freelancer:40892665</guid><pubDate>Fri, 01 Jan 2027 20:11:06 GMT</pubDate><description>30-250 EUR | Sales partners wanted for small business websites. Commission only, 20%. Any country is welcome. Do you know small businesses with no website, or with an old one that is hard to use on a phone? Introduce them to us. You get 20% of the price the client pays for the website. At our US prices that is $109.80 for a one page site and $238 for up to five pages. You are paid through Freelancer.com once the client has paid us in full. There is no salary and no fee to join. You make the introduction. We write the quote, build the site and handle the changes. The client sees the site before it goes live. We are a small company in Germany. Our service is new and has no references yet, so we have working demos you can try before you recommend us. Please do not send mass emails or messages, and do not promise a place on Google. Ask the business before you pass on its contact details. To apply, tell us your country, which kinds of businesses you know and how you would talk to them.</description></item>
 <item><title>Metal Roofing Product Website -- 2</title><link>https://www.freelancer.com/projects/web-design/Metal-Roofing-Product-Website</link><guid isPermaLink="false">freelancer:40892515</guid><pubDate>Fri, 01 Jan 2027 17:46:58 GMT</pubDate><description>250-750 USD | I need a professional website for my metal rollforming business. We manufacture metal roofing panels and also sell other building supplies. The main goal is to showcase our products clearly and make it easy for customers to contact us with questions or inquiries.
 
 The website should include product sections for Metal roofing panels and Other building supplies. Each product should display Photos, colors, sizes, and product details so customers can understand the available options.
@@ -636,61 +637,6 @@ Please respond with:
 5. An indicative delivery schedule, key milestones, dependencies and what you need from MTA.
 6. Any assumptions, exclusions or questions that should be resolved before work begins.
 We are looking for a developer who can advise on the best approach, not simply build to a fixed specification. The priority is a secure, manageable website that MTA can keep current and develop over time.</description></item>
-<item><title>Move small school uniform shop from BigCommerce to Shopify + simple website pages</title><link>https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop</link><guid isPermaLink="false">freelancer:40889042</guid><pubDate>Wed, 30 Dec 2026 02:12:23 GMT</pubDate><description>250-750 AUD | We're a volunteer-run school Parents &amp; Citizens association in Sydney, Australia. We'd like to move our small school uniform shop from BigCommerce to Shopify, and use the same Shopify store as our main website.
-
-The shop
-
-25 products with about 150 size options (polos, dresses, jackets, hats, socks, bags, plus a cookbook)
-Prices, photos, categories and stock levels to be moved across (we can provide a product export from BigCommerce)
-No shipping: orders are delivered to the child's classroom, so checkout needs a required field for the child's name and class
-Card payments through Shopify Payments
-FAQ, size charts and returns policy pages
-
-Website pages
-Home, About Us, News (blog), Events (links to TryBooking), Support Us (donations), Volunteer (form), Sponsors, Contact
-
-Other requirements
-
-Simple, clean, mobile-friendly theme in our school colours (green, yellow and purple). A free theme is preferred
-Connect our existing domain (DNS is managed in Cloudflare)
-The store will be created in our organisation's name, and you'll be given collaborator access (no shared passwords)
-A short training video and a simple written guide. Our volunteers change every year and are not technical, so it must be easy to manage products, orders and news posts
-30 days of support after launch
-
-In your bid, please include:
-
-Your fixed price and timeline
-Any paid apps or themes needed, and their monthly cost
-Links to 2–3 Shopify stores you have built
-How you would handle the child's name and class field at checkout
-
-Payment through Freelancer milestones. To show you've read this, please start your bid with the word "UNIFORM".
-
-FAQ (updated)
-
-Child's name and class: Required on each uniform item, entered on the product page before Add to cart, so families can order for siblings in different classes in one order. Class is a dropdown that volunteers can edit each year, plus a "New Kindergarten / not sure" option. Please pre-fill the last name and class used. These must show against each item on the order, packing slip and confirmation email. Not required for donations or the cookbook. Ideally no paid app. If one is needed, state the monthly cost.
-
-Express checkout: "Buy it now" and express buttons must not bypass the child and class fields. Disable them, or make sure the fields are still required.
-
-Product export: We'll provide the BigCommerce product CSV with all size variants, stock levels, SKUs and image links. It's in BigCommerce format, so mapping to Shopify should be included in your fixed price (state any one-off migration tool cost). Please also standardise inconsistent size names (e.g. "S" vs "s", "L" vs "Large"). The current store stays live during migration.
-
-Payments: Shopify Payments for uniform orders and donations, in one checkout. No separate gateway.
-
-Donations: One simple page with preset amounts ($10, $20, $50) plus a custom amount, and a short "where your money goes" section.
-
-Volunteer form: No file uploads. Fields: name, email, mobile, child's class (optional), areas of interest (checkboxes), availability, Working With Children Check (yes/no, optional), comments, consent tick box. Submissions emailed to an address we can change later, with a backup copy saved. An embedded Google Form or a free Shopify form is fine.
-
-TryBooking: Simple event cards with "Book on TryBooking" buttons, or one auto-updating TryBooking widget if available. No per-event embedding.
-
-Design: A free Shopify theme (Dawn is fine), clean and mobile-first, with big clear buttons and easy-to-read text. FAQ as click-to-expand questions. A "Size guide" link on each product page plus one size chart page.
-
-Integrations: None beyond the above. No CRM or newsletter integration needed.
-
-What we'll provide before setup: Product export, school colours and logo (or a text logo to start), written content for all pages, and the class list.
-
-Please include in your bid: Fixed price, timeline, any paid apps or themes with monthly cost, and 2–3 Shopify stores you've built. Start your bid with "UNIFORM".
-
-Thanks everyone for the great questions. All answers are in the FAQ at the bottom of the post. Please make sure your bid includes a fixed price, timeline, any paid apps, and 2–3 Shopify stores you've built. We'll review bids received by Wed 6 January.</description></item>
 <item><title>Circle.so API Integration Developer</title><link>https://www.freelancer.com/projects/api-integration/Circle-API-Integration-Developer</link><guid isPermaLink="false">freelancer:40889015</guid><pubDate>Tue, 29 Dec 2026 22:06:15 GMT</pubDate><description>15-25 USD/hr | Senior Circle.so Developer &amp; API Integration Specialist – Remote
 
 Our Financial Health (OFH Initiative) seeks an experienced Circle.so developer to take full technical ownership of our growing membership ecosystem.
