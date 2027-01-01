@@ -3,6 +3,39 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>WordPress Speed &amp; Core Web Vitals</title><link>https://www.freelancer.com/projects/wordpress/WordPress-Speed-Core-Web-Vitals-40892327</link><guid isPermaLink="false">freelancer:40892327</guid><pubDate>Fri, 01 Jan 2027 14:11:22 GMT</pubDate><description>2-8 USD/hr | WordPress Speed Optimization &amp; Core Web Vitals Improvement
+
+We are looking for an experienced WordPress performance specialist to improve the loading speed and overall performance of our existing website. The website is currently functional, but we want to make it faster, more responsive, and provide a better experience for visitors across desktop and mobile devices.
+
+The project should begin with a complete performance audit to identify what is slowing down the website. We want the existing website tested using tools such as Google PageSpeed Insights, Lighthouse, and GTmetrix. The audit should cover important performance metrics, including Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS), along with other relevant loading and responsiveness measurements.
+
+Based on the audit results, we need the developer to identify and resolve performance bottlenecks across the WordPress installation. This may include oversized images, unnecessary scripts, render-blocking CSS and JavaScript, excessive HTTP requests, poorly configured plugins, inefficient database queries, and unnecessary resources loading on individual pages.
+
+Image optimization is an important requirement. We want existing images reviewed and optimized without noticeably reducing their visual quality. This may include image compression, WebP or AVIF conversion where supported, proper image dimensions, lazy loading, and responsive image delivery. Images that appear above the fold should be handled carefully to avoid negatively affecting the main content loading time.
+
+We also need proper caching configuration. Depending on the hosting environment, this may include page caching, browser caching, object caching, and server-side caching. Suitable solutions such as LiteSpeed Cache, WP Rocket, Redis, or other compatible tools may be used where appropriate. CSS and JavaScript optimization should also be considered, including minification, deferred loading, and removal of unused resources where safe.
+
+The WordPress database should be reviewed and cleaned where necessary. This may include removing expired transients, unnecessary post revisions, spam comments, and other unused data. We also want unnecessary plugins and themes reviewed to reduce resource usage and avoid conflicts. Any optimization must preserve the existing website functionality.
+
+Server-side performance should also be considered. We need the PHP version, PHP-FPM configuration, database performance, and server resources reviewed to identify possible improvements. If a CDN is suitable for the website, we may also require Cloudflare or another content delivery network to be configured for faster content delivery.
+
+Particular attention should be given to mobile performance because a website that loads reasonably well on desktop may still perform poorly on mobile devices. We want the main pages, navigation, images, forms, and interactive elements to remain functional after optimization.
+
+Before making major changes, a complete backup of the existing website should be created. We also want performance measurements recorded before and after optimization so that improvements can be evaluated properly.
+
+Expected Deliverables
+
+The project should include an initial performance audit, identification of major bottlenecks, implementation of the agreed optimization improvements, and a final performance assessment.
+
+We expect improved loading performance across important website pages, properly configured caching, optimized images, reviewed database performance, and appropriate CSS and JavaScript optimization. Core Web Vitals should be measured and improvements documented. Specific performance scores will depend on the hosting environment, third-party scripts, website content, and other factors outside the optimization scope.
+
+The website must retain its existing design, content, and functionality. Contact forms, navigation, interactive sections, plugins, and other important features should be tested after the optimization work.
+
+Documentation &amp; Handover
+
+We expect a report showing the website's initial performance condition, the changes made, and the final performance measurements. The handover should also include details of caching configuration, installed optimization tools, CDN settings if applicable, and any relevant server-side changes.
+
+All administrator access and configuration details should be handed over securely. We also want basic guidance on maintaining website performance when adding new pages, images, plugins, and content in the future.</description></item>
 <item><title>Build Modern WooCommerce Store</title><link>https://www.freelancer.com/projects/woocommerce/Build-Modern-WooCommerce-Store-40892318</link><guid isPermaLink="false">freelancer:40892318</guid><pubDate>Fri, 01 Jan 2027 14:03:16 GMT</pubDate><description>2-8 USD/hr | WooCommerce E-commerce Store Development
 
 We are looking to develop a complete e-commerce website using WordPress and WooCommerce where customers can browse products, view detailed product information, add items to their shopping cart, and complete purchases through a secure checkout process.
