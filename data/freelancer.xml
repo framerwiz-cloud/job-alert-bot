@@ -735,25 +735,71 @@ Skills: React, JavaScript, GitHub, and Netlify.
 
 Please share examples of similar work and let us
 know your availability and hourly rate.</description></item>
+<item><title>WordPress + WooCommerce + WPRently Party Rental Site — No Booqable</title><link>https://www.freelancer.com/projects/web-development/Party-Rental-WordPress-Booking-Site</link><guid isPermaLink="false">freelancer:40887330</guid><pubDate>Tue, 29 Dec 2026 16:05:31 GMT</pubDate><description>250-750 USD | IMPORTANT SCOPE CHANGE — THIS PROJECT IS PHASE 1 MVP ONLY
+
+Please read carefully. We are restructuring this into phases. THIS project bids ONLY the Phase 1 MVP below. Phases 2 and 3 are listed only so you can see future work is coming; they will be separate projects later. Do not include Phase 2 or 3 in your price or timeline. You may optionally list separate estimates for them, clearly labeled optional.
+
+Why: our current GoDaddy/Booqable product pages are not being picked up by search engines and AI search. Our urgent need is a fast, lean WordPress site with indexable products and simple Stripe payments. We will handle back-office work manually at our current volume and automate later.
+
+PHASE 1 MVP — BID THIS
+1. WordPress + WooCommerce + WPRently Pro (Booking and Rental Manager for WooCommerce). No Booqable. Owner owns domain, hosting, WordPress admin, Stripe account, and all licenses.
+2. Migrate branding, content, and photos from our current site (eastvalleyeventrental.com). Clean, mobile-friendly design using our existing navigation and rental categories.
+3. Load the product catalog from the owner's Booqable export (names, photos, prices, quantities, categories). Owner verifies before launch. Product pages must be real WooCommerce pages that search engines and AI assistants can index — no iframes or embedded catalogs.
+4. SEO migration: SEO-friendly URLs, editable titles/meta, image alt text, XML sitemap, Google Search Console and Analytics, local business and product structured data, redirects from existing URLs.
+5. Quote cart with manual approval. Customers submit items, quantities, event date, and location. No instant confirmation. Owner approves and sends invoice/payment link (standard WooCommerce/WPRently emails are acceptable in Phase 1).
+6. Stripe deposits charged at confirmation (not a card hold): 25% if the event is more than 10 days away; 100% if 9 days or less. Balance collected manually by owner via emailed payment link. Cancellation up to 7 days before the event with full deposit refund; refunds issued manually.
+7. Pricing rules: delivery $1.00/mile from Queen Creek, Arizona, pickup a separate $1.00/mile, $10 minimum delivery charge; optional setup fee 15% with teardown included; optional damage waiver 10% of total order.
+8. Packages/bundles and add-ons/upsells included. Package bookings do not need to decrement component inventory automatically; owner verifies inventory manually.
+9. Basic security, SSL, backups, spam protection. Owner training and written instructions: add a product, change a price, approve a quote, take a payment, issue a refund.
+10. Acceptance test in Stripe test mode before final payment: quote request → owner approval → deposit charge → refund.
+
+NOT IN PHASE 1 (future separate projects)
+- Phase 2, back-office automation: automatic invoices, balance invoice emailed 7 days before event (no auto-charge), overdue dashboard, e-signed agreements, SMS reminders, Google Calendar sync, abandoned-quote follow-up, date-first browsing, customer accounts, Spanish pages.
+- Phase 3, AI and growth: AI shopping/event-planning assistant, local city landing pages, reviews, advanced SEO.
+
+YOUR BID MUST INCLUDE
+A. Start with "EVER WPRently" so we know you read this scope change.
+B. Your WPRently experience, or honest statement of closest equivalent, plus links to live rental sites you built if any.
+C. Total fixed price for Phase 1 only, timeline in days, and all license costs with who owns them. Placeholder bids will be ignored.
+D. Optional, clearly separate estimates for Phase 2 and Phase 3 if you want to be considered for that future work.
+
+--- PREVIOUS UPDATE BELOW (superseded where it conflicts with the Phase 1 scope above) ---
+
+UPDATE — PLEASE READ BEFORE BIDDING. Generic and auto-generated bids will be ignored.
+
+We are rebuilding East Valley Event Rental (eastvalleyeventrental.com), a party/event rental business in Queen Creek, Arizona, in WordPress. The full RFP is attached. This update adds specific technical requirements. If your bid does not address every numbered item below, it will not be considered.
+
+1. Platform: WordPress + WooCommerce + WPRently (Booking and Rental Manager for WooCommerce). No Booqable. Owner owns domain, hosting, WordPress admin, Stripe account, and all licenses.
+2. Quote cart with manual approval. Customers submit items, quantities, event date, and location. No instant confirmation. Owner approves and sends invoice/payment link.
+3. Availability: if the customer adds an item for a date and quantity that is unavailable, they must be told immediately. They may still request it (in case something frees up), but only with a clear warning.
+4. Delivery and setup: delivery fee $1.00/mile from Queen Creek, Arizona, pickup a separate $1.00/mile, $10 minimum delivery charge. Optional setup fee 15% with teardown included.
+5. Payments (Stripe): 25% deposit if event is more than 10 days away, 100% if 9 days or less. Balance invoice emailed 7 days before event, paid by link, no auto-charge. Security-deposit hold 3 days before, released after return. Cancellation up to 7 days before with full deposit refund.
+6. Rental agreements: customer e-signs online before payment. Owner can print a paper copy. Agreement can be updated without a developer.
+7. Automated reminders and follow-up: deposit reminders, agreement reminders, balance-due reminders, delivery-day reminders, and follow-up on quote requests that never became orders.
+8. AI assistant (separate Phase 2 price): an AI chatbot that helps customers shop and plan events and prepares a quote cart for owner approval. Price it separately from the website.
+9. SEO and local migration: preserve rankings, redirects from existing URLs, local business structured data. Goal: be found by search engines AND AI assistants (ChatGPT, Gemini, etc.).
+10. Owner must be able to run everything without a developer: add a product, change a price, approve a quote, take a payment, issue a refund. Training and written instructions included.
+
+YOUR BID MUST INCLUDE: (A) your WPRently experience or honest statement of closest equivalent, (B) links to live rental sites you built if any, (C) total fixed price and timeline, (D) all license costs and who owns them, (E) separate price for the Phase 2 AI assistant.
+
+CLARIFICATIONS (from questions on the clarification board):
+- Quote cart: MANUAL approval. Owner approves, then sends invoice/payment link.
+- Balance: emailed payment link 7 days before event. NO auto-charge.
+- Delivery: $1.00/mile from Queen Creek, pickup separate $1.00/mile, $10 minimum delivery charge. Optional setup 15% with teardown.
+- Stripe deposits, security holds, refunds, agreements, reminders: all as described in the UPDATE above and the attached RFP. Ask questions on the clarification board if anything is unclear.
+
+ORIGINAL PROJECT DESCRIPTION:
+
+We are rebuilding our party/event rental website (tents, tables, chairs, inflatables, concessions, etc.) in WordPress. Full requirements are attached as a PDF RFP — please read it before bidding. In short: WordPress + WooCommerce + a rental/booking plugin, quote cart with manual approval, date/quantity availability, delivery &amp; setup pricing, Stripe deposits/balances/security holds, online rental agreements, automated reminders, and SEO/local migration from our current site. I must own the domain, hosting, WordPress admin, Stripe account, and all licenses. Deliver training + documentation so I can run it without a developer, plus post-launch support.
+
+The site should showcase our products and services and allow customers to book rentals online. The ideal candidate should have experience in web development and design, with a portfolio of similar projects. I expect the site to be visually appealing, user-friendly, and optimized for SEO. I want the design to be unique and stand out from competitors, with the best one on the web.
+
+SEND ME A MESSAGE BEFORE BIDDING — I WANT TO BUILD A RELATIONSHIP, NOT JUST HIRE THE LOWEST BIDDER. TELL ME ABOUT YOUR EXPERIENCE AND HOW YOU'D APPROACH THIS. I'M LOOKING FOR A LONG-TERM PARTNER WHO WILL HELP ME BUILD THE BEST RENTAL WEBSITE ON THE WEB.</description></item>
 <item><title>Build Shopify Cushion Store</title><link>https://www.freelancer.com/projects/shopify-development/Build-Shopify-Cushion-Store</link><guid isPermaLink="false">freelancer:40888546</guid><pubDate>Tue, 29 Dec 2026 14:45:17 GMT</pubDate><description>250-750 GBP | I need a Shopify store built using the design and layout shown in this reference: https://cushions-boutique.aageorgiou13.chatgpt.site/#collection
 
 The initial scope is to recreate the homepage and cushion collection pages in Shopify, closely following the look, structure, branding, and user experience of the supplied design.
 
 On the collection pages, customers must be able to choose cushion options such as size, fabric, or filling before adding products to their cart. The implementation should be responsive, easy to manage through Shopify, and ready for product content to be added.</description></item>
-<item><title>Consultant and Speaker Website</title><link>https://www.freelancer.com/projects/web-design/Consultant-Speaker-Website</link><guid isPermaLink="false">freelancer:40888252</guid><pubDate>Tue, 29 Dec 2026 09:33:52 GMT</pubDate><description>250-750 USD | I need a professional website that presents my consulting and speaking services clearly, with the main focus on generating consulting enquiries.
-
-The site should establish my expertise and make it easy for prospective clients to understand how I can support them across:
-
-- Business strategy and growth
-- Leadership and team development
-- Transformation
-- Operations
-- Supply Chain
-- Sales Excellence
-
-It should also promote my availability as a speaker for Business conferences and corporate events, as well as Community events, podcasts and online webinars.
-
-I want a polished, credible, easy-to-navigate website with clear calls to action for consulting enquiries and speaking engagement requests. The final site should be responsive across desktop and mobile devices, with content sections that can be updated easily as my services, expertise, and speaking activities evolve.</description></item>
 <item><title>Watercolor Art Card E-commerce Site</title><link>https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site</link><guid isPermaLink="false">freelancer:40887503</guid><pubDate>Mon, 28 Dec 2026 20:34:13 GMT</pubDate><description>20-50 USD/hr | I'm looking for an experienced web developer to create an e-commerce site for my watercolor art cards. 
 
 The site should allow customers to:
