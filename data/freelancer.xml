@@ -65,31 +65,6 @@ Documentation &amp; Handover
 The final handover should include administrator access, store management instructions, payment gateway configuration details, shipping settings, and guidance on managing products, inventory, orders, and customers.
 
 We also expect a brief walkthrough explaining how to add products, update prices, manage orders, issue refunds where supported, create coupons, and review store performance. All third-party accounts and integrations should remain under our ownership.</description></item>
-<item><title>Seamless WordPress Migration and Backup Setup</title><link>https://www.freelancer.com/projects/website-development/Seamless-WordPress-Migration-Backup</link><guid isPermaLink="false">freelancer:40892315</guid><pubDate>Fri, 01 Jan 2027 14:00:51 GMT</pubDate><description>2-8 USD/hr | WordPress Website Migration, Backup &amp; Restoration
-
-We are looking for an experienced WordPress developer to migrate our existing website from its current hosting environment to a new hosting provider or server. The main goal is to move the complete website, including its files, database, themes, plugins, media library, and configurations, without losing any existing content or functionality.
-
-The migration should cover the complete WordPress installation, not just the website's visible pages. This includes the WordPress core files, wp-content directory, installed themes and plugins, uploaded media, database tables, and any custom code or configurations currently used by the website. We need the new installation to work just like the original website, with all existing pages, posts, images, forms, and features preserved.
-
-We also need a reliable backup solution configured as part of the project. This should include a complete website backup covering both files and the database. Where possible, scheduled automatic backups should be configured so that future website changes and content updates can be recovered if something goes wrong. The backup process should include clear information about storage locations, backup frequency, and retention.
-
-If the website has already experienced data loss, a failed update, hosting problems, or a corrupted installation, we may also require restoration from an available backup. The restoration process should include checking the integrity of the backup, restoring the required files and database, correcting configuration issues, and making sure the website becomes accessible again.
-
-During migration, we need the developer to handle domain and DNS configuration where required, update database connection details, review file permissions, and resolve any issues caused by differences between the old and new hosting environments. If the domain or website URL changes, the necessary URL updates and database replacements should be handled carefully to avoid broken links, missing images, or serialized data issues.
-
-We want to minimize downtime during the migration. The existing website should remain available for as long as possible, and the final switch to the new hosting environment should be properly coordinated. Once the migration is complete, SSL/HTTPS configuration should be checked, redirects should work correctly, and the website should be tested across its important pages and functionality.
-
-Expected Deliverables
-
-The project should include a complete migration of the WordPress website to the new hosting environment, preservation of existing website content and functionality, a verified backup of the website and database, and restoration support where required.
-
-The migrated website should be accessible through the intended domain, with working images, links, forms, plugins, themes, and database connections. Any migration-related errors, missing content, or compatibility issues should be resolved before completion.
-
-Documentation &amp; Handover
-
-We expect a handover document explaining the migration process, new hosting environment, backup configuration, backup storage location, and restoration procedure. The document should also include instructions for creating manual backups and restoring the website when necessary.
-
-All relevant hosting, WordPress, and backup access details should be handed over securely. The original website should not be removed until the new installation has been verified and the migration has been accepted.</description></item>
 <item><title>Driver Account Integration &amp; Automation Platform</title><link>https://www.freelancer.com/projects/api-integration/Driver-Account-Integration-Automation</link><guid isPermaLink="false">freelancer:40892305</guid><pubDate>Fri, 01 Jan 2027 13:46:51 GMT</pubDate><description>750-1500 USD | IMPORTANT – PLEASE READ THE ENTIRE JOB DESCRIPTION BEFORE SUBMITTING A BID.
 
 Please do not bid on this project without thoroughly reading and understanding our requirements. Generic, AI-generated proposals will be ignored.
