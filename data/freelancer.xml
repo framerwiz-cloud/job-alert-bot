@@ -3,6 +3,39 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
+<item><title>Fix Website Layout and Responsive Bugs</title><link>https://www.freelancer.com/projects/web-design/Fix-Website-Layout-Responsive-Bugs</link><guid isPermaLink="false">freelancer:40893098</guid><pubDate>Sat, 02 Jan 2027 06:42:38 GMT</pubDate><description>2-8 USD/hr | Website Bug Fixing, Responsive Issues &amp; Layout Repair
+
+We are looking for a skilled web developer to review and fix various design, layout, and functionality problems across our existing website. The website is already developed, but certain sections are not displaying correctly, some elements behave inconsistently, and the overall user experience needs improvement.
+
+The main requirement is to identify and resolve existing website issues without unnecessarily redesigning the entire website or changing its original appearance. We want to keep the current design direction, branding, content, and overall structure while fixing the problems that affect usability and presentation.
+
+One of the main areas that needs attention is responsive design. Some pages and sections may look correct on desktop but have layout problems on tablets and mobile devices. These issues may include overlapping elements, horizontal scrolling, incorrectly sized images, broken navigation menus, text overflowing containers, inconsistent spacing, and sections that do not adjust properly to smaller screens.
+
+We need the developer to review the website across different screen sizes and fix these responsive issues using appropriate CSS techniques. This includes checking containers, grids, flex layouts, typography, image dimensions, margins, padding, breakpoints, and positioning. The mobile navigation should work properly, buttons should remain accessible, and content should be readable without unnecessary zooming or horizontal scrolling.
+
+We may also have visual problems such as misaligned sections, inconsistent fonts, incorrect colors, broken buttons, missing icons, overlapping text, unexpected whitespace, and elements that do not match the rest of the website. These issues should be corrected while maintaining consistent styling across all pages.
+
+Functionality-related bugs should also be investigated. This may include buttons that do not respond, navigation links that lead to incorrect pages, dropdown menus that do not open, tabs or accordions that behave incorrectly, forms that fail to submit, and interactive elements that do not work as expected. Where JavaScript errors or CSS conflicts are causing these problems, the underlying code should be reviewed and corrected.
+
+We also need the website checked across commonly used browsers, including Chrome, Firefox, Safari, and Edge where applicable. Any browser-specific display or functionality problems should be investigated and resolved as far as reasonably possible.
+
+If the website uses WordPress, Elementor, a custom theme, or another page builder, the existing setup should be reviewed before making changes. We want fixes that work with the current website structure and do not create unnecessary dependencies or interfere with other plugins and components.
+
+Before making significant changes, we expect a backup or suitable rollback point to be created. After the fixes, all affected pages and important interactive elements should be tested again to make sure the changes have not caused additional problems elsewhere.
+
+Expected Deliverables
+
+The project should include a review of the reported website issues, correction of responsive layout problems, visual alignment fixes, and resolution of the agreed functionality bugs.
+
+The completed website should display correctly across desktop, tablet, and mobile screen sizes. Navigation, buttons, forms, dropdowns, and other affected interactive components should work as expected.
+
+We also expect the developer to test the corrected pages and provide a summary of the issues resolved. The existing website design and functionality should be preserved wherever possible.
+
+Documentation &amp; Handover
+
+The handover should include a list of the main issues identified and the changes made to resolve them. Any modified CSS, JavaScript, PHP, theme files, or page-builder configurations should be documented where relevant.
+
+We expect all updated files and configurations to remain accessible through the existing website setup, with administrator access returned securely. Any recommendations for preventing similar issues in the future should also be included.</description></item>
 <item><title>Restore Expired Website and Google Presence</title><link>https://www.freelancer.com/projects/website-development/Restore-Expired-Website-Google-Presence</link><guid isPermaLink="false">freelancer:40892971</guid><pubDate>Sat, 02 Jan 2027 04:47:00 GMT</pubDate><description>15-25 USD/hr | My website and domain have both expired, and I need them restored so the site can be brought back online and appear on Google again. I own the website and need the restoration handled carefully to preserve the existing content and functionality where possible.
 
 Once the site is restored, I also want to:
