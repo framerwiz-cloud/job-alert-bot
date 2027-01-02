@@ -3,45 +3,6 @@
 <title>Freelancer.com saved search</title>
 <link>https://www.freelancer.com/search/projects?types=hourly,fixed&amp;clientCountries=gb,us,ca,au,de,sa,ae&amp;projectSort=latest&amp;projectLanguages=en&amp;projectFixedPriceMin=100&amp;projectHourlyRateMin=5&amp;projectSkills=17,69,482,2037,2825</link>
 <description>New Freelancer.com projects matching the saved search</description>
-<item><title>Secure Stripe Payments &amp; Webhooks</title><link>https://www.freelancer.com/projects/stripe/Secure-Stripe-Payments-Webhooks</link><guid isPermaLink="false">freelancer:40893173</guid><pubDate>Sat, 02 Jan 2027 07:48:46 GMT</pubDate><description>2-8 USD/hr | Stripe Payment Gateway &amp; Webhook Integration
-
-We are looking for an experienced developer to integrate Stripe payment processing into our existing website or web application. The main objective is to provide customers with a secure and reliable way to make online payments while allowing our system to automatically handle payment confirmations, transaction updates, and related business operations.
-
-The project should begin with a review of our existing application and its current payment workflow. We need the developer to understand how orders, customers, invoices, subscriptions, or other transactions are currently managed and then implement Stripe integration in a way that fits the existing application architecture.
-
-We want customers to be able to complete payments directly through the website using an appropriate Stripe payment solution. Depending on the application requirements, this may involve Stripe Checkout or Stripe Elements. The payment process should support the required currencies and payment methods available for our Stripe account and target markets.
-
-The integration should cover the complete payment lifecycle. Customers should be able to initiate a payment, complete the checkout process, and receive a clear confirmation once the payment has been successfully processed. The application should also handle failed, cancelled, incomplete, and pending payments appropriately, with meaningful messages displayed to customers.
-
-A major requirement is Stripe webhook integration. We need webhooks configured so our application can receive payment-related events directly from Stripe and automatically update its internal records. This may include events such as successful checkout sessions, payment intent success or failure, refunds, disputes, and subscription changes where applicable.
-
-Webhook handling must be implemented carefully to ensure that incoming events are verified using Stripe's webhook signing secret. The application should validate webhook signatures, handle duplicate event deliveries safely, and avoid processing the same transaction multiple times. Event processing should also be reliable so that important payment updates are not lost when temporary server or network problems occur.
-
-We need the system to automatically update the corresponding order, invoice, booking, or subscription status when the relevant Stripe event is received. For example, a successful payment should update the transaction status and trigger the appropriate next step in the application. A failed payment should be recorded correctly, while refunds and other relevant payment changes should also be reflected in the administrative system.
-
-An administrative payment management area may also be required so our team can review transactions, search payment records, check payment statuses, view relevant Stripe references, and identify failed transactions. Where supported by the business requirements, administrators should be able to initiate refunds or access the relevant Stripe transaction details.
-
-We also need appropriate handling of Stripe test and live environments. The integration should first be configured and tested using Stripe test mode, including test payment scenarios, webhook events, and failure cases. Once the integration has been verified, the production configuration should be prepared using the appropriate live API keys and webhook settings.
-
-Security is a key part of this project. Stripe secret keys and webhook signing secrets must never be exposed in frontend code or publicly accessible files. Sensitive configuration values should be stored securely using environment variables or an appropriate server-side configuration method. The integration should also use HTTPS and follow Stripe's recommended security practices.
-
-Where applicable, the project may include additional Stripe functionality such as recurring subscriptions, subscription upgrades and cancellations, customer billing information, saved payment methods, coupon or discount handling, and automated billing notifications. These features should be implemented according to the specific business requirements rather than adding unnecessary functionality.
-
-Expected Deliverables
-
-We expect a fully integrated Stripe payment solution with a working checkout process, server-side payment handling, secure API configuration, and properly configured webhook endpoints.
-
-The integration should support the agreed payment methods, currencies, and transaction workflows. Payment statuses should be synchronized between Stripe and our application, with appropriate handling for successful payments, failures, cancellations, refunds, and relevant subscription events.
-
-We also expect a tested webhook implementation with signature verification, duplicate event protection, appropriate error handling, and transaction logging. The complete payment workflow should be tested in Stripe test mode before the production integration is finalized.
-
-Documentation &amp; Handover
-
-We expect documentation covering the Stripe integration architecture, API configuration, webhook endpoint URLs, subscribed event types, and the process for managing test and live environments.
-
-The handover should include instructions for updating API keys, configuring webhook signing secrets, reviewing transaction records, troubleshooting failed payments, and testing webhook events.
-
-All source code, integration files, environment configuration instructions, and relevant deployment changes should be handed over. Stripe account ownership and administrative access will remain with us, and sensitive credentials must be transferred or configured through secure methods.</description></item>
 <item><title>Restore Expired Website and Google Presence</title><link>https://www.freelancer.com/projects/website-development/Restore-Expired-Website-Google-Presence</link><guid isPermaLink="false">freelancer:40892971</guid><pubDate>Sat, 02 Jan 2027 04:47:00 GMT</pubDate><description>15-25 USD/hr | My website and domain have both expired, and I need them restored so the site can be brought back online and appear on Google again. I own the website and need the restoration handled carefully to preserve the existing content and functionality where possible.
 
 Once the site is restored, I also want to:
